@@ -1,2495 +1,2321 @@
 # Companies hiring SWE / ML / AI / DS roles - last 90 days
 
-Generated 2026-12-15 08:19. Each company appears once, in the window of its most recent matching post.
+Generated 2026-12-21 20:47. Each company appears once, in the window of its most recent matching post.
 
 | Hub | Last 7 days | 8-30 days ago | 31-60 days ago | 61-90 days ago | Date unknown (still open) | Total |
 |---|---|---|---|---|---|---|
-| SF Bay Area | 315 | 269 | 251 | 112 | 0 | 947 |
-| Seattle | 79 | 49 | 41 | 18 | 0 | 187 |
-| New York City | 185 | 161 | 162 | 85 | 0 | 593 |
-| Chicago | 42 | 38 | 31 | 24 | 0 | 135 |
-| Texas | 93 | 89 | 79 | 38 | 0 | 299 |
-| Boston | 74 | 58 | 61 | 18 | 0 | 211 |
-| Los Angeles | 55 | 30 | 31 | 18 | 0 | 134 |
-| San Diego | 32 | 13 | 8 | 4 | 0 | 57 |
-| Washington DC | 76 | 63 | 25 | 6 | 0 | 170 |
-| Denver / Boulder | 35 | 22 | 15 | 7 | 0 | 79 |
-| Atlanta | 27 | 26 | 19 | 14 | 0 | 86 |
-| Raleigh-Durham | 25 | 24 | 14 | 6 | 0 | 69 |
-| Pittsburgh | 14 | 9 | 11 | 3 | 0 | 37 |
-| Salt Lake City | 13 | 5 | 10 | 7 | 0 | 35 |
-| Portland | 10 | 2 | 5 | 2 | 0 | 19 |
-| Phoenix | 16 | 13 | 16 | 3 | 0 | 48 |
-| Minneapolis | 8 | 6 | 11 | 1 | 0 | 26 |
-| Philadelphia | 7 | 3 | 1 | 1 | 0 | 12 |
-| Miami | 12 | 11 | 12 | 5 | 0 | 40 |
-| Detroit / Ann Arbor | 11 | 6 | 8 | 3 | 0 | 28 |
-| Columbus | 9 | 9 | 5 | 2 | 0 | 25 |
-| Nashville | 5 | 6 | 6 | 3 | 0 | 20 |
-| Other US | 607 | 621 | 567 | 241 | 0 | 2036 |
+| SF Bay Area | 264 | 286 | 254 | 122 | 0 | 926 |
+| Seattle | 76 | 46 | 39 | 23 | 0 | 184 |
+| New York City | 181 | 166 | 169 | 89 | 0 | 605 |
+| Chicago | 36 | 45 | 30 | 18 | 0 | 129 |
+| Texas | 86 | 77 | 81 | 39 | 0 | 283 |
+| Boston | 68 | 64 | 58 | 20 | 0 | 210 |
+| Los Angeles | 41 | 37 | 29 | 21 | 0 | 128 |
+| San Diego | 25 | 17 | 9 | 4 | 0 | 55 |
+| Washington DC | 73 | 50 | 39 | 7 | 0 | 169 |
+| Denver / Boulder | 33 | 25 | 16 | 9 | 0 | 83 |
+| Atlanta | 20 | 29 | 23 | 10 | 0 | 82 |
+| Raleigh-Durham | 22 | 17 | 20 | 4 | 0 | 63 |
+| Pittsburgh | 17 | 6 | 11 | 5 | 0 | 39 |
+| Salt Lake City | 11 | 8 | 10 | 5 | 0 | 34 |
+| Portland | 5 | 8 | 6 | 2 | 0 | 21 |
+| Phoenix | 16 | 11 | 19 | 4 | 0 | 50 |
+| Minneapolis | 8 | 10 | 8 | 2 | 0 | 28 |
+| Philadelphia | 8 | 5 | 2 | 1 | 0 | 16 |
+| Miami | 17 | 7 | 8 | 6 | 0 | 38 |
+| Detroit / Ann Arbor | 11 | 7 | 8 | 3 | 0 | 29 |
+| Columbus | 6 | 7 | 9 | 3 | 0 | 25 |
+| Nashville | 3 | 8 | 8 | 2 | 0 | 21 |
+| Other US | 530 | 650 | 592 | 218 | 0 | 1990 |
 
-## Last 7 days (961 companies)
+## Last 7 days (846 companies)
 
-### SF Bay Area (315)
-- **SpaceX** - 314 role(s), latest 2026-12-11 - _Aerospace Software Engineer (Starfall)_
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **Meta** - 131 role(s), 130 intern, latest 2026-12-11 - _Research Scientist Intern - Robotics_
-- **Openai** - 128 role(s), 1 intern, latest 2026-12-15 - _Data Scientist, Integrity_
-- **TikTok** - 116 role(s), 116 intern, latest 2026-12-11 - _Machine Learning Engineer Intern - E-Commerce Recommendation Mall_
-- **Kla** - 106 role(s), 91 intern, latest 2026-12-15 - _Software Engineering Intern_
-- **Tesla** - 98 role(s), 98 intern, latest 2026-12-14 - _Factory Firmware Integration Intern - Energy Engineering_
-- **Roblox** - 96 role(s), 2 intern, latest 2026-12-15 - _[2027] Applied Scientist - PhD Intern_
-- **Snowflake** - 78 role(s), 9 intern, latest 2026-12-09 - _Staff Software Engineer - Compiler & Spark Runtime _
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Salesforce** - 69 role(s), 20 intern, latest 2026-12-15 - _Senior Software Engineer, Data Infrastructure_
-- **Capitalone** - 66 role(s), latest 2026-12-15 - _Staff Full-Stack Engineer_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Zoox** - 61 role(s), 24 intern, latest 2026-12-10 - _AI Engineering Intern, Operational Safety [Summer 2027]_
-- **Expedia** - 59 role(s), 4 intern, latest 2026-12-15 - _Software Development Engineer III_
-- **Microsoft** - 53 role(s), 53 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **ByteDance** - 52 role(s), 52 intern, latest 2026-12-08 - _Research Scientist Intern - Seed Responsible AI_
-- **Visa** - 50 role(s), 45 intern, latest 2026-12-14 - _Senior Director, Data Science & Analytics_
-- **Lucid Motors** - 48 role(s), 17 intern, latest 2026-12-11 - _CMM Programmer_
-- **Walmart** - 48 role(s), 6 intern, latest 2026-12-15 - _Summer 2027 Intern: Intern: Sr Data Science_
-- **Zscaler** - 48 role(s), latest 2026-12-14 - _AI Tech Lead - AI Detection and Response_
-- **Clera** - 45 role(s), 2 intern, latest 2026-12-15 - _AI Engineer, Core Product_
-- **Latchbio** - 44 role(s), latest 2026-12-15 - _AI Biologist - Proteomics_
-- **Waymo** - 42 role(s), 42 intern, latest 2026-12-09 - _Software Engineer Intern - MS/PhD_
-- **Skydio** - 41 role(s), 29 intern, latest 2026-12-14 - _Wireless Software Engineer_
-- **ASML** - 40 role(s), 40 intern, latest 2026-12-11 - _Frontend Developer Intern_
-- **Reddit** - 40 role(s), latest 2026-12-11 - _Analytics Engineer_
-- **Robinhood** - 39 role(s), 4 intern, latest 2026-12-15 - _Android Engineer, Crypto Core Trading_
-- **Wayve** - 39 role(s), 2 intern, latest 2026-12-12 - _Staff / Senior Machine Learning Engineer, Reinforcement Learning_
-- **NVIDIA** - 38 role(s), 38 intern, latest 2026-12-10 - _PhD Research Intern - Quantum Simulation and AI_
-- **Rivian** - 37 role(s), 37 intern, latest 2026-12-10 - _Supply Chain Data, AI and Business Intelligence Co-op Intern_
-- **Affirm** - 35 role(s), 4 intern, latest 2026-12-11 - _Analyst, Early Career (Full Stack)_
-- **DoorDash USA** - 34 role(s), 3 intern, latest 2026-12-07 - _Autonomy Platform Engineer_
-- **Applied** - 32 role(s), latest 2026-12-15 - _Software Engineer - Low Speed Motion Planning & Control_
-- **Crusoe** - 32 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
-- **PlayStation Global** - 32 role(s), latest 2026-12-08 - _Animation Tools Programmer_
-- **ATOMS Careers page** - 31 role(s), 2 intern, latest 2026-12-14 - _AI Research Intern (PhD)_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Paccar** - 29 role(s), 29 intern, latest 2026-12-10 - _Warranty Data Analyst Intern_
-- **Ramp** - 29 role(s), 8 intern, latest 2026-12-14 - _Senior Engineer, Backend, Vendor Management_
-- **Hp** - 28 role(s), 19 intern, latest 2026-12-15 - _Software Internship Roles - HP Solutions (HPS)_
-- **Natera** - 28 role(s), 1 intern, latest 2026-12-07 - _Associate Director of Bioinformatics (Oncology Algorithms)_
-- **Nokia** - 28 role(s), 28 intern, latest 2026-12-11 - _Software Development Co-op - AI Assisted_
-- **Stripe** - 28 role(s), 5 intern, latest 2026-12-11 - _AI Engineer_
-- **Lila Sciences** - 27 role(s), 5 intern, latest 2026-12-09 - _Associate Director/Director, Frontier and AI Product Counsel_
-- **Roku** - 27 role(s), 3 intern, latest 2026-12-11 - _AI Software Engineer, Early Careers_
-- **DigitalOcean** - 26 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
-- **DocuSign** - 26 role(s), 26 intern, latest 2026-12-12 - _Software Engineer Intern - Self-Service Directory Diagnostics_
-- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
-- **Databricks** - 25 role(s), 3 intern, latest 2026-12-14 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
-- **Intel** - 25 role(s), 25 intern, latest 2026-12-14 - _Software Research Intern - PhD_
-- **Perplexity** - 25 role(s), latest 2026-12-13 - _Member of Technical Staff (Software Engineer, Cybersecurity Products)_
-- **Verkada** - 25 role(s), latest 2026-12-07 - _Backend Engineer - Connectivity_
-- **1Password** - 24 role(s), 15 intern, latest 2026-12-11 - _Senior Developer, Developer Ecosystems_
-- **CHAOS Industries** - 24 role(s), latest 2026-12-09 - _Embedded SW/Firmware Design Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Harvey** - 23 role(s), 2 intern, latest 2026-12-14 - _Staff Software Engineer, Backend Platform_
-- **Samsung** - 23 role(s), 23 intern, latest 2026-12-08 - _Power-Thermal Simulation Software Engineer Intern_
-- **Veeam Software** - 23 role(s), 3 intern, latest 2026-12-08 - _C# Developer_
-- **Airwallex** - 22 role(s), latest 2026-12-09 - _Staff Data Scientist, Algorithm, Growth_
-- **Brex** - 22 role(s), 2 intern, latest 2026-12-11 - _Data Scientist II, Applied ML_
-- **Hewlett Packard Enterprise** - 22 role(s), 22 intern, latest 2026-12-10 - _Cloud Developer Intern_
-- **Samsara** - 22 role(s), 3 intern, latest 2026-12-14 - _Applied Scientist, Safety AI_
-- **Notion** - 21 role(s), 9 intern, latest 2026-12-09 - _Software Engineer, User Database Infrastructure_
-- **Illumio** - 20 role(s), 4 intern, latest 2026-12-10 - _Sr. Staff Data Engineer _
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Woven By Toyota** - 20 role(s), 1 intern, latest 2026-12-08 - _AI プラットフォームエンジニア (MLOps/LLMOps)_
-- **Figma** - 19 role(s), 8 intern, latest 2026-12-14 - _AI Engineer_
-- **Airbnb** - 18 role(s), 2 intern, latest 2026-12-14 - _Engineering Manager, External Search & AI Optimization_
-- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
-- **BILL** - 18 role(s), latest 2026-12-12 - _Senior Data & AI Automation Analyst_
-- **Cadence** - 18 role(s), 9 intern, latest 2026-12-15 - _Intern Product Validation Engineering: AI Quality Assurance (QA)_
-- **Gusto, Inc.** - 18 role(s), 2 intern, latest 2026-12-11 - _Infrastructure Engineer_
-- **Lambda** - 18 role(s), latest 2026-12-15 - _Staff Software Engineer - Infrastructure Storage_
-- **Plaid** - 18 role(s), latest 2026-12-10 - _Senior Analytics Engineer_
-- **Commure** - 17 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
-- **Decagon** - 17 role(s), latest 2026-12-09 - _Software Engineer, Developer Platform_
-- **Genentech** - 17 role(s), 17 intern, latest 2026-12-14 - _Applied GenAI Scientist Intern - GenAI Applications_
-- **Reliable Robotics** - 17 role(s), 5 intern, latest 2026-12-08 - _Simulation Software Engineer_
-- **Tencent** - 17 role(s), 5 intern, latest 2026-12-12 - _Tencent Cloud - (Senior) AI & LLM Solution Architect_
-- **Xdof** - 17 role(s), latest 2026-12-07 - _Member of Technical Staff, Forward Deployed Engineer (FDE) _
-- **ALTEN Technology USA** - 16 role(s), latest 2026-12-08 - _Data Analyst / Architect_
-- **Baseten** - 16 role(s), latest 2026-12-11 - _Base Labs Research Scientist - RL Environments_
-- **Hinge Health** - 16 role(s), latest 2026-12-08 - _Senior Software Engineer, Full Stack_
-- **New Leaf Energy, Inc.** - 16 role(s), latest 2026-12-14 - _Associate Project Developer, Mid-Atlantic_
-- **Peregrine Technologies** - 16 role(s), latest 2026-12-15 - _Applied AI Engineering Lead_
-- **Smartsheet** - 16 role(s), 9 intern, latest 2026-12-11 - _Employee Data Analyst (Hybrid Eligible - Costa Rica)_
-- **Tri** - 16 role(s), 12 intern, latest 2026-12-11 - _Accelerated Science Intern, Machine Learning/Agentic AI_
-- **Turo** - 16 role(s), latest 2026-12-11 - _Senior Software Engineer, Platform Engineering_
-- **Vailexa ** - 16 role(s), latest 2026-12-14 - _AI Customer Assurance Engineer / AI Product Support Engineer_
-- **Coupang** - 15 role(s), latest 2026-12-14 - _Director, Back-end Engineering_
-- **Samsung Research America** - 15 role(s), 9 intern, latest 2026-12-10 - _Android Systems Security Engineer _
+### SF Bay Area (264)
+- **SpaceX** - 328 role(s), latest 2026-12-21 - _Aerospace Software Engineer (Starfall)_
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Meta** - 134 role(s), 133 intern, latest 2026-12-17 - _Research Scientist Intern - Robotics_
+- **Openai** - 134 role(s), 1 intern, latest 2026-12-18 - _Software Engineer, Youth Well-Being_
+- **TikTok** - 117 role(s), 117 intern, latest 2026-12-16 - _Data Engineer Intern - Data Platform - TikTok BP_
+- **Tesla** - 103 role(s), 103 intern, latest 2026-12-21 - _Software Engineer Industrial Firmware Intern - Energy Engineering_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Roblox** - 101 role(s), 2 intern, latest 2026-12-18 - _[2027] Applied Scientist - PhD Intern_
+- **KLA** - 78 role(s), 78 intern, latest 2026-12-14 - _Software Engineer Intern_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **Snowflake** - 71 role(s), 9 intern, latest 2026-12-18 - _Staff Software Engineer - Compiler & Spark Runtime _
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Zoox** - 63 role(s), 24 intern, latest 2026-12-17 - _AI Engineering Intern, Operational Safety [Summer 2027]_
+- **Microsoft** - 62 role(s), 62 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Salesforce** - 60 role(s), 16 intern, latest 2026-12-21 - _Staff Software Engineer, Data Infrastructure_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **Clera** - 57 role(s), 2 intern, latest 2026-12-21 - _Senior Member of Technical Staff, Full Stack_
+- **Robinhood** - 54 role(s), 4 intern, latest 2026-12-18 - _Android Engineer, Crypto Core Trading_
+- **Lucid Motors** - 44 role(s), 17 intern, latest 2026-12-15 - _CMM Programmer_
+- **ASML** - 42 role(s), 42 intern, latest 2026-12-21 - _Frontend Developer Intern_
+- **Skydio** - 42 role(s), 29 intern, latest 2026-12-15 - _Wireless Software Engineer_
+- **Latchbio** - 40 role(s), latest 2026-12-15 - _AI Biologist - Metagenomics_
+- **NVIDIA** - 40 role(s), 40 intern, latest 2026-12-15 - _PhD Research Intern - Quantum Simulation and AI_
+- **Walmart** - 39 role(s), 5 intern, latest 2026-12-21 - _Summer 2027 Intern: Intern: Sr Data Science_
+- **Affirm** - 36 role(s), 4 intern, latest 2026-12-18 - _Analyst, Early Career (Full Stack)_
+- **Reddit** - 35 role(s), latest 2026-12-16 - _Analytics Engineer_
+- **Paccar** - 34 role(s), 34 intern, latest 2026-12-17 - _Warranty Data Analyst Intern_
+- **Micron Technology** - 33 role(s), 33 intern, latest 2026-12-18 - _AI Engineer Intern - SMAI TD AI Engineering Team_
+- **PlayStation Global** - 32 role(s), latest 2026-12-18 - _Animation Tools Programmer_
+- **Mercor** - 31 role(s), 7 intern, latest 2026-12-21 - _Software Engineer, Enterprise Applied AI_
+- **Nokia** - 30 role(s), 30 intern, latest 2026-12-17 - _AI R&D Engineer Co-op_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Intel** - 27 role(s), 27 intern, latest 2026-12-16 - _Software Research Intern - PhD_
+- **Applied** - 26 role(s), latest 2026-12-16 - _Software Engineer - Low Speed Motion Planning & Control_
+- **CHAOS Industries** - 26 role(s), latest 2026-12-19 - _Embedded SW/Firmware Design Engineer_
+- **Hp** - 26 role(s), 18 intern, latest 2026-12-18 - _Software Engineering - Distributed Agentic AI Systems_
+- **Natera** - 26 role(s), 1 intern, latest 2026-12-17 - _Associate Director, Computational Biology - Translational Research_
+- **Perplexity** - 26 role(s), latest 2026-12-18 - _Member of Technical Staff (Software Engineer, Cybersecurity Products)_
+- **Paloaltonetworks** - 25 role(s), latest 2026-12-21 - _Senior Staff Forward Deployed Engineer_
+- **Smartsheet** - 25 role(s), 18 intern, latest 2026-12-16 - _Employee Data Analyst (Hybrid Eligible - Costa Rica)_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **Klaviyo** - 24 role(s), 6 intern, latest 2026-12-18 - _Director of Engineering, Mobile Channels_
+- **Proofpoint** - 24 role(s), 23 intern, latest 2026-12-21 - _AI Program Intern_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Roche** - 23 role(s), 11 intern, latest 2026-12-21 - _2027 Summer Intern - AI Foundational Research (AIBT, DELTA)_
+- **Cisco** - 22 role(s), 22 intern, latest 2026-12-18 - _Software Engineer Full Stack / Backend 1 Intern_
+- **Ramp** - 22 role(s), 7 intern, latest 2026-12-14 - _AI Solutions Engineer_
+- **Veeam Software** - 22 role(s), 3 intern, latest 2026-12-18 - _C# Developer_
+- **Genentech** - 21 role(s), 21 intern, latest 2026-12-21 - _Applied GenAI Scientist Intern - GenAI Applications_
+- **Illumio** - 21 role(s), 4 intern, latest 2026-12-16 - _Member of Technical Staff II - Architecture_
+- **Samsara** - 21 role(s), 3 intern, latest 2026-12-17 - _Applied Scientist, Safety AI_
+- **Woven By Toyota** - 21 role(s), 3 intern, latest 2026-12-16 - _AI/MLエンジニア・Digital Twin Platform（インターンシップ）_
+- **Corsair** - 20 role(s), 20 intern, latest 2026-12-18 - _Data Scientist Intern_
+- **Globalfoundries** - 20 role(s), 13 intern, latest 2026-12-18 - _Intern - AI Runtime Software_
+- **Notion** - 20 role(s), 9 intern, latest 2026-12-17 - _Software Engineer, Infrastructure Security_
+- **Lambda** - 19 role(s), latest 2026-12-18 - _Senior Systems Engineer - Enterprise AI Platforms_
+- **Airbnb** - 18 role(s), 3 intern, latest 2026-12-21 - _Engineering Manager, External Search & AI Optimization_
+- **Plaid** - 18 role(s), latest 2026-12-17 - _Senior Analytics Engineer_
+- **Verizon** - 18 role(s), latest 2026-12-21 - _Principal Forward Deployed AI Engineer_
+- **Apple** - 17 role(s), 12 intern, latest 2026-12-18 - _SoC Machine Learning Software Engineer Intern_
+- **Fiserv** - 17 role(s), latest 2026-12-21 - _Software Development Engineering - Advisor I_
+- **Harvey** - 17 role(s), 2 intern, latest 2026-12-14 - _Staff Software Engineer, Backend Platform_
+- **Hinge Health** - 17 role(s), latest 2026-12-15 - _Senior Software Engineer, Full Stack_
+- **Muon Space** - 17 role(s), 8 intern, latest 2026-12-18 - _Flight Software Engineering Intern (Summer 2027)_
+- **Nuro** - 17 role(s), latest 2026-12-18 - _Embedded Software Engineer_
+- **Samsung Research America** - 17 role(s), 9 intern, latest 2026-12-17 - _Android Systems Security Engineer _
+- **Twitch** - 17 role(s), 4 intern, latest 2026-12-18 - _Applied Scientist_
+- **Writer** - 17 role(s), latest 2026-12-16 - _AI transformation lead (Central)_
+- **Figma** - 16 role(s), 5 intern, latest 2026-12-14 - _AI Engineer_
+- **Turo** - 16 role(s), latest 2026-12-18 - _Senior Software Engineer, Platform Engineering_
+- **Applied Materials** - 15 role(s), 15 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Commure** - 15 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
+- **Decagon** - 15 role(s), latest 2026-12-15 - _Software Engineer, Developer Platform_
+- **Gusto, Inc.** - 15 role(s), 2 intern, latest 2026-12-18 - _Client Platform Engineer_
+- **Handshake** - 15 role(s), 3 intern, latest 2026-12-17 - _Software Engineer I, Promotions_
+- **Intuitive Surgical** - 15 role(s), 15 intern, latest 2026-12-17 - _AI Research Intern_
+- **Marvell** - 15 role(s), 15 intern, latest 2026-12-21 - _AI engineer intern_
+- **Path Robotics** - 15 role(s), 2 intern, latest 2026-12-16 - _Data Engineer_
+- **Vailexa ** - 15 role(s), latest 2026-12-18 - _AI Customer Assurance Engineer / AI Product Support Engineer_
 - **42Dot** - 14 role(s), 3 intern, latest 2026-12-15 - _Sr. Staff Firmware Engineer_
-- **Beaconai** - 14 role(s), latest 2026-12-12 - _Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)_
-- **Fluidstack** - 14 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
-- **Hadrian Automation** - 14 role(s), latest 2026-12-08 - _All Levels:  Frontend Software Engineer_
-- **Innodata Inc.** - 14 role(s), latest 2026-12-07 - _AI Agentic Workflow Reviewer_
-- **Path Robotics** - 14 role(s), 2 intern, latest 2026-12-08 - _Data Engineer_
-- **Zeta Global** - 14 role(s), latest 2026-12-11 - _Lead Data Engineer_
-- **Elevenlabs** - 13 role(s), latest 2026-12-14 - _Full-Stack Engineer (Backend Leaning)_
-- **Fivetran ** - 13 role(s), latest 2026-12-11 - _AI Technical Engineer_
-- **Handshake** - 13 role(s), latest 2026-12-14 - _Member of Technical Staff, Post-Training_
-- **Intuitive Surgical** - 13 role(s), 13 intern, latest 2026-12-07 - _AI Research Intern_
-- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
-- **Edison%20Scientific** - 12 role(s), latest 2026-12-14 - _Member of Technical Staff, DMPK Scientist_
-- **Life360** - 12 role(s), latest 2026-12-11 - _Principal Agentic Engineer, AI Ecosystem_
-- **Mercury** - 12 role(s), 3 intern, latest 2026-12-14 - _Data Science Manager - GTM_
+- **ALTEN Technology USA** - 14 role(s), latest 2026-12-16 - _ADAS-  Software Engineer_
+- **Elevenlabs** - 14 role(s), latest 2026-12-18 - _Full-Stack Engineer (Backend Leaning)_
+- **Genpact** - 14 role(s), latest 2026-12-21 - _Sr. Engineer, Cloud & Infra Services 4B_
+- **Blackrock** - 13 role(s), 1 intern, latest 2026-12-15 - _Lead Full Stack Engineer, Vice President - SMA Solutions_
+- **Cobot** - 13 role(s), 11 intern, latest 2026-12-17 - _SWE Intern, Platform_
+- **Cohere** - 13 role(s), latest 2026-12-15 - _Member of Technical Staff, Search_
+- **Coupang** - 13 role(s), latest 2026-12-14 - _Director, Back-end Engineering_
+- **Edison%20Scientific** - 13 role(s), latest 2026-12-18 - _Member of Technical Staff, DMPK Scientist_
+- **Lockheed Martin** - 13 role(s), 13 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **New Leaf Energy, Inc.** - 13 role(s), latest 2026-12-15 - _Associate Project Developer, Mid-Atlantic_
+- **Planet** - 13 role(s), 8 intern, latest 2026-12-17 - _Geospatial Data Scientist_
+- **Scout Motors** - 13 role(s), latest 2026-12-16 - _AI Infrastructure Engineer_
+- **Simspace Corporation** - 13 role(s), latest 2026-12-18 - _Hybrid Infrastructure Engineer_
+- **Agility Robotics** - 12 role(s), latest 2026-12-16 - _AI Research Engineer III_
+- **Embedding Vc** - 12 role(s), latest 2026-12-18 - _Member of Technical Staff, Applied Research_
+- **Fivetran ** - 12 role(s), latest 2026-12-18 - _AI Technical Engineer_
+- **Hadrian Automation** - 12 role(s), latest 2026-12-18 - _All Levels:  Frontend Software Engineer_
+- **Life360** - 12 role(s), latest 2026-12-15 - _Principal Agentic Engineer, AI Ecosystem_
 - **Plaud** - 12 role(s), latest 2026-12-14 - _Backend Engineer_
-- **Proofpoint** - 12 role(s), 12 intern, latest 2026-12-11 - _AI Program Intern_
-- **Scout Motors** - 12 role(s), latest 2026-12-14 - _AI Infrastructure Engineer_
-- **Stryker** - 12 role(s), 2 intern, latest 2026-12-10 - _Senior Software Engineer_
-- **Abridge** - 11 role(s), 3 intern, latest 2026-12-14 - _Member of Technical Staff, Machine Learning_
-- **Apptronik** - 11 role(s), latest 2026-12-10 - _Research Engineer - Dexterous Sim-to-Real_
-- **Armadin** - 11 role(s), 3 intern, latest 2026-12-10 - _Senior Red Team Operator, AI/LLM_
-- **Hark** - 11 role(s), latest 2026-12-14 - _Member of Technical Staff, Computer-Use Agents_
-- **Robert Bosch Venture Capital** - 11 role(s), 11 intern, latest 2026-12-07 - _AI Engineering Intern_
-- **Samsung Semiconductor** - 11 role(s), 11 intern, latest 2026-12-08 - _Systems Software Engineering Intern_
-- **Tenstorrent** - 11 role(s), 6 intern, latest 2026-12-11 - _Datacenter & Agentic AI Workload Performance Optimization Engineer_
-- **Texas Instruments** - 11 role(s), 11 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
+- **Tenstorrent** - 12 role(s), 6 intern, latest 2026-12-16 - _Datacenter & Agentic AI Workload Performance Optimization Engineer_
+- **Snorkel AI** - 11 role(s), 2 intern, latest 2026-12-18 - _Director, Coding Fellows_
+- **Trm Labs** - 11 role(s), latest 2026-12-17 - _Senior Software Engineer, Data Infrastructure (RDBMS) _
+- **Trustly** - 11 role(s), latest 2026-12-18 - _Staff Software Engineer, Payment Gateway_
 - **Workday** - 11 role(s), 10 intern, latest 2026-12-14 - _Machine Learning Engineer Intern_
-- **Alarm.com** - 10 role(s), latest 2026-12-09 - _Cloud Systems Engineer_
-- **Amplitude** - 10 role(s), latest 2026-12-14 - _Staff Software Engineer - iOS SDK _
+- **Abridge** - 10 role(s), 2 intern, latest 2026-12-18 - _Member of Technical Staff, Machine Learning_
+- **Aerovect** - 10 role(s), latest 2026-12-21 - _Staff Full Stack Engineer, Infrastructure _
+- **Alarm.com** - 10 role(s), latest 2026-12-17 - _Cloud Systems Engineer_
+- **Benchling** - 10 role(s), 3 intern, latest 2026-12-18 - _Research Engineer, Model Evaluation and Improvement_
 - **Bloom Energy** - 10 role(s), 10 intern, latest 2026-12-14 - _Data Science Intern_
-- **Earlywarning** - 10 role(s), latest 2026-12-14 - _Staff Engineer - Platform Engineering_
-- **Fictiv** - 10 role(s), latest 2026-12-09 - _AI Ops Engineer_
-- **G2** - 10 role(s), 4 intern, latest 2026-12-07 - _Software Engineering Director, Agentic Evaluations_
-- **Hercules** - 10 role(s), latest 2026-12-11 - _Staff Software Engineer, Product_
-- **Lockheed Martin** - 10 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **Niantic Spatial** - 10 role(s), 3 intern, latest 2026-12-11 - _Staff/Senior Staff Computer Vision Engineer - Map team_
-- **Quindar** - 10 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
-- **Socure** - 10 role(s), latest 2026-12-11 - _Staff Backend Engineer_
-- **Trustly** - 10 role(s), latest 2026-12-07 - _Staff Software Engineer, Payment Gateway_
-- **Turing** - 10 role(s), latest 2026-12-07 - _AI Engagement Lead (Enterprise AI Daniel)_
-- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+- **Etched** - 10 role(s), 4 intern, latest 2026-12-18 - _Chip Simulation Software Engineer_
+- **Faire** - 10 role(s), 1 intern, latest 2026-12-16 - _Senior Analytics Engineer - Retailer Growth_
+- **Figure** - 10 role(s), 7 intern, latest 2026-12-16 - _AI Electrical Engineer_
+- **Hark** - 10 role(s), latest 2026-12-14 - _Member of Technical Staff, Computer-Use Agents_
+- **Lyft** - 10 role(s), 2 intern, latest 2026-12-17 - _Applied Scientist Intern, PhD (Summer 2027)_
+- **Parallel** - 10 role(s), latest 2026-12-17 - _GTM, AI-Native_
+- **Robots and Pencils** - 10 role(s), latest 2026-12-16 - _Principal AI Architect_
+- **Superhuman%20Platform%20Inc** - 10 role(s), 1 intern, latest 2026-12-17 - _Software Engineer, Full-Stack - Growth Platform_
+- **Xero** - 10 role(s), latest 2026-12-18 - _Staff/Lead Software Engineer, Payments_
+- **1X** - 9 role(s), latest 2026-12-20 - _Staff Firmware Engineer — Charger_
+- **Amplitude** - 9 role(s), latest 2026-12-16 - _Staff Software Engineer - iOS SDK _
+- **AssemblyAI** - 9 role(s), latest 2026-12-21 - _Applied AI Engineer_
 - **Fal Ai** - 9 role(s), latest 2026-12-15 - _Machine Learning Engineer, Safety_
-- **Foundational%20Industries** - 9 role(s), latest 2026-12-11 - _Member of Technical Staff - Machine Learning Software Engineer_
-- **Robots and Pencils** - 9 role(s), latest 2026-12-14 - _ Principal Applied Scientist _
-- **Samsung Research America Internship** - 9 role(s), 9 intern, latest 2026-12-10 - _2027 Spring/Summer Intern, Computer Vision_
-- **Snorkel AI** - 9 role(s), 1 intern, latest 2026-12-15 - _Director, Coding Fellows_
+- **Intuitive** - 9 role(s), 9 intern, latest 2026-12-16 - _Data Science Intern_
+- **Rivet** - 9 role(s), 1 intern, latest 2026-12-17 - _Senior Software Engineer, SLAM/VIO_
+- **Tanium** - 9 role(s), 1 intern, latest 2026-12-18 - _AI Data Scientist Intern - Summer 2027 _
+- **Triumph Arcade** - 9 role(s), latest 2026-12-18 - _Software Engineer (Operations Technology & Automation)_
+- **Turing** - 9 role(s), latest 2026-12-18 - _AI Engagement Lead (Enterprise AI Daniel)_
+- **Vercel** - 9 role(s), latest 2026-12-16 - _Security Software Engineer, Detection & Response_
 - **Air** - 8 role(s), latest 2026-12-14 - _AI Engineer, Internal Enablement & Productivity_
 - **Analog Devices** - 8 role(s), 8 intern, latest 2026-12-14 - _Machine Learning for Computational Sensing Research Intern_
-- **Astera** - 8 role(s), latest 2026-12-11 - _Full-Stack Robotics & AI Engineer_
-- **Axion** - 8 role(s), latest 2026-12-14 - _AI Deployment Strategist _
-- **Chime Financial, Inc** - 8 role(s), latest 2026-12-09 - _Director, Data Engineering_
-- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
-- **Coderabbit** - 8 role(s), 4 intern, latest 2026-12-07 - _Software Engineer - Enterprise Engineering_
-- **Crunchyroll, LLC** - 8 role(s), latest 2026-12-12 - _Senior Software Engineer_
-- **Fireworks** - 8 role(s), latest 2026-12-14 - _Developer Advocate_
-- **Heartflow** - 8 role(s), 3 intern, latest 2026-12-07 - _Platform Engineering Intern (Summer 2027)_
-- **Pinterest** - 8 role(s), 8 intern, latest 2026-12-07 - _Machine Learning Intern_
+- **Crowdstrike** - 8 role(s), 2 intern, latest 2026-12-17 - _Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)_
+- **Fireworks** - 8 role(s), latest 2026-12-16 - _Member of Technical Staff, Developer Experience _
+- **Five9** - 8 role(s), latest 2026-12-16 - _Manager, AI & Automation Solutions_
+- **Goaly** - 8 role(s), 5 intern, latest 2026-12-17 - _Founding Senior Applied AI Engineer_
+- **Headway** - 8 role(s), latest 2026-12-18 - _Senior Data Scientist_
+- **Langchain** - 8 role(s), latest 2026-12-17 - _Software Engineering Manager, Enterprise Readiness & Identity_
+- **Liquid Ai** - 8 role(s), latest 2026-12-15 - _Member of Technical Staff - Applied ML, Audio_
+- **Navan** - 8 role(s), latest 2026-12-16 - _AI Architect_
+- **Niantic Spatial** - 8 role(s), 3 intern, latest 2026-12-17 - _Staff Computer Vision Engineer - Map team_
+- **NICE** - 8 role(s), latest 2026-12-17 - _AI Interactions Engineer, CX_
+- **Pragmatike** - 8 role(s), latest 2026-12-21 - _Forward Deployed Engineer – Networking_
+- **Quindar** - 8 role(s), latest 2026-12-14 - _Cleared Full Stack Engineer_
 - **Revel** - 8 role(s), 4 intern, latest 2026-12-14 - _Full Stack Software Engineer (Mid-Staff)_
-- **Suno** - 8 role(s), latest 2026-12-08 - _Senior / Staff Software Engineer, AI Leverage_
-- **Zocdoc** - 8 role(s), latest 2026-12-07 - _Senior Software Engineer, Data_
-- **Altana ** - 7 role(s), latest 2026-12-07 - _Principal Platform Engineer_
-- **Cowboyspace** - 7 role(s), 1 intern, latest 2026-12-09 - _Software Engineer_
-- **Goaly** - 7 role(s), 5 intern, latest 2026-12-09 - _Founding Senior Applied AI Engineer_
-- **Grow Therapy** - 7 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
-- **Kira** - 7 role(s), 1 intern, latest 2026-12-10 - _Senior Software Engineer (Frontend Focus)_
-- **Kong** - 7 role(s), latest 2026-12-14 - _Site Reliability Engineer 2_
-- **Lyft** - 7 role(s), 2 intern, latest 2026-12-10 - _Applied Scientist Intern, PhD (Summer 2027)_
-- **Namespace** - 7 role(s), latest 2026-12-11 - _Infrastructure Software Engineer_
-- **NICE** - 7 role(s), latest 2026-12-11 - _AI Software Engineer _
-- **Poshmark** - 7 role(s), latest 2026-12-14 - _Software Engineer II, Cloud Platform_
-- **Ripple ** - 7 role(s), latest 2026-12-14 - _Manager, Software Engineering - Payments _
-- **6Sense** - 6 role(s), latest 2026-12-10 - _Sr. AI Engineer_
-- **Asana** - 6 role(s), 1 intern, latest 2026-12-10 - _Senior Staff Engineer, AI_
-- **Bosch Home Comfort** - 6 role(s), 6 intern, latest 2026-12-10 - _Robot Learning Intern_
-- **Brigade Health** - 6 role(s), latest 2026-12-11 - _Geriatric Primary Care NP/PA (Mobile Practice)_
-- **DiDi Labs** - 6 role(s), latest 2026-12-12 - _Machine Learning Engineer - Agentic AI_
-- **Ellipsis Health** - 6 role(s), latest 2026-12-10 - _Lead Data Platform Engineer_
-- **Espace** - 6 role(s), latest 2026-12-08 - _Core Software Engineer_
-- **Exa** - 6 role(s), latest 2026-12-08 - _Research Engineer, Index Intelligence_
+- **Rillet** - 8 role(s), latest 2026-12-17 - _Staff Software Engineer, Platform Engineering_
+- **Ripple ** - 8 role(s), latest 2026-12-16 - _Manager, Software Engineering - Payments _
+- **Shield** - 8 role(s), 8 intern, latest 2026-12-15 - _Embedded Firmware Intern_
+- **Suno** - 8 role(s), latest 2026-12-18 - _Senior / Staff Software Engineer, AI Leverage_
+- **Unconventional, Inc.** - 8 role(s), latest 2026-12-18 - _AI Silicon, Analog CAD Engineer_
+- **AXS** - 7 role(s), latest 2026-12-15 - _Director, Software Engineering - Resale, Upgrades & Marketplace _
+- **Disney** - 7 role(s), 7 intern, latest 2026-12-19 - _Product & Technology Software Engineering Intern_
+- **Hippocratic%20Ai** - 7 role(s), latest 2026-12-18 - _Senior Engineer, Reinforcement Learning_
+- **Kira** - 7 role(s), 2 intern, latest 2026-12-18 - _Staff Software Engineer (Infrastructure & Platform)_
+- **SK hynix memory solutions America Inc.** - 7 role(s), 2 intern, latest 2026-12-17 - _Embedded Software Engineer Intern_
+- **Xona Space** - 7 role(s), 1 intern, latest 2026-12-18 - _Sr. Software Engineer - Build & Release_
+- **Aircall.io, Inc.** - 6 role(s), latest 2026-12-15 - _Director, Data Engineering_
+- **Akasa** - 6 role(s), latest 2026-12-17 - _Sr. Software Engineer, Backend_
+- **Axion** - 6 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
+- **Blink Health** - 6 role(s), latest 2026-12-15 - _Senior Software Development in Test_
+- **Delinea** - 6 role(s), latest 2026-12-17 - _Senior Software Engineer - Identity Graph_
+- **Dyna Robotics** - 6 role(s), latest 2026-12-15 - _Senior Firmware / Embedded Engineer_
+- **Ellipsis Health** - 6 role(s), latest 2026-12-19 - _Lead Data Platform Engineer_
 - **Footprint** - 6 role(s), latest 2026-12-14 - _Member of Technical Staff (Backend, Rust)_
-- **GoFundMe** - 6 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern, Masters or PHD Summer 2027_
-- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
-- **IonQ** - 6 role(s), latest 2026-12-15 - _Principal Distributed Systems Engineer_
-- **Langchain** - 6 role(s), latest 2026-12-14 - _Software Engineering Manager, Enterprise Readiness & Identity_
+- **Hud** - 6 role(s), 3 intern, latest 2026-12-16 - _Research Engineer, Simulation_
+- **Kong** - 6 role(s), latest 2026-12-14 - _Software Engineer_
+- **Marianaminerals** - 6 role(s), latest 2026-12-20 - _Sr. Data Scientist _
+- **Normalcomputing** - 6 role(s), latest 2026-12-21 - _Compiler Backend Engineer_
+- **Openart** - 6 role(s), latest 2026-12-18 - _Senior/Staff Software Engineer, Enterprise AI Platform_
+- **Plenful** - 6 role(s), latest 2026-12-15 - _Senior Full-Stack Engineer_
+- **Poshmark** - 6 role(s), latest 2026-12-15 - _Staff Software Engineer, Web_
 - **Radical Numerics** - 6 role(s), latest 2026-12-14 - _Member of Technical Staff, AI Engineering for Biosecurity_
-- **Seagate Technology** - 6 role(s), 6 intern, latest 2026-12-11 - _Software and Data Analytics Development Intern, AFM_
+- **Sephora** - 6 role(s), 6 intern, latest 2026-12-18 - _AI Automation Intern, WMS & DC Systems_
 - **SK hynix America** - 6 role(s), latest 2026-12-15 - _AI Compute & Storage Architect_
 - **Synopsys** - 6 role(s), 6 intern, latest 2026-12-14 - _R&D Intern - AI-Driven FPGA_
-- **Topsort** - 6 role(s), latest 2026-12-11 - _Designer, AI & Growth_
-- **Aircall.io, Inc.** - 5 role(s), latest 2026-12-11 - _Director, Data Engineering_
-- **Archer** - 5 role(s), latest 2026-12-12 - _Senior AI Research Engineer_
-- **Attain** - 5 role(s), latest 2026-12-09 - _Director of Site Reliability Engineering, Consumer_
-- **Blackline** - 5 role(s), latest 2026-12-09 - _Associate AI Developer, FinOps Platform_
+- **Blackline** - 5 role(s), latest 2026-12-16 - _Staff I Data Engineer_
 - **Celestica** - 5 role(s), 5 intern, latest 2026-12-15 - _Student Intern - Software & Hardware Engineer_
-- **Cloudzero** - 5 role(s), latest 2026-12-07 - _Staff / Principal Software Engineer_
-- **Delinea** - 5 role(s), latest 2026-12-14 - _Senior Software Development Engineer - Integrations_
-- **Dyna Robotics** - 5 role(s), latest 2026-12-12 - _Senior Firmware / Embedded Engineer_
-- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
+- **Clockwork.io** - 5 role(s), latest 2026-12-18 - _DevOps Engineer_
+- **Collaborative Robotics** - 5 role(s), 5 intern, latest 2026-12-16 - _Software Engineer Intern - Agentic Robotics_
+- **Datadog** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer_
+- **Datologyai** - 5 role(s), latest 2026-12-15 - _Software Engineer, Data Infrastructure & Distributed Systems_
+- **Distyl** - 5 role(s), latest 2026-12-16 - _AI Engineer (French Speaking) _
+- **Ditto** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer - Platform _
+- **Factory** - 5 role(s), latest 2026-12-17 - _Infrastructure Engineer_
+- **Fastly** - 5 role(s), latest 2026-12-15 - _Senior Customer Solutions Engineer, Cloud_
+- **Hitachi** - 5 role(s), 5 intern, latest 2026-12-17 - _Research Intern - Knowledge Engineering & Generative AI_
+- **IonQ** - 5 role(s), latest 2026-12-15 - _Principal Distributed Systems Engineer_
+- **itD Tech** - 5 role(s), latest 2026-12-15 - _Data Engineer – Data Infrastructure & eDiscovery-6387_
 - **Lightning AI** - 5 role(s), latest 2026-12-14 - _AI Stack Principal Software Engineer_
-- **Openart** - 5 role(s), latest 2026-12-15 - _Senior/Staff Software Engineer, Enterprise AI Platform_
-- **Outset** - 5 role(s), latest 2026-12-14 - _Backend Software Engineer_
-- **Pragmatike** - 5 role(s), latest 2026-12-08 - _Research Engineer, Simulation (SF)_
-- **Quince** - 5 role(s), latest 2026-12-14 - _Associate Color Developer - Home_
-- **Standardbots** - 5 role(s), latest 2026-12-10 - _Senior Embedded Software Engineer -Functional Safety _
-- **Voleon** - 5 role(s), latest 2026-12-11 - _Senior/Staff Software Engineer, Data Engineering_
-- **Xero** - 5 role(s), latest 2026-12-13 - _Staff/Lead Software Engineer, Payments_
-- **Adyen** - 4 role(s), latest 2026-12-08 - _Machine Learning Engineering Manager, Credit & Underwriting_
-- **Datologyai** - 4 role(s), latest 2026-12-10 - _Software Engineer, Infrastructure_
-- **Distyl** - 4 role(s), latest 2026-12-10 - _AI Engineer (French Speaking) _
-- **Fastly** - 4 role(s), latest 2026-12-11 - _Senior Customer Solutions Engineer, Cloud_
-- **Forward Networks** - 4 role(s), 4 intern, latest 2026-12-09 - _AI Engineering Intern_
-- **General Medicine** - 4 role(s), latest 2026-12-14 - _Full-stack Engineer (Boston)_
-- **Guidewire** - 4 role(s), latest 2026-12-14 - _Software Engineer - Cloud Data Platform_
-- **Highnote** - 4 role(s), latest 2026-12-08 - _Data Analyst _
-- **Imprint** - 4 role(s), latest 2026-12-11 - _Software BE Engineer - Payments & Messaging_
-- **Irhythmtech** - 4 role(s), latest 2026-12-09 - _Staff Software Design Quality Engineer_
-- **Launch Potato** - 4 role(s), latest 2026-12-10 - _Senior Engineer, Backend_
-- **Mesh** - 4 role(s), latest 2026-12-14 - _Infrastructure Engineer_
-- **Modal** - 4 role(s), latest 2026-12-07 - _Analytics Engineer_
-- **Overjet** - 4 role(s), latest 2026-12-10 - _Forward Deployed Engineer_
-- **Poesis** - 4 role(s), latest 2026-12-10 - _Head of AI_
-- **Ricursive%20Intelligence** - 4 role(s), latest 2026-12-07 - _Member of Technical Staff - Design Verification _
-- **Sciforium** - 4 role(s), latest 2026-12-08 - _Senior HPC & GPU Infrastructure Engineer_
-- **Scout AI** - 4 role(s), 4 intern, latest 2026-12-08 - _AI Engineer Intern - Fury Team_
-- **Sfcompute** - 4 role(s), latest 2026-12-09 - _Network Software Engineer_
-- **Slash Financial** - 4 role(s), latest 2026-12-11 - _Software Engineer, Product_
+- **Modal** - 5 role(s), latest 2026-12-18 - _Analytics Engineer_
+- **Nooks** - 5 role(s), 2 intern, latest 2026-12-17 - _Software Engineer, Intern_
+- **Quince** - 5 role(s), latest 2026-12-16 - _Associate Color Developer - Home_
+- **Sciforium** - 5 role(s), latest 2026-12-19 - _Software Engineer, Fullstack_
+- **Voleon** - 5 role(s), latest 2026-12-17 - _Senior/Staff Software Engineer, Data Engineering_
+- **BillionToOne** - 4 role(s), latest 2026-12-17 - _Bioinformatics Associate, Prenatal_
+- **Corcept Therapeutics** - 4 role(s), 2 intern, latest 2026-12-15 - _Associate Director, AWS Cloud Engineering_
+- **Doctronic** - 4 role(s), latest 2026-12-16 - _Senior Data Engineer_
+- **Gc Ai** - 4 role(s), latest 2026-12-17 - _Member of Technical Staff, Applied AI_
+- **Harmonic** - 4 role(s), 1 intern, latest 2026-12-16 - _Software Engineer, Infrastructure & Security_
+- **Kira Learning** - 4 role(s), 4 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Kodiak** - 4 role(s), latest 2026-12-16 - _DevOps Engineer - Infrastructure_
+- **Method** - 4 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
+- **Monaco** - 4 role(s), latest 2026-12-15 - _Fullstack Software Engineer, Frontend_
+- **Multiplylabs** - 4 role(s), latest 2026-12-16 - _Senior / Staff Software Engineer, Applications_
+- **Odysseyml** - 4 role(s), latest 2026-12-21 - _Member of Technical Staff, Diffusion World Models & Robotics_
+- **P 1%20Ai** - 4 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
+- **Pika** - 4 role(s), 4 intern, latest 2026-12-18 - _Growth Analytics Intern, Applied AI_
+- **Planet Labs** - 4 role(s), 4 intern, latest 2026-12-17 - _Software Engineer Intern - Enterprise AI_
+- **Playerzero** - 4 role(s), latest 2026-12-21 - _Director, Platform Engineering_
+- **Runlayer** - 4 role(s), latest 2026-12-16 - _Member of Technical Staff - Security_
+- **Standardbots** - 4 role(s), latest 2026-12-21 - _Senior Embedded Software Engineer -Functional Safety _
 - **Sunday** - 4 role(s), latest 2026-12-14 - _Robotics Systems Software Integration Engineer_
-- **Zuora** - 4 role(s), latest 2026-12-10 - _Manager, AI Platform Engineering_
-- **Amainc** - 3 role(s), latest 2026-12-09 - _Materials Research Engineer_
-- **Arc Institute** - 3 role(s), latest 2026-12-07 - _Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Ini_
+- **Thumbtack** - 4 role(s), latest 2026-12-18 - _Software Engineer, AI/ML Infrastructure _
+- **Volta** - 4 role(s), latest 2026-12-18 - _Team Lead, Platform Engineering _
+- **Ambrook** - 3 role(s), latest 2026-12-16 - _Software Engineer, Product_
+- **Anrok** - 3 role(s), latest 2026-12-16 - _Software Engineer_
+- **Brettonai** - 3 role(s), latest 2026-12-15 - _Software Engineer, Product_
 - **Chartahealth** - 3 role(s), 1 intern, latest 2026-12-14 - _Forward Deployed AI Engineer_
-- **Checkr** - 3 role(s), latest 2026-12-14 - _Senior AI Growth Lead_
-- **Ditto** - 3 role(s), latest 2026-12-08 - _Senior Forward Deployed Engineer - Platform _
-- **Doctronic** - 3 role(s), latest 2026-12-14 - _Senior Data Engineer_
-- **Ffive** - 3 role(s), latest 2026-12-15 - _Software Development Engineer III — Salesforce_
-- **Hypercubic** - 3 role(s), 3 intern, latest 2026-12-09 - _Founding Software Engineer (Backend) - Intern_
-- **Lanteris Space** - 3 role(s), 3 intern, latest 2026-12-09 - _Quality Engineering Intern, AI Integration & Data Analytics_
-- **Lovable** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer, Enterprise_
-- **Monaco** - 3 role(s), latest 2026-12-10 - _Fullstack Software Engineer, Frontend_
-- **Neuralconcept** - 3 role(s), latest 2026-12-07 - _Senior CAE and AI Expert_
-- **NewsBreak** - 3 role(s), latest 2026-12-09 - _Founding Creator GTM Lead, NDot AI_
-- **Oklo** - 3 role(s), latest 2026-12-09 - _Software Engineer II_
-- **Omnifold** - 3 role(s), latest 2026-12-09 - _Member of Technical Staff_
-- **Onoshealth** - 3 role(s), latest 2026-12-10 - _Lead Software Engineer (AI)_
-- **Periodic Labs** - 3 role(s), latest 2026-12-11 - _Research Scientist/Research Engineer, Midtraining_
-- **Runlayer** - 3 role(s), latest 2026-12-07 - _Member of Technical Staff - Security_
-- **Standinsurance** - 3 role(s), 1 intern, latest 2026-12-07 - _Machine Learning Engineer (Physics AI)_
-- **Stuut Ai** - 3 role(s), latest 2026-12-09 - _Member of the Technical Staff — Applied AI, Fullstack_
-- **Tamarindbio** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer / Technical Lead_
-- **TextNow, Inc.** - 3 role(s), latest 2026-12-11 - _Data Scientist_
-- **Universalagi** - 3 role(s), latest 2026-12-10 - _ML Engineer_
+- **Figure AI** - 3 role(s), 3 intern, latest 2026-12-16 - _Developer Productivity Intern_
+- **GEICO** - 3 role(s), 3 intern, latest 2026-12-21 - _TDP Software and AI Intern_
+- **Hyperbolic** - 3 role(s), latest 2026-12-17 - _Member of Technical Staff - Full Stack_
+- **Inferact** - 3 role(s), latest 2026-12-18 - _Member of Technical Staff, Production Site Reliability Engineer_
+- **Insitro** - 3 role(s), latest 2026-12-18 - _Full Stack Software Engineer, Lab Platform (LIMS)_
+- **Lancedb** - 3 role(s), latest 2026-12-18 - _Senior Software Engineer_
+- **Monolithicpower** - 3 role(s), 1 intern, latest 2026-12-17 - _iOS / iPadOS Engineering Intern_
+- **Numeral** - 3 role(s), latest 2026-12-16 - _Software Engineer, Infrastructure_
+- **Outset** - 3 role(s), latest 2026-12-14 - _Backend Software Engineer_
+- **Serval** - 3 role(s), latest 2026-12-19 - _Data Engineer_
+- **Toshiba America Electronic Components** - 3 role(s), 3 intern, latest 2026-12-17 - _Firmware Engineer Intern_
+- **Uber** - 3 role(s), 3 intern, latest 2026-12-19 - _Software Engineer Intern_
+- **Virtahealth** - 3 role(s), latest 2026-12-18 - _Senior Software Engineer - Client Lifecycle_
 - **Warp Sciences** - 3 role(s), 3 intern, latest 2026-12-14 - _Robot Learning Intern - Robotics Learning_
-- **Whop** - 3 role(s), latest 2026-12-07 - _Member of Technical Staff - Economic Intelligence_
-- **XPENG** - 3 role(s), 1 intern, latest 2026-12-11 - _Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL_
-- **XPENG Motors** - 3 role(s), 3 intern, latest 2026-12-07 - _AI Research Intern - Predictive World Model_
-- **Achira** - 2 role(s), latest 2026-12-07 - _Machine Learning Research Engineer (MLRE) — Data_
-- **BillionToOne** - 2 role(s), latest 2026-12-11 - _Bioinformatics Associate, Prenatal_
+- **Wonderschool** - 3 role(s), latest 2026-12-18 - _Forward Deployed Engineer – Applied AI_
+- **Workwhilejobs** - 3 role(s), latest 2026-12-17 - _Software Engineer, Fullstack_
+- **Amae Health** - 2 role(s), latest 2026-12-16 - _Staff Applied AI/ML Engineer - Clinical_
 - **Calyxo** - 2 role(s), latest 2026-12-13 - _Data Scientist (Biostatistics) - Remote, USA_
-- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
-- **Composio** - 2 role(s), latest 2026-12-08 - _Developer Relations Engineer_
-- **Constellation** - 2 role(s), latest 2026-12-08 - _Research Engineer_
+- **Classdojo** - 2 role(s), latest 2026-12-17 - _Senior Software Engineer, Product Engineering (Full Stack)_
+- **Composio** - 2 role(s), latest 2026-12-18 - _Developer Relations Engineer_
 - **Cyberhaven** - 2 role(s), latest 2026-12-14 - _Staff Software Engineer (Cloud API)_
-- **Ello** - 2 role(s), latest 2026-12-11 - _Software Engineer (Platform)_
 - **Encord** - 2 role(s), latest 2026-12-14 - _Forward Deployed Software Engineer_
-- **Endor Labs** - 2 role(s), latest 2026-12-10 - _Senior Platform Engineer - Infrastructure / MongoDB_
-- **Energy Solutions - USA** - 2 role(s), latest 2026-12-09 - _Workday Developer - Temporary (Hybrid - US)_
-- **Flex** - 2 role(s), 1 intern, latest 2026-12-07 - _Staff Data Scientist, New Verticals _
-- **Forward ** - 2 role(s), 2 intern, latest 2026-12-09 - _AI Engineering Intern_
 - **Gong.io** - 2 role(s), latest 2026-12-14 - _AI Enterprise Architect_
-- **Harmonic** - 2 role(s), 1 intern, latest 2026-12-09 - _Software Engineer, Infrastructure & Security_
-- **Hatch** - 2 role(s), latest 2026-12-10 - _Forward Deployed Engineer_
-- **Haydenai** - 2 role(s), latest 2026-12-10 - _Engineering Manager, Cloud Infrastructure_
-- **Ivo Inc** - 2 role(s), latest 2026-12-10 - _Senior AI Researcher_
-- **JazzX AI** - 2 role(s), latest 2026-12-09 - _Associate – Mortgage AI_
-- **Lavendo** - 2 role(s), latest 2026-12-07 - _Solutions Architect, AI Infrastructure (SF/NYC, Hybrid)_
-- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
-- **Listenlabs** - 2 role(s), latest 2026-12-10 - _Member of Technical Staff, Application Security_
+- **Halluminate** - 2 role(s), latest 2026-12-18 - _Member of Technical Staff - IT Engineer_
+- **InMobi ** - 2 role(s), latest 2026-12-17 - _AI Engineer_
 - **Mistral AI** - 2 role(s), 2 intern, latest 2026-12-14 - _Applied Scientist Intern_
-- **MrBeast** - 2 role(s), latest 2026-12-11 - _Principal Software Engineer_
+- **Monolithic Power Systems** - 2 role(s), 2 intern, latest 2026-12-17 - _iOS / iPadOS Engineer Intern_
+- **Moss** - 2 role(s), 1 intern, latest 2026-12-21 - _Senior Backend Engineer (f/m/d)_
+- **New Lantern** - 2 role(s), latest 2026-12-15 - _New Lantern_
+- **Newlantern** - 2 role(s), latest 2026-12-17 - _Infrastructure / Platform Engineer_
+- **NewsBreak** - 2 role(s), latest 2026-12-15 - _Senior AI Agent Engineer_
 - **Ridealso** - 2 role(s), latest 2026-12-14 - _Senior Staff Software Engineer, Manufacturing Software_
-- **Roche** - 2 role(s), 2 intern, latest 2026-12-09 - _RDS Sequencing Network Intern - Sequencing Software Chapter_
-- **Sekai** - 2 role(s), latest 2026-12-08 - _Senior Machine Learning Engineer, Recommendation_
 - **Snap** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Engineer Intern - Summer 2027_
-- **Valkai** - 2 role(s), latest 2026-12-09 - _Member of Technical Staff - Generalist_
-- **Volta** - 2 role(s), latest 2026-12-10 - _Team Lead, Platform Engineering _
 - **Xscape Photonics** - 2 role(s), 2 intern, latest 2026-12-14 - _Firmware Development Intern_
-- **Astronomer** - 1 role(s), latest 2026-12-10 - _Software Engineer, AI Orchestration (OSS) - Bay Area_
-- **Autonomique** - 1 role(s), 1 intern, latest 2026-12-09 - _Robotics/Physical AI Manipulation Intern_
-- **Biotechne** - 1 role(s), latest 2026-12-08 - _Software Support Engineer_
-- **Bland** - 1 role(s), latest 2026-12-11 - _Internal Platform Engineer_
-- **Clerk** - 1 role(s), latest 2026-12-11 - _Developer Success Engineer_
-- **Consumer social app (stealth name)** - 1 role(s), latest 2026-12-11 - _Consumer social app (stealth name)_
-- **Convex Dev** - 1 role(s), latest 2026-12-09 - _Developer Experience Engineer_
-- **Darwin** - 1 role(s), latest 2026-12-13 - _Technical Staff (Backend)_
-- **DataSF (City & County of San Francisco)** - 1 role(s), latest 2026-12-08 - _DataSF (City & County of San Francisco)_
-- **F2 Ai** - 1 role(s), latest 2026-12-10 - _Staff AI Engineer_
-- **GEICO** - 1 role(s), 1 intern, latest 2026-12-08 - _TDP Software and AI Intern_
-- **Interface** - 1 role(s), latest 2026-12-09 - _Forward Deployed Engineer_
-- **Krea** - 1 role(s), latest 2026-12-09 - _AI Growth Specialist (BDR)_
-- **Machina** - 1 role(s), latest 2026-12-09 - _Machina_
-- **Multifactor (YC F25)** - 1 role(s), latest 2026-12-10 - _Multifactor (YC F25)_
-- **Navi AI** - 1 role(s), latest 2026-12-11 - _Navi AI_
-- **New Relic** - 1 role(s), latest 2026-12-08 - _Principal Software Engineer - AI Platform_
-- **Ollama** - 1 role(s), latest 2026-12-09 - _Software Engineer, Security_
-- **Orchard** - 1 role(s), latest 2026-12-07 - _Machine Learning Engineer_
-- **Planet** - 1 role(s), 1 intern, latest 2026-12-11 - _Software Engineer Intern, Enterprise AI_
-- **Planet Labs** - 1 role(s), 1 intern, latest 2026-12-11 - _Software Engineer Intern - Enterprise AI_
-- **Rainfallhealth** - 1 role(s), latest 2026-12-11 - _Data Scientist_
-- **Ridgeline** - 1 role(s), latest 2026-12-09 - _Staff Software Engineer, Migrations Engineering_
-- **Sagecare** - 1 role(s), latest 2026-12-07 - _AI Launch Specialist_
-- **Serval** - 1 role(s), latest 2026-12-08 - _Data Engineer_
-- **Skip** - 1 role(s), latest 2026-12-08 - _Firmware Engineer_
-- **Surveymonkey** - 1 role(s), latest 2026-12-11 - _Staff Data Scientist_
-- **Tools for Humanity** - 1 role(s), latest 2026-12-09 - _Software Engineering Fellow_
-- **Unlearn** - 1 role(s), latest 2026-12-11 - _Senior ML Platform Engineer (Databricks)_
-- **Vapi** - 1 role(s), latest 2026-12-11 - _Machine Learning Engineer _
-- **Vasona / HiringCafe** - 1 role(s), latest 2026-12-09 - _Vasona / HiringCafe_
-- **Woven** - 1 role(s), 1 intern, latest 2026-12-08 - _Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Alljoined** - 1 role(s), latest 2026-12-15 - _Research Engineer_
+- **Clario** - 1 role(s), 1 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Judgmentlabs** - 1 role(s), latest 2026-12-18 - _Member of Technical Staff, Deployment Engineer_
+- **Lumilens** - 1 role(s), latest 2026-12-15 - _Principal Solution Architect, AI Networking _
+- **Mercedes-Benz in the UK** - 1 role(s), 1 intern, latest 2026-12-17 - _Software Developer Intern_
+- **Moderntreasury** - 1 role(s), latest 2026-12-17 - _Software Engineer - Infrastructure _
+- **Petual** - 1 role(s), latest 2026-12-21 - _Software Engineer _
+- **Pytho Ai** - 1 role(s), latest 2026-12-18 - _AI Engineer_
+- **Rubrik** - 1 role(s), 1 intern, latest 2026-12-18 - _Software Engineer Intern - Summer 2027_
+- **Rubrik Job Board** - 1 role(s), 1 intern, latest 2026-12-18 - _Software Engineering Intern_
+- **Unitxlabs** - 1 role(s), latest 2026-12-18 - _Machine Learning Engineer _
 
-### Seattle (79)
-- **SpaceX** - 314 role(s), latest 2026-12-11 - _Aerospace Software Engineer (Starfall)_
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **Meta** - 131 role(s), 130 intern, latest 2026-12-11 - _Research Scientist Intern - Robotics_
-- **Openai** - 128 role(s), 1 intern, latest 2026-12-15 - _Data Scientist, Integrity_
-- **TikTok** - 116 role(s), 116 intern, latest 2026-12-11 - _Machine Learning Engineer Intern - E-Commerce Recommendation Mall_
-- **Tesla** - 98 role(s), 98 intern, latest 2026-12-14 - _Factory Firmware Integration Intern - Energy Engineering_
-- **Snowflake** - 78 role(s), 9 intern, latest 2026-12-09 - _Staff Software Engineer - Compiler & Spark Runtime _
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Salesforce** - 69 role(s), 20 intern, latest 2026-12-15 - _Senior Software Engineer, Data Infrastructure_
-- **T-Mobile** - 65 role(s), 65 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Zoox** - 61 role(s), 24 intern, latest 2026-12-10 - _AI Engineering Intern, Operational Safety [Summer 2027]_
-- **Expedia** - 59 role(s), 4 intern, latest 2026-12-15 - _Software Development Engineer III_
-- **Microsoft** - 53 role(s), 53 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **ByteDance** - 52 role(s), 52 intern, latest 2026-12-08 - _Research Scientist Intern - Seed Responsible AI_
-- **Visa** - 50 role(s), 45 intern, latest 2026-12-14 - _Senior Director, Data Science & Analytics_
-- **Walmart** - 48 role(s), 6 intern, latest 2026-12-15 - _Summer 2027 Intern: Intern: Sr Data Science_
-- **Zscaler** - 48 role(s), latest 2026-12-14 - _AI Tech Lead - AI Detection and Response_
-- **Robinhood** - 39 role(s), 4 intern, latest 2026-12-15 - _Android Engineer, Crypto Core Trading_
-- **Epic Games** - 38 role(s), 10 intern, latest 2026-12-14 - _AI Programmer Intern_
-- **NVIDIA** - 38 role(s), 38 intern, latest 2026-12-10 - _PhD Research Intern - Quantum Simulation and AI_
-- **DoorDash USA** - 34 role(s), 3 intern, latest 2026-12-07 - _Autonomy Platform Engineer_
-- **Crusoe** - 32 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
-- **ATOMS Careers page** - 31 role(s), 2 intern, latest 2026-12-14 - _AI Research Intern (PhD)_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Paccar** - 29 role(s), 29 intern, latest 2026-12-10 - _Warranty Data Analyst Intern_
-- **Stripe** - 28 role(s), 5 intern, latest 2026-12-11 - _AI Engineer_
-- **DigitalOcean** - 26 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
-- **DocuSign** - 26 role(s), 26 intern, latest 2026-12-12 - _Software Engineer Intern - Self-Service Directory Diagnostics_
-- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
-- **Blueorigin** - 25 role(s), latest 2026-12-15 - _Senior Software Engineer - TeraWave_
-- **Databricks** - 25 role(s), 3 intern, latest 2026-12-14 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
-- **Perplexity** - 25 role(s), latest 2026-12-13 - _Member of Technical Staff (Software Engineer, Cybersecurity Products)_
-- **Airwallex** - 22 role(s), latest 2026-12-09 - _Staff Data Scientist, Algorithm, Growth_
-- **Apex Technology Inc** - 22 role(s), 11 intern, latest 2026-12-13 - _Senior Flight Software Engineer_
-- **Brex** - 22 role(s), 2 intern, latest 2026-12-11 - _Data Scientist II, Applied ML_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
-- **Att** - 18 role(s), latest 2026-12-15 - _Lead Embedded Firmware Engineer – Residential Gateways (prplOS & Wireless)_
-- **Gusto, Inc.** - 18 role(s), 2 intern, latest 2026-12-11 - _Infrastructure Engineer_
-- **Lambda** - 18 role(s), latest 2026-12-15 - _Staff Software Engineer - Infrastructure Storage_
-- **Plaid** - 18 role(s), latest 2026-12-10 - _Senior Analytics Engineer_
-- **Baseten** - 16 role(s), latest 2026-12-11 - _Base Labs Research Scientist - RL Environments_
-- **Smartsheet** - 16 role(s), 9 intern, latest 2026-12-11 - _Employee Data Analyst (Hybrid Eligible - Costa Rica)_
-- **Vailexa ** - 16 role(s), latest 2026-12-14 - _AI Customer Assurance Engineer / AI Product Support Engineer_
-- **Coupang** - 15 role(s), latest 2026-12-14 - _Director, Back-end Engineering_
-- **Fluidstack** - 14 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
-- **Hadrian Automation** - 14 role(s), latest 2026-12-08 - _All Levels:  Frontend Software Engineer_
-- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
+### Seattle (76)
+- **SpaceX** - 328 role(s), latest 2026-12-21 - _Aerospace Software Engineer (Starfall)_
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **Meta** - 134 role(s), 133 intern, latest 2026-12-17 - _Research Scientist Intern - Robotics_
+- **Openai** - 134 role(s), 1 intern, latest 2026-12-18 - _Software Engineer, Youth Well-Being_
+- **TikTok** - 117 role(s), 117 intern, latest 2026-12-16 - _Data Engineer Intern - Data Platform - TikTok BP_
+- **Tesla** - 103 role(s), 103 intern, latest 2026-12-21 - _Software Engineer Industrial Firmware Intern - Energy Engineering_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **Snowflake** - 71 role(s), 9 intern, latest 2026-12-18 - _Staff Software Engineer - Compiler & Spark Runtime _
+- **T-Mobile** - 68 role(s), 68 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Zoox** - 63 role(s), 24 intern, latest 2026-12-17 - _AI Engineering Intern, Operational Safety [Summer 2027]_
+- **Microsoft** - 62 role(s), 62 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Salesforce** - 60 role(s), 16 intern, latest 2026-12-21 - _Staff Software Engineer, Data Infrastructure_
+- **Robinhood** - 54 role(s), 4 intern, latest 2026-12-18 - _Android Engineer, Crypto Core Trading_
+- **Expedia** - 49 role(s), 2 intern, latest 2026-12-17 - _Machine Learning Engineer III_
+- **NVIDIA** - 40 role(s), 40 intern, latest 2026-12-15 - _PhD Research Intern - Quantum Simulation and AI_
+- **Walmart** - 39 role(s), 5 intern, latest 2026-12-21 - _Summer 2027 Intern: Intern: Sr Data Science_
+- **Paccar** - 34 role(s), 34 intern, latest 2026-12-17 - _Warranty Data Analyst Intern_
+- **Epic Games** - 33 role(s), 5 intern, latest 2026-12-16 - _AI Programmer Intern_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Perplexity** - 26 role(s), latest 2026-12-18 - _Member of Technical Staff (Software Engineer, Cybersecurity Products)_
+- **Apex Technology Inc** - 25 role(s), 12 intern, latest 2026-12-18 - _Senior Flight Software Engineer_
+- **Paloaltonetworks** - 25 role(s), latest 2026-12-21 - _Senior Staff Forward Deployed Engineer_
+- **Smartsheet** - 25 role(s), 18 intern, latest 2026-12-16 - _Employee Data Analyst (Hybrid Eligible - Costa Rica)_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Lambda** - 19 role(s), latest 2026-12-18 - _Senior Systems Engineer - Enterprise AI Platforms_
+- **Plaid** - 18 role(s), latest 2026-12-17 - _Senior Analytics Engineer_
+- **Shield AI** - 18 role(s), 17 intern, latest 2026-12-15 - _Data Science Intern_
+- **Twitch** - 17 role(s), 4 intern, latest 2026-12-18 - _Applied Scientist_
+- **Writer** - 17 role(s), latest 2026-12-16 - _AI transformation lead (Central)_
+- **Axon** - 16 role(s), 2 intern, latest 2026-12-18 - _CMM Programmer (Onsite)_
+- **Vailexa ** - 15 role(s), latest 2026-12-18 - _AI Customer Assurance Engineer / AI Product Support Engineer_
+- **Cohere** - 13 role(s), latest 2026-12-15 - _Member of Technical Staff, Search_
+- **Coupang** - 13 role(s), latest 2026-12-14 - _Director, Back-end Engineering_
+- **Hadrian Automation** - 12 role(s), latest 2026-12-18 - _All Levels:  Frontend Software Engineer_
 - **Plaud** - 12 role(s), latest 2026-12-14 - _Backend Engineer_
-- **Red Cell Partners** - 12 role(s), latest 2026-12-10 - _Defcon AI - Proposal Manager_
-- **Quindar** - 10 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
-- **Socure** - 10 role(s), latest 2026-12-11 - _Staff Backend Engineer_
-- **Designworkstalent** - 8 role(s), latest 2026-12-09 - _Applied Researcher – AI Expert_
-- **Fireworks** - 8 role(s), latest 2026-12-14 - _Developer Advocate_
-- **Jbtm** - 8 role(s), 1 intern, latest 2026-12-09 - _Software/Controls Engineering Intern_
-- **Pinterest** - 8 role(s), 8 intern, latest 2026-12-07 - _Machine Learning Intern_
-- **Grow Therapy** - 7 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
-- **K2 Space ** - 7 role(s), latest 2026-12-08 - _Data Engineer_
-- **Lyft** - 7 role(s), 2 intern, latest 2026-12-10 - _Applied Scientist Intern, PhD (Summer 2027)_
-- **Smartsheet Job Ads** - 7 role(s), 7 intern, latest 2026-12-11 - _Software Engineering Intern, Table Team_
-- **IonQ** - 6 role(s), latest 2026-12-15 - _Principal Distributed Systems Engineer_
-- **ExtraHop** - 5 role(s), latest 2026-12-07 - _Principal Software Engineer_
+- **Red Cell Partners** - 11 role(s), latest 2026-12-21 - _Defcon AI - Proposal Manager_
+- **Aerovect** - 10 role(s), latest 2026-12-21 - _Staff Full Stack Engineer, Infrastructure _
+- **Lyft** - 10 role(s), 2 intern, latest 2026-12-17 - _Applied Scientist Intern, PhD (Summer 2027)_
+- **Superhuman%20Platform%20Inc** - 10 role(s), 1 intern, latest 2026-12-17 - _Software Engineer, Full-Stack - Growth Platform_
+- **Designworkstalent** - 9 role(s), latest 2026-12-18 - _Applied Researcher – AI Expert_
+- **Rivet** - 9 role(s), 1 intern, latest 2026-12-17 - _Senior Software Engineer, SLAM/VIO_
+- **Tanium** - 9 role(s), 1 intern, latest 2026-12-18 - _AI Data Scientist Intern - Summer 2027 _
+- **Crowdstrike** - 8 role(s), 2 intern, latest 2026-12-17 - _Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)_
+- **Fireworks** - 8 role(s), latest 2026-12-16 - _Member of Technical Staff, Developer Experience _
+- **Headway** - 8 role(s), latest 2026-12-18 - _Senior Data Scientist_
+- **K2 Space ** - 8 role(s), latest 2026-12-18 - _Data Engineer_
+- **Liquid Ai** - 8 role(s), latest 2026-12-15 - _Member of Technical Staff - Applied ML, Audio_
+- **Quindar** - 8 role(s), latest 2026-12-14 - _Cleared Full Stack Engineer_
+- **Shield** - 8 role(s), 8 intern, latest 2026-12-15 - _Embedded Firmware Intern_
+- **Hippocratic%20Ai** - 7 role(s), latest 2026-12-18 - _Senior Engineer, Reinforcement Learning_
+- **Blink Health** - 6 role(s), latest 2026-12-15 - _Senior Software Development in Test_
+- **Plenful** - 6 role(s), latest 2026-12-15 - _Senior Full-Stack Engineer_
+- **Collaborative Robotics** - 5 role(s), 5 intern, latest 2026-12-16 - _Software Engineer Intern - Agentic Robotics_
+- **IonQ** - 5 role(s), latest 2026-12-15 - _Principal Distributed Systems Engineer_
 - **Lightning AI** - 5 role(s), latest 2026-12-14 - _AI Stack Principal Software Engineer_
 - **Lilt Corporate** - 5 role(s), latest 2026-12-15 - _Senior Full Stack Engineer_
-- **Hasbro** - 4 role(s), 2 intern, latest 2026-12-07 - _2027 Summer IT & Software Internships_
-- **Possible Finance** - 4 role(s), latest 2026-12-11 - _Senior Data Scientist_
-- **Truveta** - 4 role(s), 2 intern, latest 2026-12-11 - _ML PhD Intern - LLMs & Generative AI_
-- **Ffive** - 3 role(s), latest 2026-12-15 - _Software Development Engineer III — Salesforce_
-- **Remitly** - 3 role(s), latest 2026-12-15 - _Software Development Engineer II, Localization_
-- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
-- **Otter** - 2 role(s), latest 2026-12-09 - _Analytics Engineer_
+- **Nooks** - 5 role(s), 2 intern, latest 2026-12-17 - _Software Engineer, Intern_
+- **Qumulo** - 5 role(s), 2 intern, latest 2026-12-18 - _Senior Member of Technical Staff_
+- **Truveta** - 5 role(s), 2 intern, latest 2026-12-17 - _ML PhD Intern - LLMs & Generative AI_
+- **Hasbro** - 4 role(s), 2 intern, latest 2026-12-17 - _2027 Summer IT & Software Internships_
+- **Nexxen** - 4 role(s), latest 2026-12-17 - _Senior Software Engineer, ML & Real-Time Systems - AdTech Bidding Platform / Traffic Shapi_
+- **Runetech** - 4 role(s), latest 2026-12-17 - _Backend Software Engineer - Simulations_
+- **TerraPower** - 4 role(s), 4 intern, latest 2026-12-16 - _Digital Twin Developer Intern_
+- **BlackSky** - 3 role(s), latest 2026-12-16 - _Senior Geospatial Software Developer_
+- **Monolithicpower** - 3 role(s), 1 intern, latest 2026-12-17 - _iOS / iPadOS Engineering Intern_
+- **Possible Finance** - 3 role(s), latest 2026-12-18 - _Senior Machine Learning Engineer_
+- **Uber** - 3 role(s), 3 intern, latest 2026-12-19 - _Software Engineer Intern_
+- **Virtahealth** - 3 role(s), latest 2026-12-18 - _Senior Software Engineer - Client Lifecycle_
 - **Snap** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Engineer Intern - Summer 2027_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
 - **K Id** - 1 role(s), latest 2026-12-14 - _Full Stack Engineer_
-- **New Relic** - 1 role(s), latest 2026-12-08 - _Principal Software Engineer - AI Platform_
-- **Orchard** - 1 role(s), latest 2026-12-07 - _Machine Learning Engineer_
-- **Rowan** - 1 role(s), latest 2026-12-08 - _Data Engineer, Operations Analytics_
+- **Qualtrics** - 1 role(s), latest 2026-12-18 - _Software Engineer II - Persist & Connect_
 - **SpendAi** - 1 role(s), latest 2026-12-15 - _SpendAi_
-- **United Imaging** - 1 role(s), 1 intern, latest 2026-12-13 - _AI Engineer Intern_
 
-### New York City (185)
-- **SpaceX** - 314 role(s), latest 2026-12-11 - _Aerospace Software Engineer (Starfall)_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **Meta** - 131 role(s), 130 intern, latest 2026-12-11 - _Research Scientist Intern - Robotics_
-- **Openai** - 128 role(s), 1 intern, latest 2026-12-15 - _Data Scientist, Integrity_
-- **Snowflake** - 78 role(s), 9 intern, latest 2026-12-09 - _Staff Software Engineer - Compiler & Spark Runtime _
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Salesforce** - 69 role(s), 20 intern, latest 2026-12-15 - _Senior Software Engineer, Data Infrastructure_
-- **Capitalone** - 66 role(s), latest 2026-12-15 - _Staff Full-Stack Engineer_
-- **T-Mobile** - 65 role(s), 65 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Microsoft** - 53 role(s), 53 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **ByteDance** - 52 role(s), 52 intern, latest 2026-12-08 - _Research Scientist Intern - Seed Responsible AI_
-- **Clera** - 45 role(s), 2 intern, latest 2026-12-15 - _AI Engineer, Core Product_
-- **Reddit** - 40 role(s), latest 2026-12-11 - _Analytics Engineer_
-- **Robinhood** - 39 role(s), 4 intern, latest 2026-12-15 - _Android Engineer, Crypto Core Trading_
-- **Affirm** - 35 role(s), 4 intern, latest 2026-12-11 - _Analyst, Early Career (Full Stack)_
-- **DoorDash USA** - 34 role(s), 3 intern, latest 2026-12-07 - _Autonomy Platform Engineer_
-- **Crusoe** - 32 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Palantir** - 29 role(s), 20 intern, latest 2026-12-14 - _Backend Software Engineer - Data Connectors_
-- **Ramp** - 29 role(s), 8 intern, latest 2026-12-14 - _Senior Engineer, Backend, Vendor Management_
-- **Stripe** - 28 role(s), 5 intern, latest 2026-12-11 - _AI Engineer_
-- **Roku** - 27 role(s), 3 intern, latest 2026-12-11 - _AI Software Engineer, Early Careers_
-- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
-- **Databricks** - 25 role(s), 3 intern, latest 2026-12-14 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
-- **Perplexity** - 25 role(s), latest 2026-12-13 - _Member of Technical Staff (Software Engineer, Cybersecurity Products)_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Artefact** - 23 role(s), 7 intern, latest 2026-12-08 - _AI Applied Engineer_
-- **Harvey** - 23 role(s), 2 intern, latest 2026-12-14 - _Staff Software Engineer, Backend Platform_
-- **Brex** - 22 role(s), 2 intern, latest 2026-12-11 - _Data Scientist II, Applied ML_
-- **LinkedIn Job Wrapping** - 22 role(s), latest 2026-12-08 - _AI applied Engineer_
-- **The New York Times** - 22 role(s), 17 intern, latest 2026-12-07 - _Lead Front-End Engineer_
+### New York City (181)
+- **SpaceX** - 328 role(s), latest 2026-12-21 - _Aerospace Software Engineer (Starfall)_
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Meta** - 134 role(s), 133 intern, latest 2026-12-17 - _Research Scientist Intern - Robotics_
+- **Openai** - 134 role(s), 1 intern, latest 2026-12-18 - _Software Engineer, Youth Well-Being_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Capitalone** - 78 role(s), latest 2026-12-21 - _Senior Manager, Full-stack Engineer_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **Snowflake** - 71 role(s), 9 intern, latest 2026-12-18 - _Staff Software Engineer - Compiler & Spark Runtime _
+- **T-Mobile** - 68 role(s), 68 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Microsoft** - 62 role(s), 62 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Salesforce** - 60 role(s), 16 intern, latest 2026-12-21 - _Staff Software Engineer, Data Infrastructure_
+- **Clera** - 57 role(s), 2 intern, latest 2026-12-21 - _Senior Member of Technical Staff, Full Stack_
+- **Robinhood** - 54 role(s), 4 intern, latest 2026-12-18 - _Android Engineer, Crypto Core Trading_
+- **Affirm** - 36 role(s), 4 intern, latest 2026-12-18 - _Analyst, Early Career (Full Stack)_
+- **Reddit** - 35 role(s), latest 2026-12-16 - _Analytics Engineer_
+- **Mercor** - 31 role(s), 7 intern, latest 2026-12-21 - _Software Engineer, Enterprise Applied AI_
+- **Palantir** - 30 role(s), 20 intern, latest 2026-12-17 - _Backend Software Engineer - Data Connectors_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Perplexity** - 26 role(s), latest 2026-12-18 - _Member of Technical Staff (Software Engineer, Cybersecurity Products)_
+- **Artefact** - 24 role(s), 7 intern, latest 2026-12-17 - _AI Applied Engineer_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **Proofpoint** - 24 role(s), 23 intern, latest 2026-12-21 - _AI Program Intern_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Ramp** - 22 role(s), 7 intern, latest 2026-12-14 - _AI Solutions Engineer_
 - **CVS Health** - 21 role(s), 21 intern, latest 2026-12-14 - _Data Scientist Intern - Grad Conversion_
-- **Notion** - 21 role(s), 9 intern, latest 2026-12-09 - _Software Engineer, User Database Infrastructure_
-- **SharkNinja** - 21 role(s), 11 intern, latest 2026-12-14 - _Applied AI, Analytics & Data Science Intern Summer Opportunities (May-Aug 2027)_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Figma** - 19 role(s), 8 intern, latest 2026-12-14 - _AI Engineer_
-- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
-- **Gusto, Inc.** - 18 role(s), 2 intern, latest 2026-12-11 - _Infrastructure Engineer_
-- **Plaid** - 18 role(s), latest 2026-12-10 - _Senior Analytics Engineer_
-- **Commure** - 17 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
-- **Decagon** - 17 role(s), latest 2026-12-09 - _Software Engineer, Developer Platform_
-- **FanDuel** - 17 role(s), latest 2026-12-14 - _Analytics Engineer_
-- **Genentech** - 17 role(s), 17 intern, latest 2026-12-14 - _Applied GenAI Scientist Intern - GenAI Applications_
-- **Baseten** - 16 role(s), latest 2026-12-11 - _Base Labs Research Scientist - RL Environments_
-- **Genpact** - 16 role(s), latest 2026-12-15 - _Developer - Automation N 4A_
-- **New Leaf Energy, Inc.** - 16 role(s), latest 2026-12-14 - _Associate Project Developer, Mid-Atlantic_
-- **Peregrine Technologies** - 16 role(s), latest 2026-12-15 - _Applied AI Engineering Lead_
-- **DRW ** - 15 role(s), 1 intern, latest 2026-12-09 - _AI Inference Platform Engineer_
-- **Fluidstack** - 14 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
-- **M9 Solutions** - 14 role(s), latest 2026-12-11 - _Cloud Developer_
-- **Elevenlabs** - 13 role(s), latest 2026-12-14 - _Full-Stack Engineer (Backend Leaning)_
-- **Etsy** - 13 role(s), latest 2026-12-15 - _Senior Machine Learning Infrastructure Engineer, ML Enablement_
-- **Fivetran ** - 13 role(s), latest 2026-12-11 - _AI Technical Engineer_
-- **Handshake** - 13 role(s), latest 2026-12-14 - _Member of Technical Staff, Post-Training_
-- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
-- **Edison%20Scientific** - 12 role(s), latest 2026-12-14 - _Member of Technical Staff, DMPK Scientist_
-- **Mercury** - 12 role(s), 3 intern, latest 2026-12-14 - _Data Science Manager - GTM_
-- **Verra Mobility** - 12 role(s), latest 2026-12-09 - _DevOps Engineer_
-- **Spgi** - 11 role(s), latest 2026-12-15 - _AI Workflow Specialist_
-- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **Socure** - 10 role(s), latest 2026-12-11 - _Staff Backend Engineer_
-- **Trustly** - 10 role(s), latest 2026-12-07 - _Staff Software Engineer, Payment Gateway_
-- **Turing** - 10 role(s), latest 2026-12-07 - _AI Engagement Lead (Enterprise AI Daniel)_
-- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+- **Genentech** - 21 role(s), 21 intern, latest 2026-12-21 - _Applied GenAI Scientist Intern - GenAI Applications_
+- **Globalfoundries** - 20 role(s), 13 intern, latest 2026-12-18 - _Intern - AI Runtime Software_
+- **Notion** - 20 role(s), 9 intern, latest 2026-12-17 - _Software Engineer, Infrastructure Security_
+- **FanDuel** - 18 role(s), latest 2026-12-17 - _Analytics Engineer_
+- **iCapital** - 18 role(s), 1 intern, latest 2026-12-15 - _ AI Engineer- Assistant Vice President_
+- **Plaid** - 18 role(s), latest 2026-12-17 - _Senior Analytics Engineer_
+- **Twenty** - 18 role(s), latest 2026-12-17 - _Applied AI Engineer_
+- **Harvey** - 17 role(s), 2 intern, latest 2026-12-14 - _Staff Software Engineer, Backend Platform_
+- **Writer** - 17 role(s), latest 2026-12-16 - _AI transformation lead (Central)_
+- **Axon** - 16 role(s), 2 intern, latest 2026-12-18 - _CMM Programmer (Onsite)_
+- **Figma** - 16 role(s), 5 intern, latest 2026-12-14 - _AI Engineer_
+- **Commure** - 15 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
+- **Decagon** - 15 role(s), latest 2026-12-15 - _Software Engineer, Developer Platform_
+- **Gusto, Inc.** - 15 role(s), 2 intern, latest 2026-12-18 - _Client Platform Engineer_
+- **Handshake** - 15 role(s), 3 intern, latest 2026-12-17 - _Software Engineer I, Promotions_
+- **Elevenlabs** - 14 role(s), latest 2026-12-18 - _Full-Stack Engineer (Backend Leaning)_
+- **Blackrock** - 13 role(s), 1 intern, latest 2026-12-15 - _Lead Full Stack Engineer, Vice President - SMA Solutions_
+- **Cohere** - 13 role(s), latest 2026-12-15 - _Member of Technical Staff, Search_
+- **Duolingo** - 13 role(s), 8 intern, latest 2026-12-18 - _AI Research Engineer, New PhD Graduate _
+- **Edison%20Scientific** - 13 role(s), latest 2026-12-18 - _Member of Technical Staff, DMPK Scientist_
+- **Etsy** - 13 role(s), latest 2026-12-18 - _Senior Machine Learning Infrastructure Engineer, ML Enablement_
+- **New Leaf Energy, Inc.** - 13 role(s), latest 2026-12-15 - _Associate Project Developer, Mid-Atlantic_
+- **Embedding Vc** - 12 role(s), latest 2026-12-18 - _Member of Technical Staff, Applied Research_
+- **Fivetran ** - 12 role(s), latest 2026-12-18 - _AI Technical Engineer_
+- **Hopper** - 12 role(s), latest 2026-12-17 - _Senior Data Scientist- Travel Tech _
+- **Lplfinancial** - 11 role(s), latest 2026-12-17 - _Data Engineer, II_
+- **Snorkel AI** - 11 role(s), 2 intern, latest 2026-12-18 - _Director, Coding Fellows_
+- **Trustly** - 11 role(s), latest 2026-12-18 - _Staff Software Engineer, Payment Gateway_
+- **Aerovect** - 10 role(s), latest 2026-12-21 - _Staff Full Stack Engineer, Infrastructure _
+- **Aledade** - 10 role(s), latest 2026-12-21 - _Director, Clinical AI, Remote_
+- **Gen Digital** - 10 role(s), latest 2026-12-21 - _Sr Software Engineer_
+- **Lyft** - 10 role(s), 2 intern, latest 2026-12-17 - _Applied Scientist Intern, PhD (Summer 2027)_
+- **Parallel** - 10 role(s), latest 2026-12-17 - _GTM, AI-Native_
+- **Robots and Pencils** - 10 role(s), latest 2026-12-16 - _Principal AI Architect_
+- **Superhuman%20Platform%20Inc** - 10 role(s), 1 intern, latest 2026-12-17 - _Software Engineer, Full-Stack - Growth Platform_
+- **Verra Mobility** - 10 role(s), latest 2026-12-16 - _DevOps Engineer_
+- **AssemblyAI** - 9 role(s), latest 2026-12-21 - _Applied AI Engineer_
 - **Clear Street** - 9 role(s), latest 2026-12-14 - _Developer Relations Lead_
-- **Hudson River Trading** - 9 role(s), 4 intern, latest 2026-12-10 - _AI Research Engineer_
-- **Robots and Pencils** - 9 role(s), latest 2026-12-14 - _ Principal Applied Scientist _
-- **Snorkel AI** - 9 role(s), 1 intern, latest 2026-12-15 - _Director, Coding Fellows_
-- **Aledade** - 8 role(s), latest 2026-12-14 - _Director, GTM Automation & AI Effectiveness (Remote)_
-- **Axion** - 8 role(s), latest 2026-12-14 - _AI Deployment Strategist _
-- **Chime Financial, Inc** - 8 role(s), latest 2026-12-09 - _Director, Data Engineering_
-- **CLEAR - Corporate** - 8 role(s), latest 2026-12-07 - _Director of Product, Mobile_
-- **Fireworks** - 8 role(s), latest 2026-12-14 - _Developer Advocate_
+- **EvolutionIQ** - 9 role(s), latest 2026-12-18 - _AI Engineer (CCC Auto / Agentic)_
+- **Schonfeld ** - 9 role(s), 6 intern, latest 2026-12-17 - _2027 Software Engineering Intern_
+- **Turing** - 9 role(s), latest 2026-12-18 - _AI Engagement Lead (Enterprise AI Daniel)_
+- **Vercel** - 9 role(s), latest 2026-12-16 - _Security Software Engineer, Detection & Response_
+- **CLEAR - Corporate** - 8 role(s), latest 2026-12-18 - _Director of Product, Mobile_
+- **Fireworks** - 8 role(s), latest 2026-12-16 - _Member of Technical Staff, Developer Experience _
+- **Headway** - 8 role(s), latest 2026-12-18 - _Senior Data Scientist_
+- **Langchain** - 8 role(s), latest 2026-12-17 - _Software Engineering Manager, Enterprise Readiness & Identity_
+- **Liquid Ai** - 8 role(s), latest 2026-12-15 - _Member of Technical Staff - Applied ML, Audio_
 - **Mirage** - 8 role(s), latest 2026-12-14 - _Data Scientist, Product_
-- **Pinterest** - 8 role(s), 8 intern, latest 2026-12-07 - _Machine Learning Intern_
-- **Suno** - 8 role(s), latest 2026-12-08 - _Senior / Staff Software Engineer, AI Leverage_
-- **Tabs** - 8 role(s), latest 2026-12-08 - _Senior Software Engineer_
-- **Zocdoc** - 8 role(s), latest 2026-12-07 - _Senior Software Engineer, Data_
-- **Altana ** - 7 role(s), latest 2026-12-07 - _Principal Platform Engineer_
-- **Current** - 7 role(s), latest 2026-12-07 - _Data Analyst, Product Analytics _
-- **Grow Therapy** - 7 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
-- **Kira** - 7 role(s), 1 intern, latest 2026-12-10 - _Senior Software Engineer (Frontend Focus)_
-- **Namespace** - 7 role(s), latest 2026-12-11 - _Infrastructure Software Engineer_
-- **Ripple ** - 7 role(s), latest 2026-12-14 - _Manager, Software Engineering - Payments _
-- **Asana** - 6 role(s), 1 intern, latest 2026-12-10 - _Senior Staff Engineer, AI_
-- **CME Group** - 6 role(s), 5 intern, latest 2026-12-11 - _Software Engineering Intern - Summer 2027_
-- **Ellipsis Health** - 6 role(s), latest 2026-12-10 - _Lead Data Platform Engineer_
+- **Navan** - 8 role(s), latest 2026-12-16 - _AI Architect_
+- **Pragmatike** - 8 role(s), latest 2026-12-21 - _Forward Deployed Engineer – Networking_
+- **Rillet** - 8 role(s), latest 2026-12-17 - _Staff Software Engineer, Platform Engineering_
+- **Ripple ** - 8 role(s), latest 2026-12-16 - _Manager, Software Engineering - Payments _
+- **Suno** - 8 role(s), latest 2026-12-18 - _Senior / Staff Software Engineer, AI Leverage_
+- **Clearwateranalytics** - 7 role(s), latest 2026-12-18 - _Sr. Software Development Engineer_
+- **Disney** - 7 role(s), 7 intern, latest 2026-12-19 - _Product & Technology Software Engineering Intern_
+- **Kira** - 7 role(s), 2 intern, latest 2026-12-18 - _Staff Software Engineer (Infrastructure & Platform)_
+- **Port Authority NY NJ** - 7 role(s), 7 intern, latest 2026-12-21 - _Summer Intern - Data Analytics & Digital Products_
+- **Spgi** - 7 role(s), latest 2026-12-21 - _Associate Director, Software Engineering_
+- **Aircall.io, Inc.** - 6 role(s), latest 2026-12-15 - _Director, Data Engineering_
+- **Akasa** - 6 role(s), latest 2026-12-17 - _Sr. Software Engineer, Backend_
+- **Axion** - 6 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
+- **Blink Health** - 6 role(s), latest 2026-12-15 - _Senior Software Development in Test_
+- **Condenast** - 6 role(s), latest 2026-12-14 - _Software Engineer 3, Puzzles and Games_
+- **Ellipsis Health** - 6 role(s), latest 2026-12-19 - _Lead Data Platform Engineer_
+- **Foot Locker** - 6 role(s), 6 intern, latest 2026-12-15 - _Technology Intern - iOS Mobile Engineering_
 - **Footprint** - 6 role(s), latest 2026-12-14 - _Member of Technical Staff (Backend, Rust)_
-- **Fox** - 6 role(s), 1 intern, latest 2026-12-09 - _Software Engineer II_
-- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
-- **Langchain** - 6 role(s), latest 2026-12-14 - _Software Engineering Manager, Enterprise Readiness & Identity_
+- **Metropolitan Transportation Authority** - 6 role(s), 6 intern, latest 2026-12-15 - _Data Analyst Intern - Subway Resource & Admin Support - Emerging Talent_
+- **Normalcomputing** - 6 role(s), latest 2026-12-21 - _Compiler Backend Engineer_
+- **Plenful** - 6 role(s), latest 2026-12-15 - _Senior Full-Stack Engineer_
 - **Tennr** - 6 role(s), latest 2026-12-14 - _Backend Software Engineer_
-- **Aircall.io, Inc.** - 5 role(s), latest 2026-12-11 - _Director, Data Engineering_
-- **Attentive** - 5 role(s), latest 2026-12-09 - _Senior Site Reliability Engineer_
-- **Blackline** - 5 role(s), latest 2026-12-09 - _Associate AI Developer, FinOps Platform_
-- **Clearwateranalytics** - 5 role(s), latest 2026-12-15 - _Staff Quantitative Developer, Commodities_
-- **Condenast** - 5 role(s), latest 2026-12-12 - _Software Engineer 3, Puzzles and Games_
+- **Blackline** - 5 role(s), latest 2026-12-16 - _Staff I Data Engineer_
+- **Datadog** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer_
+- **Datologyai** - 5 role(s), latest 2026-12-15 - _Software Engineer, Data Infrastructure & Distributed Systems_
+- **Distyl** - 5 role(s), latest 2026-12-16 - _AI Engineer (French Speaking) _
+- **Eulerity** - 5 role(s), 4 intern, latest 2026-12-18 - _Associate Backend Engineer_
+- **Fastly** - 5 role(s), latest 2026-12-15 - _Senior Customer Solutions Engineer, Cloud_
+- **Kaizenlabs** - 5 role(s), latest 2026-12-17 - _Software Engineer, Delivery_
 - **Lightning AI** - 5 role(s), latest 2026-12-14 - _AI Stack Principal Software Engineer_
 - **Lilt Corporate** - 5 role(s), latest 2026-12-15 - _Senior Full Stack Engineer_
-- **Rain Technologies** - 5 role(s), latest 2026-12-09 - _Senior Backend Engineer_
-- **Sailorhealth** - 5 role(s), latest 2026-12-07 - _Founding Data & Analytics Engineer (NYC)_
-- **Standardbots** - 5 role(s), latest 2026-12-10 - _Senior Embedded Software Engineer -Functional Safety _
-- **Voleon** - 5 role(s), latest 2026-12-11 - _Senior/Staff Software Engineer, Data Engineering_
-- **Conductorai** - 4 role(s), 2 intern, latest 2026-12-10 - _Forward Deployed Software Engineer_
-- **Datologyai** - 4 role(s), latest 2026-12-10 - _Software Engineer, Infrastructure_
-- **Distyl** - 4 role(s), latest 2026-12-10 - _AI Engineer (French Speaking) _
-- **Fastly** - 4 role(s), latest 2026-12-11 - _Senior Customer Solutions Engineer, Cloud_
-- **Foot Locker** - 4 role(s), 4 intern, latest 2026-12-14 - _Technology Intern - iOS Mobile Engineering_
-- **Gen Digital** - 4 role(s), latest 2026-12-09 - _Senior Software Engineer_
-- **Imprint** - 4 role(s), latest 2026-12-11 - _Software BE Engineer - Payments & Messaging_
+- **Modal** - 5 role(s), latest 2026-12-18 - _Analytics Engineer_
+- **Par%20Technology** - 5 role(s), latest 2026-12-17 - _Software Engineer_
+- **Prove** - 5 role(s), latest 2026-12-18 - _Director, Enterprise AI Transformation_
+- **Qube Research & Technologies** - 5 role(s), latest 2026-12-18 - _AI Developer_
+- **Voleon** - 5 role(s), latest 2026-12-17 - _Senior/Staff Software Engineer, Data Engineering_
+- **Doctronic** - 4 role(s), latest 2026-12-16 - _Senior Data Engineer_
 - **January** - 4 role(s), latest 2026-12-14 - _Senior Software Engineer_
-- **Maybern** - 4 role(s), latest 2026-12-08 - _Senior Software Engineer _
-- **Mesh** - 4 role(s), latest 2026-12-14 - _Infrastructure Engineer_
-- **Modal** - 4 role(s), latest 2026-12-07 - _Analytics Engineer_
-- **Par%20Technology** - 4 role(s), latest 2026-12-11 - _Software Engineer_
-- **Poesis** - 4 role(s), latest 2026-12-10 - _Head of AI_
-- **Pointone** - 4 role(s), latest 2026-12-07 - _Software Engineer_
-- **Qube Research & Technologies** - 4 role(s), latest 2026-12-08 - _AI Developer_
-- **Revin** - 4 role(s), latest 2026-12-07 - _Forward Deployed Engineer_
-- **Schrödinger** - 4 role(s), latest 2026-12-11 - _Materials Science Machine Learning Scientist_
-- **Slash Financial** - 4 role(s), latest 2026-12-11 - _Software Engineer, Product_
-- **Wiley** - 4 role(s), latest 2026-12-14 - _Prototyping and Tools Developer_
-- **Artemis** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer  _
-- **Baba** - 3 role(s), latest 2026-12-07 - _Software Engineer_
+- **Kalepa** - 4 role(s), latest 2026-12-16 - _Forward Deployed Engineer - Kalepa for IT_
+- **Kira Learning** - 4 role(s), 4 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Layer Health** - 4 role(s), latest 2026-12-16 - _Contract Data Scientist (40 hrs/wk)_
+- **Method** - 4 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
+- **Nexxen** - 4 role(s), latest 2026-12-17 - _Senior Software Engineer, ML & Real-Time Systems - AdTech Bidding Platform / Traffic Shapi_
+- **PhysicsX** - 4 role(s), 2 intern, latest 2026-12-17 - _Senior/Principal Machine Learning Engineer (Aerospace Manufacturing)_
+- **Runlayer** - 4 role(s), latest 2026-12-16 - _Member of Technical Staff - Security_
+- **Sony** - 4 role(s), 4 intern, latest 2026-12-16 - _Research Engineer Intern - Ethical Creative and Protective AI Lab_
+- **Winklevoss Capital** - 4 role(s), 4 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Ambrook** - 3 role(s), latest 2026-12-16 - _Software Engineer, Product_
+- **Anrok** - 3 role(s), latest 2026-12-16 - _Software Engineer_
+- **Artemis** - 3 role(s), latest 2026-12-18 - _Staff Software Engineer  _
+- **Blossom Health** - 3 role(s), latest 2026-12-18 - _Applied AI Engineer_
 - **Chartahealth** - 3 role(s), 1 intern, latest 2026-12-14 - _Forward Deployed AI Engineer_
-- **Creditgenie** - 3 role(s), latest 2026-12-09 - _Senior Software Engineer, Trust Platform_
-- **Doctronic** - 3 role(s), latest 2026-12-14 - _Senior Data Engineer_
-- **Eulerity** - 3 role(s), 2 intern, latest 2026-12-11 - _Associate Backend Engineer_
-- **FalconX** - 3 role(s), latest 2026-12-09 - _Senior Trading Systems Developer_
-- **Jll** - 3 role(s), latest 2026-12-15 - _Senior Data Engineer_
-- **Lovable** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer, Enterprise_
-- **Newtonx** - 3 role(s), latest 2026-12-09 - _Senior DevOps Engineer_
-- **Oklo** - 3 role(s), latest 2026-12-09 - _Software Engineer II_
-- **Runlayer** - 3 role(s), latest 2026-12-07 - _Member of Technical Staff - Security_
+- **Garner Health** - 3 role(s), latest 2026-12-17 - _Senior Machine Learning Operations Engineer_
+- **GEICO** - 3 role(s), 3 intern, latest 2026-12-21 - _TDP Software and AI Intern_
+- **Gorgias** - 3 role(s), latest 2026-12-21 - _Senior FullStack Engineer_
+- **Msk** - 3 role(s), latest 2026-12-18 - _Senior Technology Architect - ServiceNow SPM & AI Enablement  _
+- **Numeral** - 3 role(s), latest 2026-12-16 - _Software Engineer, Infrastructure_
+- **Pearlhealth** - 3 role(s), latest 2026-12-18 - _Senior Data Scientist, Clinical Performance_
+- **Prophet** - 3 role(s), 2 intern, latest 2026-12-17 - _Engineering Manager — AI Foundry Team_
+- **Recursion** - 3 role(s), latest 2026-12-16 - _Director, Translational Computational Biology_
 - **Sandbar** - 3 role(s), latest 2026-12-14 - _Senior/Staff Software Engineer_
-- **Squarespace** - 3 role(s), latest 2026-12-10 - _Senior Manager, Data Science and Machine Learning_
-- **Stuut Ai** - 3 role(s), latest 2026-12-09 - _Member of the Technical Staff — Applied AI, Fullstack_
-- **The Clearing House** - 3 role(s), 3 intern, latest 2026-12-11 - _Data & AI Intern_
-- **Absci** - 2 role(s), 2 intern, latest 2026-12-08 - _AI Research Intern - Antibody Design_
-- **Achira** - 2 role(s), latest 2026-12-07 - _Machine Learning Research Engineer (MLRE) — Data_
-- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
+- **Virtahealth** - 3 role(s), latest 2026-12-18 - _Senior Software Engineer - Client Lifecycle_
+- **Workwhilejobs** - 3 role(s), latest 2026-12-17 - _Software Engineer, Fullstack_
+- **Yobi** - 3 role(s), latest 2026-12-16 - _Data Engineer - Platform_
+- **August** - 2 role(s), latest 2026-12-15 - _AI Deployment Strategist (UK)_
+- **AvePoint** - 2 role(s), latest 2026-12-16 - _Senior Data Engineer- Product Engineering_
+- **Cape** - 2 role(s), latest 2026-12-17 - _Senior Software Engineer, Mobile Core_
 - **DISCO** - 2 role(s), latest 2026-12-14 - _Head of AI Engineering - US_
+- **Empire State Realty Trust** - 2 role(s), 2 intern, latest 2026-12-15 - _AI Intern_
 - **Encord** - 2 role(s), latest 2026-12-14 - _Forward Deployed Software Engineer_
-- **Energy Solutions - USA** - 2 role(s), latest 2026-12-09 - _Workday Developer - Temporary (Hybrid - US)_
-- **Flex** - 2 role(s), 1 intern, latest 2026-12-07 - _Staff Data Scientist, New Verticals _
-- **Flipturn** - 2 role(s), latest 2026-12-08 - _Senior Software Engineer, Embedded_
+- **Exponent** - 2 role(s), 1 intern, latest 2026-12-16 - _Exponent_
 - **Gong.io** - 2 role(s), latest 2026-12-14 - _AI Enterprise Architect_
-- **Hatch** - 2 role(s), latest 2026-12-10 - _Forward Deployed Engineer_
-- **iCapital Network** - 2 role(s), 2 intern, latest 2026-12-09 - _AI Intern_
-- **Iterative Health** - 2 role(s), latest 2026-12-09 - _Applied AI Engineer _
-- **Lavendo** - 2 role(s), latest 2026-12-07 - _Solutions Architect, AI Infrastructure (SF/NYC, Hybrid)_
-- **Listenlabs** - 2 role(s), latest 2026-12-10 - _Member of Technical Staff, Application Security_
-- **Meow** - 2 role(s), latest 2026-12-14 - _Software Engineer - December 2026 Graduates_
+- **Granted** - 2 role(s), latest 2026-12-18 - _Head of Operations & AI_
+- **Hanover Park** - 2 role(s), latest 2026-12-16 - _Forward Deployed Engineer_
+- **Impiricus** - 2 role(s), latest 2026-12-15 - _Principal Enterprise Analytics Engineer_
+- **Meow** - 2 role(s), latest 2026-12-21 - _Software Engineer _
 - **Mistral AI** - 2 role(s), 2 intern, latest 2026-12-14 - _Applied Scientist Intern_
-- **Msk** - 2 role(s), latest 2026-12-12 - _Advanced Software Developer, CRIT_
-- **Pearlhealth** - 2 role(s), latest 2026-12-11 - _Senior Data Scientist, Clinical Performance_
-- **Pivotal Health** - 2 role(s), latest 2026-12-08 - _Staff Software Engineer (New Products)_
-- **Protective** - 2 role(s), latest 2026-12-11 - _Associate Data Engineer - Obsidian_
-- **Recursion** - 2 role(s), latest 2026-12-14 - _Director, Translational Computational Biology_
-- **Savvy** - 2 role(s), latest 2026-12-11 - _Senior Developer Experience Engineer_
+- **Payoneer** - 2 role(s), latest 2026-12-18 - _Senior Software Engineer_
+- **Polymarket** - 2 role(s), latest 2026-12-16 - _Director, Data Analytics_
+- **Savvy** - 2 role(s), latest 2026-12-18 - _Senior Developer Experience Engineer_
+- **Silna Health** - 2 role(s), 2 intern, latest 2026-12-15 - _Applied AI Engineer Intern_
 - **Snap** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Engineer Intern - Summer 2027_
-- **Solveintelligence** - 2 role(s), latest 2026-12-10 - _US Infrastructure Engineer_
-- **Valkai** - 2 role(s), latest 2026-12-09 - _Member of Technical Staff - Generalist_
-- **Winklevoss Capital** - 2 role(s), 2 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Yobi** - 2 role(s), latest 2026-12-11 - _Data Engineer - Platform_
-- **AI Integration Engineer New York, NY or San Francisco Bay Ar** - 1 role(s), latest 2026-12-08 - _AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office_
-- **Charlie Health** - 1 role(s), latest 2026-12-11 - _Staff Software Engineer_
-- **Chief** - 1 role(s), latest 2026-12-10 - _Senior Data Engineer_
-- **Coralai** - 1 role(s), latest 2026-12-07 - _Forward Deployed Engineer_
-- **Forus** - 1 role(s), latest 2026-12-10 - _Research Engineer_
-- **GEICO** - 1 role(s), 1 intern, latest 2026-12-08 - _TDP Software and AI Intern_
-- **Hcompany** - 1 role(s), latest 2026-12-14 - _Founding Forward Deployed Engineer - US_
+- **Superhuman** - 2 role(s), 2 intern, latest 2026-12-16 - _Machine Learning Research Intern_
+- **Talkiatry** - 2 role(s), latest 2026-12-17 - _Software Engineer DOLCE_
+- **Talkspace** - 2 role(s), latest 2026-12-18 - _Data Analyst_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Appnovation Technologies** - 1 role(s), latest 2026-12-15 - _Senior AI-First Designer_
+- **Arca** - 1 role(s), latest 2026-12-16 - _AI Transformation Strategist, Advisor Platform_
+- **Arq** - 1 role(s), latest 2026-12-16 - _Senior Software Engineer_
+- **Codes Health** - 1 role(s), latest 2026-12-15 - _Senior Platform Engineer_
+- **Conveo** - 1 role(s), latest 2026-12-21 - _Forward Deployed Engineer - New York_
+- **Datasnipper** - 1 role(s), latest 2026-12-18 - _Forward Deployed Engineer _
+- **Fomo Labs** - 1 role(s), latest 2026-12-17 - _Staff Data Scientist_
+- **Hcompany** - 1 role(s), latest 2026-12-15 - _Founding Forward Deployed Engineer - US - NY_
+- **Junior** - 1 role(s), latest 2026-12-17 - _AI Deployment Lead - New York_
 - **Kingdom** - 1 role(s), latest 2026-12-14 - _Founding Engineer, AI_
-- **Lemonade** - 1 role(s), latest 2026-12-09 - _Sr. Data Scientist_
-- **Modernfi** - 1 role(s), latest 2026-12-11 - _Forward Deployed Engineer_
-- **Movers+Shakers** - 1 role(s), latest 2026-12-10 - _Account Director (B2B + Ai Technology)_
-- **N8N** - 1 role(s), latest 2026-12-09 - _Forward Deployed Engineer - US East Coast_
+- **Mednet** - 1 role(s), latest 2026-12-18 - _Full Stack Engineer_
+- **Moderntreasury** - 1 role(s), latest 2026-12-17 - _Software Engineer - Infrastructure _
 - **Normlaw** - 1 role(s), latest 2026-12-14 - _Regulatory AI Associate_
-- **Pilot Fiber** - 1 role(s), latest 2026-12-07 - _Platform Engineer_
-- **Ridgeline** - 1 role(s), latest 2026-12-09 - _Staff Software Engineer, Migrations Engineering_
-- **The Vita Coco Company** - 1 role(s), latest 2026-12-12 - _Director, Data Engineering & Integrations_
-- **Vapi** - 1 role(s), latest 2026-12-11 - _Machine Learning Engineer _
-- **Vocca** - 1 role(s), latest 2026-12-11 - _Founding AI Deployment Strategist - US Market - $100-150k OTE + Equity_
+- **OLIVER - North America** - 1 role(s), latest 2026-12-18 - _Gen AI Account Director_
+- **Protective** - 1 role(s), latest 2026-12-16 - _Associate Data Engineer (Fabric, Power BI, SQL) – P&C Specialty Insurance_
+- **Saint-Gobain** - 1 role(s), 1 intern, latest 2026-12-19 - _Manufacturing Data & Business Intelligence Intern_
+- **Scoreplay** - 1 role(s), 1 intern, latest 2026-12-16 - _Forward Deployed Engineer - Internship (NYC) _
+- **SoundCloud** - 1 role(s), latest 2026-12-18 - _Director, Data Science & Analytics_
+- **Tempo Xyz** - 1 role(s), latest 2026-12-17 - _Infrastructure Engineer_
+- **Virtu Financial** - 1 role(s), 1 intern, latest 2026-12-18 - _Site Reliability Engineer Intern_
 - **WITHIN** - 1 role(s), latest 2026-12-14 - _Member of Technical Staff, Measurement Data Science_
 
-### Chicago (42)
-- **Snowflake** - 78 role(s), 9 intern, latest 2026-12-09 - _Staff Software Engineer - Compiler & Spark Runtime _
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Capitalone** - 66 role(s), latest 2026-12-15 - _Staff Full-Stack Engineer_
-- **Expedia** - 59 role(s), 4 intern, latest 2026-12-15 - _Software Development Engineer III_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Ramp** - 29 role(s), 8 intern, latest 2026-12-14 - _Senior Engineer, Backend, Vendor Management_
-- **Stripe** - 28 role(s), 5 intern, latest 2026-12-11 - _AI Engineer_
-- **Roku** - 27 role(s), 3 intern, latest 2026-12-11 - _AI Software Engineer, Early Careers_
-- **DocuSign** - 26 role(s), 26 intern, latest 2026-12-12 - _Software Engineer Intern - Self-Service Directory Diagnostics_
-- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Crowe** - 22 role(s), 8 intern, latest 2026-12-15 - _AI Engineering Intern_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Motorola Solutions** - 18 role(s), 18 intern, latest 2026-12-14 - _Software Engineering Co-op_
-- **New Leaf Energy, Inc.** - 16 role(s), latest 2026-12-14 - _Associate Project Developer, Mid-Atlantic_
-- **DRW ** - 15 role(s), 1 intern, latest 2026-12-09 - _AI Inference Platform Engineer_
-- **Earlywarning** - 10 role(s), latest 2026-12-14 - _Staff Engineer - Platform Engineering_
-- **Fictiv** - 10 role(s), latest 2026-12-09 - _AI Ops Engineer_
-- **G2** - 10 role(s), 4 intern, latest 2026-12-07 - _Software Engineering Director, Agentic Evaluations_
-- **Marmon** - 9 role(s), 1 intern, latest 2026-12-15 - _Commercial Data Analyst_
-- **Chime Financial, Inc** - 8 role(s), latest 2026-12-09 - _Director, Data Engineering_
-- **Infleqtion** - 8 role(s), 8 intern, latest 2026-12-15 - _Quantum Software Intern - Quantum Software_
-- **Ulse** - 8 role(s), 1 intern, latest 2026-12-07 - _Summer 2027 Data Science Intern - Fire Safety Research Institute_
-- **CME Group** - 6 role(s), 5 intern, latest 2026-12-11 - _Software Engineering Intern - Summer 2027_
-- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
+### Chicago (36)
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **Snowflake** - 71 role(s), 9 intern, latest 2026-12-18 - _Staff Software Engineer - Compiler & Spark Runtime _
+- **Expedia** - 49 role(s), 2 intern, latest 2026-12-17 - _Machine Learning Engineer III_
+- **Reddit** - 35 role(s), latest 2026-12-16 - _Analytics Engineer_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Crowe** - 22 role(s), 8 intern, latest 2026-12-17 - _Security AI Engineer_
+- **Motorola Solutions** - 22 role(s), 22 intern, latest 2026-12-17 - _Software Engineering Co-op_
+- **Ramp** - 22 role(s), 7 intern, latest 2026-12-14 - _AI Solutions Engineer_
+- **Writer** - 17 role(s), latest 2026-12-16 - _AI transformation lead (Central)_
+- **New Leaf Energy, Inc.** - 13 role(s), latest 2026-12-15 - _Associate Project Developer, Mid-Atlantic_
+- **Hopper** - 12 role(s), latest 2026-12-17 - _Senior Data Scientist- Travel Tech _
+- **Camping World** - 11 role(s), 11 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Marmon** - 11 role(s), 1 intern, latest 2026-12-17 - _Commercial Data Analyst_
+- **Infleqtion** - 10 role(s), 10 intern, latest 2026-12-18 - _Quantum Software Intern - Quantum Software_
+- **EvolutionIQ** - 9 role(s), latest 2026-12-18 - _AI Engineer (CCC Auto / Agentic)_
+- **Marmon Holdings** - 8 role(s), 8 intern, latest 2026-12-17 - _AI Development Intern - Data Services_
+- **Pragmatike** - 8 role(s), latest 2026-12-21 - _Forward Deployed Engineer – Networking_
+- **AbbVie** - 7 role(s), 7 intern, latest 2026-12-20 - _Business Technology Solutions Intern - Data & Software Engineering_
+- **Clearwateranalytics** - 7 role(s), latest 2026-12-18 - _Sr. Software Development Engineer_
+- **84.51° ** - 6 role(s), latest 2026-12-21 - _Lead AI/ML Engineer (P4023)_
 - **HERE Technologies** - 6 role(s), 6 intern, latest 2026-12-14 - _Data Science Intern_
-- **Marmon Holdings** - 6 role(s), 6 intern, latest 2026-12-08 - _AI Development Intern - Data Services_
-- **Attain** - 5 role(s), latest 2026-12-09 - _Director of Site Reliability Engineering, Consumer_
-- **Clearwateranalytics** - 5 role(s), latest 2026-12-15 - _Staff Quantitative Developer, Commodities_
-- **AbbVie** - 4 role(s), 4 intern, latest 2026-12-08 - _Business Technology Solutions Intern - Data & Software Engineering_
-- **Adyen** - 4 role(s), latest 2026-12-08 - _Machine Learning Engineering Manager, Credit & Underwriting_
-- **Heinz** - 4 role(s), latest 2026-12-11 - _Senior AI Engineer_
+- **Plenful** - 6 role(s), latest 2026-12-15 - _Senior Full-Stack Engineer_
 - **Invenergy** - 4 role(s), 4 intern, latest 2026-12-14 - _Data Engineer Intern - Operations Engineering_
-- **Jll** - 3 role(s), latest 2026-12-15 - _Senior Data Engineer_
-- **Energy Solutions - USA** - 2 role(s), latest 2026-12-09 - _Workday Developer - Temporary (Hybrid - US)_
-- **Enova International** - 2 role(s), latest 2026-12-14 - _Site Reliability Engineer - Incident Management/Resiliency (Hybrid)_
+- **NinjaHoldings** - 4 role(s), 4 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Chicago Transit Authority** - 3 role(s), 3 intern, latest 2026-12-19 - _Transit Data Analyst Intern_
 - **Gong.io** - 2 role(s), latest 2026-12-14 - _AI Enterprise Architect_
-- **Authenticx** - 1 role(s), latest 2026-12-08 - _Forward Deployed Engineer_
-- **Dubclub** - 1 role(s), latest 2026-12-07 - _Senior Software Engineer (Full-Stack)_
+- **Harbor** - 2 role(s), latest 2026-12-21 - _Machine Learning Engineer _
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **CCC Intelligent Solutions** - 1 role(s), 1 intern, latest 2026-12-18 - _R&D & Data Science Intern_
+- **Enova International** - 1 role(s), latest 2026-12-14 - _Site Reliability Engineer - Incident Management/Resiliency (Hybrid)_
+- **Formic** - 1 role(s), latest 2026-12-16 - _Full Stack Software Engineer - Robotics_
 - **Illinois Housing Development Authority** - 1 role(s), 1 intern, latest 2026-12-14 - _Software Engineer Intern_
 - **Zurich Insurance** - 1 role(s), 1 intern, latest 2026-12-14 - _Senior AI Project Intern_
 
-### Texas (93)
-- **SpaceX** - 314 role(s), latest 2026-12-11 - _Aerospace Software Engineer (Starfall)_
-- **Accenture Federal Services** - 167 role(s), latest 2026-12-14 - _AI and Data Engineer_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **Kla** - 106 role(s), 91 intern, latest 2026-12-15 - _Software Engineering Intern_
-- **Tesla** - 98 role(s), 98 intern, latest 2026-12-14 - _Factory Firmware Integration Intern - Energy Engineering_
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **T-Mobile** - 65 role(s), 65 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Caci** - 64 role(s), 26 intern, latest 2026-12-15 - _Full-Stack Web Applications Developer_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Cloudflare** - 60 role(s), 5 intern, latest 2026-12-14 - _Customer Engineer AI/ Start Up's_
-- **Expedia** - 59 role(s), 4 intern, latest 2026-12-15 - _Software Development Engineer III_
-- **Visa** - 50 role(s), 45 intern, latest 2026-12-14 - _Senior Director, Data Science & Analytics_
-- **General Dynamics Mission Systems** - 48 role(s), 48 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Lucid Motors** - 48 role(s), 17 intern, latest 2026-12-11 - _CMM Programmer_
-- **Walmart** - 48 role(s), 6 intern, latest 2026-12-15 - _Summer 2027 Intern: Intern: Sr Data Science_
-- **Gdit** - 42 role(s), 2 intern, latest 2026-12-15 - _Summer 2027 Cloud Services Internship_
-- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
-- **ASML** - 40 role(s), 40 intern, latest 2026-12-11 - _Frontend Developer Intern_
-- **Huntington** - 38 role(s), latest 2026-12-11 - _Mortgage Loan Advisor - Mobile AL_
-- **NVIDIA** - 38 role(s), 38 intern, latest 2026-12-10 - _PhD Research Intern - Quantum Simulation and AI_
-- **PlayStation Global** - 32 role(s), latest 2026-12-08 - _Animation Tools Programmer_
-- **Natera** - 28 role(s), 1 intern, latest 2026-12-07 - _Associate Director of Bioinformatics (Oncology Algorithms)_
-- **Roku** - 27 role(s), 3 intern, latest 2026-12-11 - _AI Software Engineer, Early Careers_
-- **DigitalOcean** - 26 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
-- **Intel** - 25 role(s), 25 intern, latest 2026-12-14 - _Software Research Intern - PhD_
-- **1Password** - 24 role(s), 15 intern, latest 2026-12-11 - _Senior Developer, Developer Ecosystems_
-- **Base Power** - 24 role(s), 3 intern, latest 2026-12-12 - _Embedded Software Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Globalhr** - 23 role(s), 7 intern, latest 2026-12-15 - _Software Engineering Enablement Specialist (HYBRID)_
-- **Samsung** - 23 role(s), 23 intern, latest 2026-12-08 - _Power-Thermal Simulation Software Engineer Intern_
-- **Symbotic** - 23 role(s), 9 intern, latest 2026-12-09 - _Intern - Physical AI Engineering_
-- **Verizon** - 23 role(s), latest 2026-12-14 - _Assoc Dir Mobile-Bus Chnl Mgmt_
+### Texas (86)
+- **SpaceX** - 328 role(s), latest 2026-12-21 - _Aerospace Software Engineer (Starfall)_
+- **Accenture Federal Services** - 151 role(s), latest 2026-12-18 - _AI and Data Engineer_
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Tesla** - 103 role(s), 103 intern, latest 2026-12-21 - _Software Engineer Industrial Firmware Intern - Energy Engineering_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Capitalone** - 78 role(s), latest 2026-12-21 - _Senior Manager, Full-stack Engineer_
+- **KLA** - 78 role(s), 78 intern, latest 2026-12-14 - _Software Engineer Intern_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **T-Mobile** - 68 role(s), 68 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **Cloudflare** - 55 role(s), 4 intern, latest 2026-12-21 - _Customer Engineer AI/ Start Up's_
+- **Expedia** - 49 role(s), 2 intern, latest 2026-12-17 - _Machine Learning Engineer III_
+- **General Dynamics Mission Systems** - 47 role(s), 47 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **Lucid Motors** - 44 role(s), 17 intern, latest 2026-12-15 - _CMM Programmer_
+- **ASML** - 42 role(s), 42 intern, latest 2026-12-21 - _Frontend Developer Intern_
+- **NVIDIA** - 40 role(s), 40 intern, latest 2026-12-15 - _PhD Research Intern - Quantum Simulation and AI_
+- **Huntington** - 36 role(s), latest 2026-12-21 - _Mortgage Loan Advisor - Mobile AL_
+- **Micron Technology** - 33 role(s), 33 intern, latest 2026-12-18 - _AI Engineer Intern - SMAI TD AI Engineering Team_
+- **PlayStation Global** - 32 role(s), latest 2026-12-18 - _Animation Tools Programmer_
+- **CACI** - 29 role(s), 29 intern, latest 2026-12-15 - _Software Engineer Intern - Summer 2027_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Intel** - 27 role(s), 27 intern, latest 2026-12-16 - _Software Research Intern - PhD_
+- **Copart** - 26 role(s), 23 intern, latest 2026-12-21 - _SDET Intern_
+- **Natera** - 26 role(s), 1 intern, latest 2026-12-17 - _Associate Director, Computational Biology - Translational Research_
+- **1Password** - 24 role(s), 15 intern, latest 2026-12-18 - _Senior Developer, Developer Ecosystems_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Cisco** - 22 role(s), 22 intern, latest 2026-12-18 - _Software Engineer Full Stack / Backend 1 Intern_
+- **Trace3** - 22 role(s), 5 intern, latest 2026-12-15 - _Architect_
 - **CVS Health** - 21 role(s), 21 intern, latest 2026-12-14 - _Data Scientist Intern - Grad Conversion_
-- **Trace3** - 21 role(s), 5 intern, latest 2026-12-07 - _Architect_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Aptiv** - 19 role(s), 18 intern, latest 2026-12-15 - _Cloud Networking Senior Software Developer_
-- **Att** - 18 role(s), latest 2026-12-15 - _Lead Embedded Firmware Engineer – Residential Gateways (prplOS & Wireless)_
-- **Cadence** - 18 role(s), 9 intern, latest 2026-12-15 - _Intern Product Validation Engineering: AI Quality Assurance (QA)_
-- **Copart** - 18 role(s), 14 intern, latest 2026-12-09 - _Software Engineering Intern_
-- **Commure** - 17 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
-- **ALTEN Technology USA** - 16 role(s), latest 2026-12-08 - _Data Analyst / Architect_
-- **John Deere** - 15 role(s), 13 intern, latest 2026-12-10 - _Software Engineer Part-Time Student_
-- **Samsung Research America** - 15 role(s), 9 intern, latest 2026-12-10 - _Android Systems Security Engineer _
-- **Fluidstack** - 14 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
-- **Fivetran ** - 13 role(s), latest 2026-12-11 - _AI Technical Engineer_
-- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
-- **Apptronik** - 11 role(s), latest 2026-12-10 - _Research Engineer - Dexterous Sim-to-Real_
-- **Harmattan Ai** - 11 role(s), latest 2026-12-11 - _Deployment Lead - Software Platform Morocco_
-- **Insperity** - 11 role(s), 5 intern, latest 2026-12-09 - _Software Engineer w/AI Enabled Experience_
-- **Tenstorrent** - 11 role(s), 6 intern, latest 2026-12-11 - _Datacenter & Agentic AI Workload Performance Optimization Engineer_
-- **Texas Instruments** - 11 role(s), 11 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Lockheed Martin** - 10 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **Redhat** - 10 role(s), latest 2026-12-15 - _Software Engineer_
-- **Samsung Research America Internship** - 9 role(s), 9 intern, latest 2026-12-10 - _2027 Spring/Summer Intern, Computer Vision_
-- **Aledade** - 8 role(s), latest 2026-12-14 - _Director, GTM Automation & AI Effectiveness (Remote)_
+- **Globalfoundries** - 20 role(s), 13 intern, latest 2026-12-18 - _Intern - AI Runtime Software_
+- **Shield AI** - 18 role(s), 17 intern, latest 2026-12-15 - _Data Science Intern_
+- **Verizon** - 18 role(s), latest 2026-12-21 - _Principal Forward Deployed AI Engineer_
+- **Samsung Research America** - 17 role(s), 9 intern, latest 2026-12-17 - _Android Systems Security Engineer _
+- **Writer** - 17 role(s), latest 2026-12-16 - _AI transformation lead (Central)_
+- **Applied Materials** - 15 role(s), 15 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Commure** - 15 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
+- **ALTEN Technology USA** - 14 role(s), latest 2026-12-16 - _ADAS-  Software Engineer_
+- **Graphcore** - 13 role(s), 4 intern, latest 2026-12-17 - _AI Platform Architect_
+- **Lockheed Martin** - 13 role(s), 13 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Axiomspace** - 12 role(s), latest 2026-12-15 - _AI&T Engineering Support Specialist_
+- **Fivetran ** - 12 role(s), latest 2026-12-18 - _AI Technical Engineer_
+- **GM financial** - 12 role(s), 12 intern, latest 2026-12-18 - _Software Development Engineer Intern_
+- **Harmattan Ai** - 12 role(s), 1 intern, latest 2026-12-15 - _Deployment Lead - Software Platform Morocco_
+- **Hopper** - 12 role(s), latest 2026-12-17 - _Senior Data Scientist- Travel Tech _
+- **Symbotic** - 12 role(s), 7 intern, latest 2026-12-21 - _Intern- Software Engineer_
+- **Tenstorrent** - 12 role(s), 6 intern, latest 2026-12-16 - _Datacenter & Agentic AI Workload Performance Optimization Engineer_
+- **Lennar** - 11 role(s), latest 2026-12-16 - _Cloud Engineer II_
+- **Aledade** - 10 role(s), latest 2026-12-21 - _Director, Clinical AI, Remote_
+- **Parallel** - 10 role(s), latest 2026-12-17 - _GTM, AI-Native_
+- **Redhat** - 10 role(s), latest 2026-12-15 - _Senior Principal Machine Learning Engineer, Project Lightwell_
+- **Vertiv** - 10 role(s), 10 intern, latest 2026-12-17 - _Data Analytics Intern_
+- **Schonfeld ** - 9 role(s), 6 intern, latest 2026-12-17 - _2027 Software Engineering Intern_
+- **Tanium** - 9 role(s), 1 intern, latest 2026-12-18 - _AI Data Scientist Intern - Summer 2027 _
+- **7-Eleven** - 8 role(s), 8 intern, latest 2026-12-18 - _AI Engineer Intern_
 - **Analog Devices** - 8 role(s), 8 intern, latest 2026-12-14 - _Machine Learning for Computational Sensing Research Intern_
-- **CLEAR - Corporate** - 8 role(s), latest 2026-12-07 - _Director of Product, Mobile_
+- **Crowdstrike** - 8 role(s), 2 intern, latest 2026-12-17 - _Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)_
+- **Exowatt** - 8 role(s), 7 intern, latest 2026-12-19 - _Physical Systems & AI Spring Intern (Austin)_
+- **Five9** - 8 role(s), latest 2026-12-16 - _Manager, AI & Automation Solutions_
+- **Shield** - 8 role(s), 8 intern, latest 2026-12-15 - _Embedded Firmware Intern_
 - **Staples** - 8 role(s), 8 intern, latest 2026-12-14 - _Software Engineer Intern - Marketplace Platform_
-- **7-Eleven** - 7 role(s), 7 intern, latest 2026-12-14 - _AI Engineer Intern_
-- **Emerson Electric** - 7 role(s), 7 intern, latest 2026-12-09 - _Software Engineer Intern - Process Systems and Solutions_
-- **Frostbank** - 7 role(s), latest 2026-12-15 - _Data Analyst Supervisor_
-- **Lennar** - 7 role(s), latest 2026-12-12 - _Software Engineer II_
-- **Upbound** - 7 role(s), latest 2026-12-07 - _Senior Software Engineer - Enablement_
-- **Verily** - 7 role(s), latest 2026-12-09 - _Counsel, Tech, AI, and IP_
+- **Torc Robotics** - 7 role(s), latest 2026-12-15 - _Autonomy Software Integration Engineer II_
 - **Atlas Copco Group** - 6 role(s), 6 intern, latest 2026-12-14 - _Applications Engineer Intern - AI_
-- **Self Financial** - 6 role(s), latest 2026-12-08 - _Associate Software Engineer_
-- **Texascapitalbank** - 6 role(s), latest 2026-12-14 - _Software Engineer Director_
+- **Lincoln Property Company** - 6 role(s), latest 2026-12-18 - _AI Solutions ANalyst_
+- **Marianaminerals** - 6 role(s), latest 2026-12-20 - _Sr. Data Scientist _
+- **Pae** - 6 role(s), latest 2026-12-21 - _Entry Level Software Engineer_
 - **AMETEK** - 5 role(s), 5 intern, latest 2026-12-15 - _Engineering Automation and AI Intern_
 - **Celestica** - 5 role(s), 5 intern, latest 2026-12-15 - _Student Intern - Software & Hardware Engineer_
-- **Westernunion** - 5 role(s), latest 2026-12-11 - _Software Engineering Architect/Engineer_
-- **Bbinsurance** - 4 role(s), latest 2026-12-11 - _Data Engineer_
-- **Persona AI** - 4 role(s), 4 intern, latest 2026-12-09 - _Humanoid Robotics Software Intern_
-- **Vectra** - 4 role(s), latest 2026-12-10 - _Customer AI & Automation Engineer_
-- **American Housing** - 3 role(s), 3 intern, latest 2026-12-08 - _Software Engineering Internship (Summer 2027)_
+- **Cognite - AI for Industry** - 5 role(s), latest 2026-12-15 - _Director, Go-To-Market Systems & AI_
+- **Hitachi** - 5 role(s), 5 intern, latest 2026-12-17 - _Research Intern - Knowledge Engineering & Generative AI_
+- **Qumulo** - 5 role(s), 2 intern, latest 2026-12-18 - _Senior Member of Technical Staff_
+- **Vectra** - 5 role(s), latest 2026-12-14 - _Customer AI & Automation Engineer_
+- **Ambiq Micro, Inc.** - 4 role(s), 1 intern, latest 2026-12-18 - _MCU Software Security Summer Intern_
+- **Method** - 4 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
+- **Texascapitalbank** - 4 role(s), latest 2026-12-21 - _Full Stack AI Developer_
 - **Buspatrol** - 3 role(s), latest 2026-12-14 - _Sr. DevOps Engineer _
-- **National Life** - 3 role(s), 3 intern, latest 2026-12-08 - _Data Science Intern_
-- **Pelico** - 3 role(s), latest 2026-12-07 - _Fullstack Software Engineer, ADK_
-- **Vay** - 3 role(s), latest 2026-12-11 - _Senior Analytics Engineer_
-- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
+- **Galaxy** - 3 role(s), 1 intern, latest 2026-12-21 - _2027 Site Reliability Engineer Intern-Afton, Texas_
+- **Ambiq** - 2 role(s), 2 intern, latest 2026-12-18 - _MCU Software Security Intern_
+- **CohnReznick** - 2 role(s), 2 intern, latest 2026-12-15 - _Back-End Developer Intern_
 - **DISCO** - 2 role(s), latest 2026-12-14 - _Head of AI Engineering - US_
-- **Flipturn** - 2 role(s), latest 2026-12-08 - _Senior Software Engineer, Embedded_
 - **Gong.io** - 2 role(s), latest 2026-12-14 - _AI Enterprise Architect_
-- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
-- **National Life Insurance Company** - 2 role(s), 1 intern, latest 2026-12-08 - _Data Science Intern – Summer 2027_
-- **PRO-spectus** - 2 role(s), latest 2026-12-10 - _MuleSoft Developer - Healthcare - Hybrid, Addison, TX_
-- **Austin Sensing Company** - 1 role(s), 1 intern, latest 2026-12-07 - _Software Test Engineer Intern_
-- **Bestow** - 1 role(s), latest 2026-12-09 - _Senior Software Engineer II_
+- **New Western Acquisitions** - 2 role(s), 2 intern, latest 2026-12-21 - _Software Development Intern_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Atlas Oil** - 1 role(s), 1 intern, latest 2026-12-18 - _AI Projects Intern_
 - **Farm Credit Bank of Texas** - 1 role(s), 1 intern, latest 2026-12-14 - _Data Engineer Intern - Cloud Data Platform - ML & AI_
-- **inKind** - 1 role(s), latest 2026-12-09 - _Senior Growth Marketer, AI & Automation _
-- **Olix** - 1 role(s), latest 2026-12-11 - _Infrastructure Engineer_
-- **US Conec, Ltd.** - 1 role(s), latest 2026-12-10 - _Software Developer_
 
-### Boston (74)
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **Accenture Federal Services** - 167 role(s), latest 2026-12-14 - _AI and Data Engineer_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **Meta** - 131 role(s), 130 intern, latest 2026-12-11 - _Research Scientist Intern - Robotics_
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Capitalone** - 66 role(s), latest 2026-12-15 - _Staff Full-Stack Engineer_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Zoox** - 61 role(s), 24 intern, latest 2026-12-10 - _AI Engineering Intern, Operational Safety [Summer 2027]_
-- **Microsoft** - 53 role(s), 53 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Visa** - 50 role(s), 45 intern, latest 2026-12-14 - _Senior Director, Data Science & Analytics_
-- **Boston Scientific** - 39 role(s), 39 intern, latest 2026-12-08 - _Data Science Co-op_
-- **NVIDIA** - 38 role(s), 38 intern, latest 2026-12-10 - _PhD Research Intern - Quantum Simulation and AI_
-- **Booz Allen** - 37 role(s), 37 intern, latest 2026-12-09 - _Software Developer Intern_
-- **Xometry** - 34 role(s), latest 2026-12-10 - _Principal Software Engineer_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Ramp** - 29 role(s), 8 intern, latest 2026-12-14 - _Senior Engineer, Backend, Vendor Management_
-- **Lila Sciences** - 27 role(s), 5 intern, latest 2026-12-09 - _Associate Director/Director, Frontier and AI Product Counsel_
-- **Roku** - 27 role(s), 3 intern, latest 2026-12-11 - _AI Software Engineer, Early Careers_
-- **DigitalOcean** - 26 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
-- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **American Family Insurance Group** - 21 role(s), 21 intern, latest 2026-12-11 - _Web Developer Intern_
-- **Flagship Pioneering, Inc.** - 21 role(s), 7 intern, latest 2026-12-10 - _AI Research Scientist_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Athenahealth** - 18 role(s), latest 2026-12-11 - _Senior Software Engineer, Patient Record and Insights_
-- **Cadence** - 18 role(s), 9 intern, latest 2026-12-15 - _Intern Product Validation Engineering: AI Quality Assurance (QA)_
-- **Commure** - 17 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
-- **Toast** - 17 role(s), latest 2026-12-10 - _Senior Manager, Software Engineering (Android) - POS Payments Experience_
-- **New Leaf Energy, Inc.** - 16 role(s), latest 2026-12-14 - _Associate Project Developer, Mid-Atlantic_
-- **Tri** - 16 role(s), 12 intern, latest 2026-12-11 - _Accelerated Science Intern, Machine Learning/Agentic AI_
-- **Elevenlabs** - 13 role(s), latest 2026-12-14 - _Full-Stack Engineer (Backend Leaning)_
-- **Edison%20Scientific** - 12 role(s), latest 2026-12-14 - _Member of Technical Staff, DMPK Scientist_
-- **Sanofi** - 11 role(s), 6 intern, latest 2026-12-15 - _internship 3 to 4 months data science and ai_
-- **Tenstorrent** - 11 role(s), 6 intern, latest 2026-12-11 - _Datacenter & Agentic AI Workload Performance Optimization Engineer_
-- **Bostondynamics** - 10 role(s), latest 2026-12-10 - _Staff Full Stack Software Engineer_
-- **Redhat** - 10 role(s), latest 2026-12-15 - _Software Engineer_
-- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+### Boston (68)
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **Accenture Federal Services** - 151 role(s), latest 2026-12-18 - _AI and Data Engineer_
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Meta** - 134 role(s), 133 intern, latest 2026-12-17 - _Research Scientist Intern - Robotics_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **Zoox** - 63 role(s), 24 intern, latest 2026-12-17 - _AI Engineering Intern, Operational Safety [Summer 2027]_
+- **Microsoft** - 62 role(s), 62 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **NVIDIA** - 40 role(s), 40 intern, latest 2026-12-15 - _PhD Research Intern - Quantum Simulation and AI_
+- **State Street** - 32 role(s), 32 intern, latest 2026-12-21 - _Agentic AI Engineer Intern_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Statestreet** - 27 role(s), 14 intern, latest 2026-12-21 - _Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)_
+- **Xometry** - 26 role(s), latest 2026-12-17 - _Data Science Analyst II, Product Analytics_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **Klaviyo** - 24 role(s), 6 intern, latest 2026-12-18 - _Director of Engineering, Mobile Channels_
+- **Draper** - 23 role(s), 5 intern, latest 2026-12-16 - _Software Engineering Intern (Summer 2027)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Ramp** - 22 role(s), 7 intern, latest 2026-12-14 - _AI Solutions Engineer_
+- **Flagship Pioneering, Inc.** - 21 role(s), 7 intern, latest 2026-12-21 - _AI Research Scientist_
+- **Apple** - 17 role(s), 12 intern, latest 2026-12-18 - _SoC Machine Learning Software Engineer Intern_
+- **Axon** - 16 role(s), 2 intern, latest 2026-12-18 - _CMM Programmer (Onsite)_
+- **Booz Allen** - 15 role(s), 15 intern, latest 2026-12-21 - _Junior AI Software Developer Intern_
+- **Commure** - 15 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
+- **Elevenlabs** - 14 role(s), latest 2026-12-18 - _Full-Stack Engineer (Backend Leaning)_
+- **Edison%20Scientific** - 13 role(s), latest 2026-12-18 - _Member of Technical Staff, DMPK Scientist_
+- **Graphcore** - 13 role(s), 4 intern, latest 2026-12-17 - _AI Platform Architect_
+- **New Leaf Energy, Inc.** - 13 role(s), latest 2026-12-15 - _Associate Project Developer, Mid-Atlantic_
+- **Simspace Corporation** - 13 role(s), latest 2026-12-18 - _Hybrid Infrastructure Engineer_
+- **Toast** - 13 role(s), latest 2026-12-18 - _Principal Software Engineer, Android _
+- **Hopper** - 12 role(s), latest 2026-12-17 - _Senior Data Scientist- Travel Tech _
+- **Tenstorrent** - 12 role(s), 6 intern, latest 2026-12-16 - _Datacenter & Agentic AI Workload Performance Optimization Engineer_
+- **Draftkings** - 11 role(s), 3 intern, latest 2026-12-21 - _Software Architect_
+- **Aerovect** - 10 role(s), latest 2026-12-21 - _Staff Full Stack Engineer, Infrastructure _
+- **Redhat** - 10 role(s), latest 2026-12-15 - _Senior Principal Machine Learning Engineer, Project Lightwell_
 - **Analog Devices** - 8 role(s), 8 intern, latest 2026-12-14 - _Machine Learning for Computational Sensing Research Intern_
-- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
-- **Coderabbit** - 8 role(s), 4 intern, latest 2026-12-07 - _Software Engineer - Enterprise Engineering_
-- **Suno** - 8 role(s), latest 2026-12-08 - _Senior / Staff Software Engineer, AI Leverage_
-- **Bristol Myers Squibb** - 7 role(s), 7 intern, latest 2026-12-11 - _Deep Learning & Foundation Models for Drug Discovery Intern_
-- **Mark43** - 7 role(s), latest 2026-12-10 - _Senior Front-End Engineer - CAD_
-- **Verily** - 7 role(s), latest 2026-12-09 - _Counsel, Tech, AI, and IP_
+- **Cuspai** - 8 role(s), latest 2026-12-21 - _ML Researcher - Digital Twin_
+- **Langchain** - 8 role(s), latest 2026-12-17 - _Software Engineering Manager, Enterprise Readiness & Identity_
+- **Liquid Ai** - 8 role(s), latest 2026-12-15 - _Member of Technical Staff - Applied ML, Audio_
+- **Suno** - 8 role(s), latest 2026-12-18 - _Senior / Staff Software Engineer, AI Leverage_
+- **Athenahealth** - 7 role(s), latest 2026-12-17 - _Senior Coding Associate – Product Line Partner, Customer Experience_
 - **Commonwealth of Massachusetts** - 6 role(s), 6 intern, latest 2026-12-14 - _GIS AI Data Engineer Co-op_
-- **Langchain** - 6 role(s), latest 2026-12-14 - _Software Engineering Manager, Enterprise Readiness & Identity_
-- **Topsort** - 6 role(s), latest 2026-12-11 - _Designer, AI & Growth_
-- **Cartesian Systems** - 5 role(s), 3 intern, latest 2026-12-07 - _Applied ML/CS PhD Internship (6+ months)_
-- **Cloudzero** - 5 role(s), latest 2026-12-07 - _Staff / Principal Software Engineer_
-- **Johnson Controls** - 5 role(s), 5 intern, latest 2026-12-10 - _Software Engineer Co-op_
+- **Recorded Future** - 6 role(s), latest 2026-12-18 - _Senior Data Engineer, Credential Data Pipelines_
+- **Boston Dynamics** - 5 role(s), 5 intern, latest 2026-12-18 - _Software Intern - Multiple Teams_
+- **Datadog** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer_
+- **Eaton** - 5 role(s), 5 intern, latest 2026-12-18 - _Firmware Engineer Intern/Co-op - Research & Development Engineering_
 - **Lilt Corporate** - 5 role(s), latest 2026-12-15 - _Senior Full Stack Engineer_
-- **AstraZeneca** - 4 role(s), 4 intern, latest 2026-12-10 - _Manufacturing Digital and AI Intern_
-- **General Medicine** - 4 role(s), latest 2026-12-14 - _Full-stack Engineer (Boston)_
-- **Hasbro** - 4 role(s), 2 intern, latest 2026-12-07 - _2027 Summer IT & Software Internships_
-- **Psi** - 4 role(s), latest 2026-12-07 - _Member of Technical Staff, AI Research_
-- **Vectra** - 4 role(s), latest 2026-12-10 - _Customer AI & Automation Engineer_
-- **Basecamp Research** - 3 role(s), latest 2026-12-10 - _Software Engineer, Science Platform_
-- **Draper** - 3 role(s), 3 intern, latest 2026-12-10 - _Software Engineering Intern_
-- **Layer Health** - 3 role(s), latest 2026-12-07 - _Contract Data Scientist (40 hrs/wk)_
-- **Lovable** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer, Enterprise_
-- **Neuralconcept** - 3 role(s), latest 2026-12-07 - _Senior CAE and AI Expert_
-- **Pelico** - 3 role(s), latest 2026-12-07 - _Fullstack Software Engineer, ADK_
-- **Statestreet** - 3 role(s), 3 intern, latest 2026-12-08 - _Software Engineering Intern - Full-time Internship (Jan - June 2027)_
+- **Posthog** - 5 role(s), latest 2026-12-18 - _AI Research Engineer_
+- **Vectra** - 5 role(s), latest 2026-12-14 - _Customer AI & Automation Engineer_
+- **Vrtx** - 5 role(s), 2 intern, latest 2026-12-17 - _Summer 2027 Intern, Statistical Programming_
+- **Cartesian Systems** - 4 role(s), 3 intern, latest 2026-12-15 - _Applied ML/CS PhD Internship (3-6 months)_
+- **Hasbro** - 4 role(s), 2 intern, latest 2026-12-17 - _2027 Summer IT & Software Internships_
+- **Layer Health** - 4 role(s), latest 2026-12-16 - _Contract Data Scientist (40 hrs/wk)_
+- **Multiplylabs** - 4 role(s), latest 2026-12-16 - _Senior / Staff Software Engineer, Applications_
+- **Starburst** - 3 role(s), latest 2026-12-17 - _AI Agent Engineer_
+- **Takeda** - 3 role(s), 3 intern, latest 2026-12-16 - _Process Data Engineer Intern_
+- **Air Space Intelligence** - 2 role(s), 2 intern, latest 2026-12-15 - _Software Engineer Intern_
 - **Connelly Partners** - 2 role(s), 2 intern, latest 2026-12-13 - _Data & Analytics Intern_
-- **Energy Solutions - USA** - 2 role(s), latest 2026-12-09 - _Workday Developer - Temporary (Hybrid - US)_
-- **GRVTY** - 2 role(s), 2 intern, latest 2026-12-07 - _AI Scientist Intern_
-- **Hiverge** - 2 role(s), latest 2026-12-09 - _Platform Engineer_
-- **Iterative Health** - 2 role(s), latest 2026-12-09 - _Applied AI Engineer _
-- **Mass General Brigham** - 2 role(s), 1 intern, latest 2026-12-09 - _Postdoctoral Fellow in Artificial Intelligence/Machine Learning for Maternal and Periopera_
-- **Perk** - 2 role(s), latest 2026-12-14 - _Staff Software Engineer - Boston_
-- **Takeda** - 2 role(s), 2 intern, latest 2026-12-07 - _Process Data Engineer Intern_
-- **Immuta** - 1 role(s), latest 2026-12-11 - _Sr. Data Analytics Engineer_
+- **ERGO NEXT Insurance** - 2 role(s), latest 2026-12-21 - _AI Engineer - Agentic Underwriter _
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Alexion** - 1 role(s), 1 intern, latest 2026-12-16 - _Statistical Programming Intern_
+- **Beacon Biosignals** - 1 role(s), latest 2026-12-16 - _Mobile App Engineer (React Native)_
+- **Evolv Technologies** - 1 role(s), 1 intern, latest 2026-12-18 - _Front-End Software Engineering Intern_
+- **Evolve Technology** - 1 role(s), 1 intern, latest 2026-12-18 - _Front-End Software Engineer Intern_
+- **Motional** - 1 role(s), 1 intern, latest 2026-12-21 - _Research Engineer Intern - PhD, Infrastructure_
+- **Perk** - 1 role(s), latest 2026-12-14 - _Senior Frontend Software Engineer_
 - **Posh Ai** - 1 role(s), latest 2026-12-14 - _Staff Software Engineer_
+- **Santander** - 1 role(s), 1 intern, latest 2026-12-18 - _Data & Analytics Intern_
 
-### Los Angeles (55)
-- **SpaceX** - 314 role(s), latest 2026-12-11 - _Aerospace Software Engineer (Starfall)_
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **Accenture Federal Services** - 167 role(s), latest 2026-12-14 - _AI and Data Engineer_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Rocket Lab Corporation** - 39 role(s), 2 intern, latest 2026-12-14 - _Analytics Engineer II_
-- **Rivian** - 37 role(s), 37 intern, latest 2026-12-10 - _Supply Chain Data, AI and Business Intelligence Co-op Intern_
-- **DoorDash USA** - 34 role(s), 3 intern, latest 2026-12-07 - _Autonomy Platform Engineer_
-- **ATOMS Careers page** - 31 role(s), 2 intern, latest 2026-12-14 - _AI Research Intern (PhD)_
-- **Roku** - 27 role(s), 3 intern, latest 2026-12-11 - _AI Software Engineer, Early Careers_
-- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
-- **The Aerospace Corporation** - 25 role(s), 25 intern, latest 2026-12-08 - _Machine Learning Engineer Intern_
-- **CHAOS Industries** - 24 role(s), latest 2026-12-09 - _Embedded SW/Firmware Design Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Apex Technology Inc** - 22 role(s), 11 intern, latest 2026-12-13 - _Senior Flight Software Engineer_
-- **Trace3** - 21 role(s), 5 intern, latest 2026-12-07 - _Architect_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Commure** - 17 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
-- **FanDuel** - 17 role(s), latest 2026-12-14 - _Analytics Engineer_
-- **Voyager Technologies, Inc.** - 17 role(s), 2 intern, latest 2026-12-07 - _2027 Software Engineering Intern _
-- **ALTEN Technology USA** - 16 role(s), latest 2026-12-08 - _Data Analyst / Architect_
-- **Hadrian Automation** - 14 role(s), latest 2026-12-08 - _All Levels:  Frontend Software Engineer_
-- **Northwoodspace** - 13 role(s), latest 2026-12-11 - _Senior Software Engineer (Prism)_
-- **Ngc** - 12 role(s), latest 2026-12-15 - _Sentinel Sr Principal Software Engineer - 20831_
-- **Quindar** - 10 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
-- **Turing** - 10 role(s), latest 2026-12-07 - _AI Engagement Lead (Enterprise AI Daniel)_
-- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
-- **Crunchyroll, LLC** - 8 role(s), latest 2026-12-12 - _Senior Software Engineer_
+### Los Angeles (41)
+- **SpaceX** - 328 role(s), latest 2026-12-21 - _Aerospace Software Engineer (Starfall)_
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **Rocket Lab Corporation** - 38 role(s), 2 intern, latest 2026-12-18 - _Analytics Engineer II_
+- **Reddit** - 35 role(s), latest 2026-12-16 - _Analytics Engineer_
+- **CHAOS Industries** - 26 role(s), latest 2026-12-19 - _Embedded SW/Firmware Design Engineer_
+- **Apex Technology Inc** - 25 role(s), 12 intern, latest 2026-12-18 - _Senior Flight Software Engineer_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Trace3** - 22 role(s), 5 intern, latest 2026-12-15 - _Architect_
+- **Voyager Technologies, Inc.** - 20 role(s), 2 intern, latest 2026-12-18 - _2027 Software Engineering Intern _
+- **FanDuel** - 18 role(s), latest 2026-12-17 - _Analytics Engineer_
+- **Twitch** - 17 role(s), 4 intern, latest 2026-12-18 - _Applied Scientist_
+- **Commure** - 15 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
+- **ALTEN Technology USA** - 14 role(s), latest 2026-12-16 - _ADAS-  Software Engineer_
+- **Hadrian Automation** - 12 role(s), latest 2026-12-18 - _All Levels:  Frontend Software Engineer_
+- **Greendotcorp** - 10 role(s), latest 2026-12-17 - _Sr. Engineer, Software Development_
+- **Rivet** - 9 role(s), 1 intern, latest 2026-12-17 - _Senior Software Engineer, SLAM/VIO_
+- **Turing** - 9 role(s), latest 2026-12-18 - _AI Engagement Lead (Enterprise AI Daniel)_
+- **K2 Space ** - 8 role(s), latest 2026-12-18 - _Data Engineer_
+- **Pragmatike** - 8 role(s), latest 2026-12-21 - _Forward Deployed Engineer – Networking_
+- **Quindar** - 8 role(s), latest 2026-12-14 - _Cleared Full Stack Engineer_
 - **Revel** - 8 role(s), 4 intern, latest 2026-12-14 - _Full Stack Software Engineer (Mid-Staff)_
-- **Varda Space Industries** - 8 role(s), 4 intern, latest 2026-12-14 - _Cloud Security Engineer_
-- **K2 Space ** - 7 role(s), latest 2026-12-08 - _Data Engineer_
-- **Fox** - 6 role(s), 1 intern, latest 2026-12-09 - _Software Engineer II_
-- **Vast** - 6 role(s), latest 2026-12-11 - _Avionics Test Software Engineer_
+- **Varda Space Industries** - 8 role(s), 4 intern, latest 2026-12-18 - _Cloud Security Engineer_
+- **AbbVie** - 7 role(s), 7 intern, latest 2026-12-20 - _Business Technology Solutions Intern - Data & Software Engineering_
+- **AXS** - 7 role(s), latest 2026-12-15 - _Director, Software Engineering - Resale, Upgrades & Marketplace _
+- **Disney** - 7 role(s), 7 intern, latest 2026-12-19 - _Product & Technology Software Engineering Intern_
+- **Antares** - 6 role(s), latest 2026-12-16 - _Senior Software Engineer, Hardware Test Platform_
+- **Schneider Electric** - 6 role(s), 6 intern, latest 2026-12-16 - _AI Quality & Continuous Improvement Intern_
 - **AMETEK** - 5 role(s), 5 intern, latest 2026-12-15 - _Engineering Automation and AI Intern_
-- **Pragmatike** - 5 role(s), latest 2026-12-08 - _Research Engineer, Simulation (SF)_
-- **Quantum Space** - 5 role(s), latest 2026-12-08 - _Flight Software Engineer I_
+- **Blackline** - 5 role(s), latest 2026-12-16 - _Staff I Data Engineer_
 - **Radiant Industries** - 5 role(s), latest 2026-12-14 - _ Staff Data Platform Engineer, Enterprise Data_
-- **Space Kinetic** - 5 role(s), 2 intern, latest 2026-12-11 - _Software Developer – Manufacturing Automation & Process Optimization_
-- **AbbVie** - 4 role(s), 4 intern, latest 2026-12-08 - _Business Technology Solutions Intern - Data & Software Engineering_
-- **AstraZeneca** - 4 role(s), 4 intern, latest 2026-12-10 - _Manufacturing Digital and AI Intern_
-- **Rainmaker** - 4 role(s), latest 2026-12-15 - _Software Engineer, Product_
-- **Usc** - 4 role(s), latest 2026-12-14 - _Data Scientist (ITS)_
-- **Americancentury** - 3 role(s), latest 2026-12-09 - _Software Engineer Associate_
-- **Parallel Systems** - 3 role(s), 2 intern, latest 2026-12-11 - _Senior Machine Learning/Computer Vision Engineer_
-- **Thrive Market** - 3 role(s), latest 2026-12-07 - _Principal Software Engineer, Web_
-- **Arbor Energy** - 2 role(s), latest 2026-12-10 - _Sr. CNC Machinist / Programmer _
+- **Rainmaker** - 4 role(s), latest 2026-12-21 - _Software Engineer, Product_
+- **AEG Worldwide** - 3 role(s), latest 2026-12-15 - _Director, Software Engineering - Resale, Upgrades & Marketplace _
+- **Centerfield** - 3 role(s), 3 intern, latest 2026-12-21 - _Software Engineer Intern (6-Month)_
+- **Edwards** - 2 role(s), latest 2026-12-16 - _Senior Principal Engineer, Software Systems - Digital Product R&D_
+- **General Matter** - 2 role(s), latest 2026-12-17 - _Embedded Software Engineer, Motor Control & Real-Time Systems_
 - **Graymatter Robotics** - 2 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
-- **Memorang** - 2 role(s), latest 2026-12-07 - _Memorang_
-- **Pivotal Health** - 2 role(s), latest 2026-12-08 - _Staff Software Engineer (New Products)_
-- **Rangeview Inc.** - 2 role(s), latest 2026-12-08 - _Senior Facilities Infrastructure Engineer_
-- **Skyryse** - 2 role(s), latest 2026-12-08 - _App Developer_
-- **New Relic** - 1 role(s), latest 2026-12-08 - _Principal Software Engineer - AI Platform_
-- **Taboola** - 1 role(s), latest 2026-12-11 - _Software Engineer – Frontend_
-- **Vastai** - 1 role(s), latest 2026-12-11 - _QA Engineer (Software)_
+- **Thatgamecompany** - 2 role(s), latest 2026-12-19 - _Senior Engine Programmer_
 
-### San Diego (32)
-- **Accenture Federal Services** - 167 role(s), latest 2026-12-14 - _AI and Data Engineer_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **TikTok** - 116 role(s), 116 intern, latest 2026-12-11 - _Machine Learning Engineer Intern - E-Commerce Recommendation Mall_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Zoox** - 61 role(s), 24 intern, latest 2026-12-10 - _AI Engineering Intern, Operational Safety [Summer 2027]_
-- **ByteDance** - 52 role(s), 52 intern, latest 2026-12-08 - _Research Scientist Intern - Seed Responsible AI_
-- **Lucid Motors** - 48 role(s), 17 intern, latest 2026-12-11 - _CMM Programmer_
-- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
-- **ASML** - 40 role(s), 40 intern, latest 2026-12-11 - _Frontend Developer Intern_
-- **Booz Allen** - 37 role(s), 37 intern, latest 2026-12-09 - _Software Developer Intern_
-- **PlayStation Global** - 32 role(s), latest 2026-12-08 - _Animation Tools Programmer_
-- **Databricks** - 25 role(s), 3 intern, latest 2026-12-14 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **AeroVironment** - 19 role(s), 19 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Aptiv** - 19 role(s), 18 intern, latest 2026-12-15 - _Cloud Networking Senior Software Developer_
-- **Reliable Robotics** - 17 role(s), 5 intern, latest 2026-12-08 - _Simulation Software Engineer_
-- **Voyager Technologies, Inc.** - 17 role(s), 2 intern, latest 2026-12-07 - _2027 Software Engineering Intern _
-- **Innovative Defense Technologies** - 13 role(s), 13 intern, latest 2026-12-08 - _Software Systems Engineer Intern_
-- **Ngc** - 12 role(s), latest 2026-12-15 - _Sentinel Sr Principal Software Engineer - 20831_
-- **Psu** - 12 role(s), latest 2026-12-15 - _Research Engineer - Nanofabrication_
-- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **Fico** - 8 role(s), latest 2026-12-11 - _Senior Research Engineer – Applied AI - Formal Verification (Reasoning & Verification)_
-- **Axos** - 6 role(s), 2 intern, latest 2026-12-12 - _Software Development Intern_
-- **GoFundMe** - 6 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern, Masters or PHD Summer 2027_
+### San Diego (25)
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **TikTok** - 117 role(s), 117 intern, latest 2026-12-16 - _Data Engineer Intern - Data Platform - TikTok BP_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Zoox** - 63 role(s), 24 intern, latest 2026-12-17 - _AI Engineering Intern, Operational Safety [Summer 2027]_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **ASML** - 42 role(s), 42 intern, latest 2026-12-21 - _Frontend Developer Intern_
+- **PlayStation Global** - 32 role(s), latest 2026-12-18 - _Animation Tools Programmer_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Cisco** - 22 role(s), 22 intern, latest 2026-12-18 - _Software Engineer Full Stack / Backend 1 Intern_
+- **Voyager Technologies, Inc.** - 20 role(s), 2 intern, latest 2026-12-18 - _2027 Software Engineering Intern _
+- **Shield AI** - 18 role(s), 17 intern, latest 2026-12-15 - _Data Science Intern_
+- **Booz Allen** - 15 role(s), 15 intern, latest 2026-12-21 - _Junior AI Software Developer Intern_
+- **Psu** - 8 role(s), latest 2026-12-18 - _Assistant Professor of Learning, Design, and Technology (AI and Learning Technologies)_
+- **Shield** - 8 role(s), 8 intern, latest 2026-12-15 - _Embedded Firmware Intern_
 - **AMETEK** - 5 role(s), 5 intern, latest 2026-12-15 - _Engineering Automation and AI Intern_
-- **Iambic Therapeutics** - 4 role(s), latest 2026-12-12 - _ Research Scientist II/Senior, Discovery Machine Learning_
-- **Schrödinger** - 4 role(s), latest 2026-12-11 - _Materials Science Machine Learning Scientist_
-- **Ditto** - 3 role(s), latest 2026-12-08 - _Senior Forward Deployed Engineer - Platform _
-- **Lilly** - 2 role(s), latest 2026-12-09 - _Executive Director - Clinical Research Scientist_
-- **New Relic** - 1 role(s), latest 2026-12-08 - _Principal Software Engineer - AI Platform_
+- **Ditto** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer - Platform _
+- **Vrtx** - 5 role(s), 2 intern, latest 2026-12-17 - _Summer 2027 Intern, Statistical Programming_
+- **Lilly** - 4 role(s), latest 2026-12-15 - _Executive Director - Clinical Research Scientist_
+- **Element Biosciences** - 3 role(s), 3 intern, latest 2026-12-18 - _AI Intern_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Callaway Golf** - 1 role(s), 1 intern, latest 2026-12-21 - _Artificial Intelligence Intern_
+- **Cellanome** - 1 role(s), latest 2026-12-16 - _Software Engineer - LIMS (Contract)_
+- **NetraDyne** - 1 role(s), 1 intern, latest 2026-12-16 - _AI Research & Engineering Intern_
 
-### Washington DC (76)
-- **SpaceX** - 314 role(s), latest 2026-12-11 - _Aerospace Software Engineer (Starfall)_
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **Accenture Federal Services** - 167 role(s), latest 2026-12-14 - _AI and Data Engineer_
-- **Meta** - 131 role(s), 130 intern, latest 2026-12-11 - _Research Scientist Intern - Robotics_
-- **Openai** - 128 role(s), 1 intern, latest 2026-12-15 - _Data Scientist, Integrity_
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Capitalone** - 66 role(s), latest 2026-12-15 - _Staff Full-Stack Engineer_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **Caci** - 64 role(s), 26 intern, latest 2026-12-15 - _Full-Stack Web Applications Developer_
-- **General Dynamics Mission Systems** - 48 role(s), 48 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Lucid Motors** - 48 role(s), 17 intern, latest 2026-12-11 - _CMM Programmer_
-- **Gdit** - 42 role(s), 2 intern, latest 2026-12-15 - _Summer 2027 Cloud Services Internship_
-- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
-- **Leidos** - 42 role(s), 42 intern, latest 2026-12-12 - _Software Engineer Intern_
-- **General Dynamics Information Technology** - 40 role(s), 40 intern, latest 2026-12-14 - _Software Development Intern_
-- **Rocket Lab Corporation** - 39 role(s), 2 intern, latest 2026-12-14 - _Analytics Engineer II_
-- **Booz Allen** - 37 role(s), 37 intern, latest 2026-12-09 - _Software Developer Intern_
-- **Xometry** - 34 role(s), latest 2026-12-10 - _Principal Software Engineer_
-- **Applied** - 32 role(s), latest 2026-12-15 - _Software Engineer - Low Speed Motion Planning & Control_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Palantir** - 29 role(s), 20 intern, latest 2026-12-14 - _Backend Software Engineer - Data Connectors_
-- **Stripe** - 28 role(s), 5 intern, latest 2026-12-11 - _AI Engineer_
-- **Nwis** - 27 role(s), latest 2026-12-10 - _Cloud Infrastructure Engineer_
-- **Databricks** - 25 role(s), 3 intern, latest 2026-12-14 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
-- **The Aerospace Corporation** - 25 role(s), 25 intern, latest 2026-12-08 - _Machine Learning Engineer Intern_
-- **CHAOS Industries** - 24 role(s), latest 2026-12-09 - _Embedded SW/Firmware Design Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Att** - 18 role(s), latest 2026-12-15 - _Lead Embedded Firmware Engineer – Residential Gateways (prplOS & Wireless)_
-- **ALTEN Technology USA** - 16 role(s), latest 2026-12-08 - _Data Analyst / Architect_
-- **Clarity Innovations** - 16 role(s), latest 2026-12-14 - _Chief Engineer; Data Engineering _
-- **Peregrine Technologies** - 16 role(s), latest 2026-12-15 - _Applied AI Engineering Lead_
-- **Innodata Inc.** - 14 role(s), latest 2026-12-07 - _AI Agentic Workflow Reviewer_
-- **M9 Solutions** - 14 role(s), latest 2026-12-11 - _Cloud Developer_
-- **Innovative Defense Technologies** - 13 role(s), 13 intern, latest 2026-12-08 - _Software Systems Engineer Intern_
-- **Northwoodspace** - 13 role(s), latest 2026-12-11 - _Senior Software Engineer (Prism)_
-- **Red Cell Partners** - 12 role(s), latest 2026-12-10 - _Defcon AI - Proposal Manager_
-- **Alarm.com** - 10 role(s), latest 2026-12-09 - _Cloud Systems Engineer_
-- **Lockheed Martin** - 10 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **Quindar** - 10 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
-- **Tsc** - 10 role(s), latest 2026-12-11 - _Mid-Level Embedded Software Engineer_
-- **Appian Corporation ** - 9 role(s), latest 2026-12-14 - _DevOps Engineer_
-- **DLH ** - 9 role(s), 2 intern, latest 2026-12-07 - _AI Process Automation Engineer - Security (Job 1534)_
-- **Guidehouse** - 9 role(s), latest 2026-12-15 - _Senior Software Engineer_
-- **i360technologies, Inc.** - 9 role(s), latest 2026-12-09 - _OIC Interface Developer_
-- **Systems Planning and Analysis** - 9 role(s), 9 intern, latest 2026-12-09 - _Data Engineer Intern_
+### Washington DC (73)
+- **SpaceX** - 328 role(s), latest 2026-12-21 - _Aerospace Software Engineer (Starfall)_
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **Accenture Federal Services** - 151 role(s), latest 2026-12-18 - _AI and Data Engineer_
+- **Meta** - 134 role(s), 133 intern, latest 2026-12-17 - _Research Scientist Intern - Robotics_
+- **Openai** - 134 role(s), 1 intern, latest 2026-12-18 - _Software Engineer, Youth Well-Being_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Capitalone** - 78 role(s), latest 2026-12-21 - _Senior Manager, Full-stack Engineer_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **General Dynamics Mission Systems** - 47 role(s), 47 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **Lucid Motors** - 44 role(s), 17 intern, latest 2026-12-15 - _CMM Programmer_
+- **General Dynamics Information Technology** - 42 role(s), 42 intern, latest 2026-12-21 - _Software Development Intern_
+- **Rocket Lab Corporation** - 38 role(s), 2 intern, latest 2026-12-18 - _Analytics Engineer II_
+- **Palantir** - 30 role(s), 20 intern, latest 2026-12-17 - _Backend Software Engineer - Data Connectors_
+- **CACI** - 29 role(s), 29 intern, latest 2026-12-15 - _Software Engineer Intern - Summer 2027_
+- **Nwis** - 29 role(s), 1 intern, latest 2026-12-18 - _Software Developer Intern/Coop_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Applied** - 26 role(s), latest 2026-12-16 - _Software Engineer - Low Speed Motion Planning & Control_
+- **CHAOS Industries** - 26 role(s), latest 2026-12-19 - _Embedded SW/Firmware Design Engineer_
+- **Xometry** - 26 role(s), latest 2026-12-17 - _Data Science Analyst II, Product Analytics_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Innodata Inc.** - 18 role(s), latest 2026-12-15 - _CBRNE AI Safety Evaluator_
+- **Shield AI** - 18 role(s), 17 intern, latest 2026-12-15 - _Data Science Intern_
+- **Twenty** - 18 role(s), latest 2026-12-17 - _Applied AI Engineer_
+- **Axon** - 16 role(s), 2 intern, latest 2026-12-18 - _CMM Programmer (Onsite)_
+- **True Anomaly** - 16 role(s), latest 2026-12-18 - _Assembly, Integration & Test (AI&T) Lead_
+- **Appliedis** - 15 role(s), latest 2026-12-14 - _Linux Automation Administrator_
+- **Booz Allen** - 15 role(s), 15 intern, latest 2026-12-21 - _Junior AI Software Developer Intern_
+- **ALTEN Technology USA** - 14 role(s), latest 2026-12-16 - _ADAS-  Software Engineer_
+- **Lockheed Martin** - 13 role(s), 13 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Planet** - 13 role(s), 8 intern, latest 2026-12-17 - _Geospatial Data Scientist_
+- **Two Six Technologies** - 13 role(s), 2 intern, latest 2026-12-16 - _Associate Research Director – Artificial Intelligence & Machine Learning _
+- **Hopper** - 12 role(s), latest 2026-12-17 - _Senior Data Scientist- Travel Tech _
+- **Red Cell Partners** - 11 role(s), latest 2026-12-21 - _Defcon AI - Proposal Manager_
+- **Alarm.com** - 10 role(s), latest 2026-12-17 - _Cloud Systems Engineer_
+- **Aledade** - 10 role(s), latest 2026-12-21 - _Director, Clinical AI, Remote_
+- **Axle** - 10 role(s), latest 2026-12-15 - _Bioinformatics / Data Scientist_
+- **Clarity Innovations** - 10 role(s), latest 2026-12-21 - _Chief Engineer; Data Engineering _
+- **Redhorsecorp** - 10 role(s), latest 2026-12-16 - _AI Engineer_
+- **Atalanta** - 9 role(s), 7 intern, latest 2026-12-15 - _Forward Deployed Engineer_
+- **Rivet** - 9 role(s), 1 intern, latest 2026-12-17 - _Senior Software Engineer, SLAM/VIO_
+- **Tanium** - 9 role(s), 1 intern, latest 2026-12-18 - _AI Data Scientist Intern - Summer 2027 _
+- **Tsc** - 9 role(s), latest 2026-12-16 - _Developer Experience & AI Enablement Lead_
 - **Air** - 8 role(s), latest 2026-12-14 - _AI Engineer, Internal Enablement & Productivity_
-- **Aledade** - 8 role(s), latest 2026-12-14 - _Director, GTM Automation & AI Effectiveness (Remote)_
-- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
-- **LIGHTFEATHER IO LLC** - 7 role(s), latest 2026-12-11 - _Azure Cloud Security Engineer_
-- **Core One** - 6 role(s), latest 2026-12-11 - _Cloud DevOps Architect_
-- **IDEMIA** - 6 role(s), 6 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Spear Ai** - 6 role(s), latest 2026-12-11 - _Meridian: Forward Deployed Infrastructure Engineer (Senior / Suitland, MD / Hybrid) [TS/SC_
-- **Verisign** - 6 role(s), latest 2026-12-14 - _Oracle Database - Platform Engineer_
-- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
+- **Anduril** - 8 role(s), 8 intern, latest 2026-12-16 - _Firmware Engineer Intern_
+- **Appian Corporation ** - 8 role(s), latest 2026-12-14 - _DevOps Engineer_
+- **Crowdstrike** - 8 role(s), 2 intern, latest 2026-12-17 - _Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)_
+- **Quindar** - 8 role(s), latest 2026-12-14 - _Cleared Full Stack Engineer_
+- **Core One** - 7 role(s), latest 2026-12-18 - _Back End Developer_
+- **LIGHTFEATHER IO LLC** - 7 role(s), latest 2026-12-18 - _Azure Cloud Security Engineer_
+- **Oddball** - 7 role(s), latest 2026-12-17 - _Data Engineer_
+- **Applied Research Associates** - 6 role(s), 6 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Recorded Future** - 6 role(s), latest 2026-12-18 - _Senior Data Engineer, Credential Data Pipelines_
+- **Vannevar** - 6 role(s), latest 2026-12-17 - _DevOps Engineer_
+- **Ditto** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer - Platform _
+- **Factory** - 5 role(s), latest 2026-12-17 - _Infrastructure Engineer_
+- **Kaizenlabs** - 5 role(s), latest 2026-12-17 - _Software Engineer, Delivery_
 - **Lilt Corporate** - 5 role(s), latest 2026-12-15 - _Senior Full Stack Engineer_
-- **Conductorai** - 4 role(s), 2 intern, latest 2026-12-10 - _Forward Deployed Software Engineer_
-- **IDEMIA North America** - 4 role(s), 4 intern, latest 2026-12-07 - _Cloud Software Engineering Intern_
+- **Helsing** - 4 role(s), latest 2026-12-16 - _Firmware Engineer_
 - **Kapitus** - 4 role(s), latest 2026-12-14 - _Data Engineer - Snowflake & DBT_
-- **Usc** - 4 role(s), latest 2026-12-14 - _Data Scientist (ITS)_
-- **Bah** - 3 role(s), 3 intern, latest 2026-12-15 - _Corporate Growth AI & Data Intelligence Intern_
-- **Dev Technology** - 3 role(s), latest 2026-12-14 - _M365 Front-end Developer, Web Publisher_
-- **Ditto** - 3 role(s), latest 2026-12-08 - _Senior Forward Deployed Engineer - Platform _
+- **Method** - 4 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
+- **Runetech** - 4 role(s), latest 2026-12-17 - _Backend Software Engineer - Simulations_
+- **BlackSky** - 3 role(s), latest 2026-12-16 - _Senior Geospatial Software Developer_
+- **Bloomberg Industry Group** - 3 role(s), 3 intern, latest 2026-12-16 - _Engineer Intern - AI Enablement_
+- **Evergreenix** - 3 role(s), latest 2026-12-16 - _Senior Software Engineer (TS/SCI Preferred)_
 - **Freddie Mac** - 3 role(s), 3 intern, latest 2026-12-14 - _Multifamily Capital Markets Analytics & Engineering Intern_
-- **Helsing** - 3 role(s), latest 2026-12-11 - _Senior Software Engineer_
+- **GEICO** - 3 role(s), 3 intern, latest 2026-12-21 - _TDP Software and AI Intern_
 - **Obviant** - 3 role(s), latest 2026-12-14 - _Data Scientist_
-- **Second Front Systems** - 3 role(s), latest 2026-12-10 - _Senior Forward Deployed Engineer_
-- **American** - 2 role(s), latest 2026-12-09 - _Video Production Assistant, AI Video Creation (Student)_
-- **Knox Systems** - 2 role(s), latest 2026-12-14 - _ServiceNow Platform Engineer_
-- **M.C. Dean** - 2 role(s), 2 intern, latest 2026-12-09 - _Software Engineer Intern_
-- **Politico** - 2 role(s), latest 2026-12-09 - _Senior Newsroom Developer_
-- **United Educators** - 2 role(s), 2 intern, latest 2026-12-10 - _Data Scientist Intern_
-- **3E** - 1 role(s), latest 2026-12-11 - _Director, AI Product Assurance_
-- **GEICO** - 1 role(s), 1 intern, latest 2026-12-08 - _TDP Software and AI Intern_
+- **Knox Systems** - 2 role(s), latest 2026-12-16 - _Senior AI Automation Engineer_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
 - **Simple Technology Solutions** - 1 role(s), latest 2026-12-14 - _Microsoft Power Platform Developer _
+- **Usc** - 1 role(s), latest 2026-12-17 - _Research Computer Scientist, Reconfigurable Computer Architecture_
 
-### Denver / Boulder (35)
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **Caci** - 64 role(s), 26 intern, latest 2026-12-15 - _Full-Stack Web Applications Developer_
-- **Visa** - 50 role(s), 45 intern, latest 2026-12-14 - _Senior Director, Data Science & Analytics_
-- **Xometry** - 34 role(s), latest 2026-12-10 - _Principal Software Engineer_
-- **Crusoe** - 32 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
-- **Palantir** - 29 role(s), 20 intern, latest 2026-12-14 - _Backend Software Engineer - Data Connectors_
-- **Ramp** - 29 role(s), 8 intern, latest 2026-12-14 - _Senior Engineer, Backend, Vendor Management_
-- **DigitalOcean** - 26 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
-- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Trace3** - 21 role(s), 5 intern, latest 2026-12-07 - _Architect_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Gusto, Inc.** - 18 role(s), 2 intern, latest 2026-12-11 - _Infrastructure Engineer_
-- **Fivetran ** - 13 role(s), latest 2026-12-11 - _AI Technical Engineer_
-- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
-- **Defense Unicorns** - 10 role(s), latest 2026-12-07 - _Agentic AI Engineer_
-- **Litera** - 10 role(s), latest 2026-12-08 - _Data Engineer_
-- **Quindar** - 10 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
-- **Infleqtion** - 8 role(s), 8 intern, latest 2026-12-15 - _Quantum Software Intern - Quantum Software_
-- **Ibotta** - 5 role(s), 3 intern, latest 2026-12-08 - _Manager, Data Science_
-- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
+### Denver / Boulder (33)
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Palantir** - 30 role(s), 20 intern, latest 2026-12-17 - _Backend Software Engineer - Data Connectors_
+- **CACI** - 29 role(s), 29 intern, latest 2026-12-15 - _Software Engineer Intern - Summer 2027_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Xometry** - 26 role(s), latest 2026-12-17 - _Data Science Analyst II, Product Analytics_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Ramp** - 22 role(s), 7 intern, latest 2026-12-14 - _AI Solutions Engineer_
+- **Trace3** - 22 role(s), 5 intern, latest 2026-12-15 - _Architect_
+- **Muon Space** - 17 role(s), 8 intern, latest 2026-12-18 - _Flight Software Engineering Intern (Summer 2027)_
+- **True Anomaly** - 16 role(s), latest 2026-12-18 - _Assembly, Integration & Test (AI&T) Lead_
+- **Gusto, Inc.** - 15 role(s), 2 intern, latest 2026-12-18 - _Client Platform Engineer_
+- **Fivetran ** - 12 role(s), latest 2026-12-18 - _AI Technical Engineer_
+- **Infleqtion** - 10 role(s), 10 intern, latest 2026-12-18 - _Quantum Software Intern - Quantum Software_
+- **Litera** - 9 role(s), latest 2026-12-16 - _Associate Software Engineer_
+- **Arrow** - 8 role(s), latest 2026-12-16 - _Senior Site Reliability Engineer (SRE)_
+- **Quindar** - 8 role(s), latest 2026-12-14 - _Cleared Full Stack Engineer_
+- **Prologis** - 6 role(s), 2 intern, latest 2026-12-18 - _Lead AI Engineer_
+- **Veolia** - 6 role(s), 6 intern, latest 2026-12-17 - _Manufacturing Software Engineer Intern_
+- **Datadog** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer_
+- **Fastly** - 5 role(s), latest 2026-12-15 - _Senior Customer Solutions Engineer, Cloud_
 - **Lilt Corporate** - 5 role(s), latest 2026-12-15 - _Senior Full Stack Engineer_
-- **Prologis** - 5 role(s), 2 intern, latest 2026-12-15 - _Data Scientist_
-- **Veolia** - 5 role(s), 5 intern, latest 2026-12-07 - _Manufacturing Software Engineer Intern_
-- **Fastly** - 4 role(s), latest 2026-12-11 - _Senior Customer Solutions Engineer, Cloud_
-- **Zinnia** - 4 role(s), latest 2026-12-08 - _Data Engineer III _
+- **Angi** - 4 role(s), 3 intern, latest 2026-12-15 - _Senior Salesforce Developer_
+- **Lilly** - 4 role(s), latest 2026-12-15 - _Executive Director - Clinical Research Scientist_
+- **Ringcentral** - 4 role(s), latest 2026-12-21 - _Site Reliability Engineer_
+- **Ambrook** - 3 role(s), latest 2026-12-16 - _Software Engineer, Product_
 - **Crocs** - 3 role(s), 3 intern, latest 2026-12-14 - _Applied AI Intern_
-- **Denverhealth** - 3 role(s), latest 2026-12-15 - _Medical Assistant (MA) - RED Primary HIV Mobile Care Clinic_
-- **Bpinternational** - 2 role(s), latest 2026-12-12 - _Senior AI Delivery Engineer_
-- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
-- **AMP: AI-Powered Sortation for Waste and Recycling** - 1 role(s), latest 2026-12-10 - _Software Engineer - Cloud_
-- **Crocs and HEYDUDE** - 1 role(s), 1 intern, latest 2026-12-11 - _Business Intelligence Intern_
-- **Rowan** - 1 role(s), latest 2026-12-08 - _Data Engineer, Operations Analytics_
+- **Lux Aeterna** - 2 role(s), 2 intern, latest 2026-12-18 - _Software Engineer Intern - Ground & Operations_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Nylas** - 1 role(s), latest 2026-12-15 - _Site Reliability Engineer II_
+- **Tepa Companies** - 1 role(s), 1 intern, latest 2026-12-18 - _Environmental Data Analyst Intern_
 
-### Atlanta (27)
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **T-Mobile** - 65 role(s), 65 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Microsoft** - 53 role(s), 53 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Rivian** - 37 role(s), 37 intern, latest 2026-12-10 - _Supply Chain Data, AI and Business Intelligence Co-op Intern_
-- **DigitalOcean** - 26 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Veeam Software** - 23 role(s), 3 intern, latest 2026-12-08 - _C# Developer_
-- **Bose** - 22 role(s), 22 intern, latest 2026-12-11 - _Data Science Co-op - NLP & GenAI_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Att** - 18 role(s), latest 2026-12-15 - _Lead Embedded Firmware Engineer – Residential Gateways (prplOS & Wireless)_
-- **FanDuel** - 17 role(s), latest 2026-12-14 - _Analytics Engineer_
-- **Travelers** - 17 role(s), 2 intern, latest 2026-12-14 - _Data Science Leadership Development Program (DSLDP) Intern_
-- **Truist** - 17 role(s), latest 2026-12-14 - _Software Engineer_
-- **Genpact** - 16 role(s), latest 2026-12-15 - _Developer - Automation N 4A_
-- **Boseallaboutme** - 14 role(s), 8 intern, latest 2026-12-12 - _DSP/ML Research Engineer Intern_
-- **Nebo** - 5 role(s), 5 intern, latest 2026-12-07 - _Full Stack Engineer Intern_
-- **Westernunion** - 5 role(s), latest 2026-12-11 - _Software Engineering Architect/Engineer_
-- **Zinnia** - 4 role(s), latest 2026-12-08 - _Data Engineer III _
-- **Bah** - 3 role(s), 3 intern, latest 2026-12-15 - _Corporate Growth AI & Data Intelligence Intern_
-- **Georgia** - 3 role(s), latest 2026-12-12 - _Bioinformatics Specialist 2_
-- **Koch Industries** - 3 role(s), 3 intern, latest 2026-12-11 - _Software Engineer Co-op - Information Technology_
-- **CallRail** - 2 role(s), latest 2026-12-11 - _Principal Security Platform Engineer_
-- **Aig** - 1 role(s), latest 2026-12-12 - _Procurement Manager - Technology & AI_
-- **Deposco** - 1 role(s), latest 2026-12-09 - _Senior AI Architect - Supply Chain Intelligence_
-- **Rainforest Pay** - 1 role(s), latest 2026-12-11 - _Software Engineer - Intelligence Team_
-- **TransCore** - 1 role(s), 1 intern, latest 2026-12-08 - _TransCore_
+### Atlanta (20)
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **T-Mobile** - 68 role(s), 68 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Microsoft** - 62 role(s), 62 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Veeam Software** - 22 role(s), 3 intern, latest 2026-12-18 - _C# Developer_
+- **FanDuel** - 18 role(s), latest 2026-12-17 - _Analytics Engineer_
+- **Axon** - 16 role(s), 2 intern, latest 2026-12-18 - _CMM Programmer (Onsite)_
+- **Truist** - 15 role(s), latest 2026-12-21 - _Software Engineer_
+- **Blackrock** - 13 role(s), 1 intern, latest 2026-12-15 - _Lead Full Stack Engineer, Vice President - SMA Solutions_
+- **Honeywell** - 12 role(s), 12 intern, latest 2026-12-17 - _Artificial Intelligence/Machine Learning Co-op_
+- **Aerovect** - 10 role(s), latest 2026-12-21 - _Staff Full Stack Engineer, Infrastructure _
+- **Qumulo** - 5 role(s), 2 intern, latest 2026-12-18 - _Senior Member of Technical Staff_
+- **Playerzero** - 4 role(s), latest 2026-12-21 - _Director, Platform Engineering_
+- **Impiricus** - 2 role(s), latest 2026-12-15 - _Principal Enterprise Analytics Engineer_
+- **Rainforest Pay** - 2 role(s), latest 2026-12-20 - _Software Engineer - Experience Team_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Verifone** - 1 role(s), latest 2026-12-16 - _Software Integration Engineer_
 
-### Raleigh-Durham (25)
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Lucid Motors** - 48 role(s), 17 intern, latest 2026-12-11 - _CMM Programmer_
-- **General Dynamics Information Technology** - 40 role(s), 40 intern, latest 2026-12-14 - _Software Development Intern_
-- **Epic Games** - 38 role(s), 10 intern, latest 2026-12-14 - _AI Programmer Intern_
-- **Applied** - 32 role(s), latest 2026-12-15 - _Software Engineer - Low Speed Motion Planning & Control_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Toshiba Global Commerce Solutions - External** - 25 role(s), latest 2026-12-10 - _Executive Director of Software Engineering and Operations_
-- **Bandwidth** - 23 role(s), 13 intern, latest 2026-12-11 - _Applied AI Engineer_
-- **Truist** - 17 role(s), latest 2026-12-14 - _Software Engineer_
-- **Vailexa ** - 16 role(s), latest 2026-12-14 - _AI Customer Assurance Engineer / AI Product Support Engineer_
-- **John Deere** - 15 role(s), 13 intern, latest 2026-12-10 - _Software Engineer Part-Time Student_
-- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
-- **Labcorp** - 12 role(s), 6 intern, latest 2026-12-15 - _Data Engineer - Consumer_
-- **Redhat** - 10 role(s), latest 2026-12-15 - _Software Engineer_
-- **Aledade** - 8 role(s), latest 2026-12-14 - _Director, GTM Automation & AI Effectiveness (Remote)_
-- **Ulse** - 8 role(s), 1 intern, latest 2026-12-07 - _Summer 2027 Data Science Intern - Fire Safety Research Institute_
-- **Onebrief** - 6 role(s), latest 2026-12-14 - _Platform Engineer_
-- **Baxter International** - 5 role(s), 5 intern, latest 2026-12-14 - _Data Science Intern_
-- **State of North Carolina** - 4 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern_
-- **Lnw** - 3 role(s), 1 intern, latest 2026-12-15 - _Intern Software Engineering_
-- **Veradigm** - 2 role(s), 2 intern, latest 2026-12-11 - _Software Development Intern_
-- **Bioagilytix** - 1 role(s), latest 2026-12-14 - _AI Engineer_
+### Raleigh-Durham (22)
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **Lucid Motors** - 44 role(s), 17 intern, latest 2026-12-15 - _CMM Programmer_
+- **General Dynamics Information Technology** - 42 role(s), 42 intern, latest 2026-12-21 - _Software Development Intern_
+- **Epic Games** - 33 role(s), 5 intern, latest 2026-12-16 - _AI Programmer Intern_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Cisco** - 22 role(s), 22 intern, latest 2026-12-18 - _Software Engineer Full Stack / Backend 1 Intern_
+- **Truist** - 15 role(s), latest 2026-12-21 - _Software Engineer_
+- **Vailexa ** - 15 role(s), latest 2026-12-18 - _AI Customer Assurance Engineer / AI Product Support Engineer_
+- **Aledade** - 10 role(s), latest 2026-12-21 - _Director, Clinical AI, Remote_
+- **Redhat** - 10 role(s), latest 2026-12-15 - _Senior Principal Machine Learning Engineer, Project Lightwell_
+- **Baxter International** - 9 role(s), 9 intern, latest 2026-12-21 - _Data Science Intern_
+- **Onebrief** - 9 role(s), latest 2026-12-18 - _Platform Engineer_
+- **Revvity** - 9 role(s), 3 intern, latest 2026-12-16 - _Senior Full Stack Software Engineer – AI/ML & MaaS (Remote - US)_
+- **Tanium** - 9 role(s), 1 intern, latest 2026-12-18 - _AI Data Scientist Intern - Summer 2027 _
+- **Baxter** - 5 role(s), 4 intern, latest 2026-12-21 - _Intern - Embedded Software - R&D_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Chiesi Farmaceutici** - 1 role(s), 1 intern, latest 2026-12-16 - _AI Analyst Intern_
+- **Couchbase, Inc.** - 1 role(s), latest 2026-12-21 - _ Talent Development & AI Enablement Manager_
+- **Teleflex** - 1 role(s), 1 intern, latest 2026-12-18 - _Software Engineering Intern_
 
-### Pittsburgh (14)
-- **Meta** - 131 role(s), 130 intern, latest 2026-12-11 - _Research Scientist Intern - Robotics_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **General Dynamics Mission Systems** - 48 role(s), 48 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Clera** - 45 role(s), 2 intern, latest 2026-12-15 - _AI Engineer, Core Product_
-- **ATOMS Careers page** - 31 role(s), 2 intern, latest 2026-12-14 - _AI Research Intern (PhD)_
-- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
-- **Voyager Technologies, Inc.** - 17 role(s), 2 intern, latest 2026-12-07 - _2027 Software Engineering Intern _
-- **Cmu** - 16 role(s), 3 intern, latest 2026-12-12 - _AI Engineer Intern - Mission Innovation Lab (Summer 2027)_
-- **Proofpoint** - 12 role(s), 12 intern, latest 2026-12-11 - _AI Program Intern_
-- **Robert Bosch Venture Capital** - 11 role(s), 11 intern, latest 2026-12-07 - _AI Engineering Intern_
+### Pittsburgh (17)
+- **Meta** - 134 role(s), 133 intern, latest 2026-12-17 - _Research Scientist Intern - Robotics_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Clera** - 57 role(s), 2 intern, latest 2026-12-21 - _Senior Member of Technical Staff, Full Stack_
+- **General Dynamics Mission Systems** - 47 role(s), 47 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **Proofpoint** - 24 role(s), 23 intern, latest 2026-12-21 - _AI Program Intern_
+- **Voyager Technologies, Inc.** - 20 role(s), 2 intern, latest 2026-12-18 - _2027 Software Engineering Intern _
+- **Apple** - 17 role(s), 12 intern, latest 2026-12-18 - _SoC Machine Learning Software Engineer Intern_
+- **Duolingo** - 13 role(s), 8 intern, latest 2026-12-18 - _AI Research Engineer, New PhD Graduate _
+- **Agility Robotics** - 12 role(s), latest 2026-12-16 - _AI Research Engineer III_
 - **Air** - 8 role(s), latest 2026-12-14 - _AI Engineer, Internal Enablement & Productivity_
-- **Bosch Home Comfort** - 6 role(s), 6 intern, latest 2026-12-10 - _Robot Learning Intern_
-- **Smithnephew** - 4 role(s), 2 intern, latest 2026-12-15 - _Intern AI Engineer R&D_
-- **Creditgenie** - 3 role(s), latest 2026-12-09 - _Senior Software Engineer, Trust Platform_
+- **Blink Health** - 6 role(s), latest 2026-12-15 - _Senior Software Development in Test_
+- **Datadog** - 5 role(s), latest 2026-12-18 - _Senior Forward Deployed Engineer_
+- **Fnbcorp** - 4 role(s), latest 2026-12-18 - _Manager of Data Science - Pittsburgh, PA_
+- **Gray%20Swan%20Ai** - 3 role(s), latest 2026-12-17 - _Machine Learning Engineer_
+- **Zoll** - 3 role(s), latest 2026-12-21 - _Senior Software Engineer, Advanced Development_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Motional** - 1 role(s), 1 intern, latest 2026-12-21 - _Research Engineer Intern - PhD, Infrastructure_
 
-### Salt Lake City (13)
-- **General Dynamics Mission Systems** - 48 role(s), 48 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
-- **BILL** - 18 role(s), latest 2026-12-12 - _Senior Data & AI Automation Analyst_
-- **Motorola Solutions** - 18 role(s), 18 intern, latest 2026-12-14 - _Software Engineering Co-op_
-- **Proofpoint** - 12 role(s), 12 intern, latest 2026-12-11 - _AI Program Intern_
-- **Upbound** - 7 role(s), latest 2026-12-07 - _Senior Software Engineer - Enablement_
-- **Ancestry** - 4 role(s), 3 intern, latest 2026-12-11 - _AI Discovery Co-Op - Agentic Personalization_
+### Salt Lake City (11)
+- **Proofpoint** - 24 role(s), 23 intern, latest 2026-12-21 - _AI Program Intern_
+- **Motorola Solutions** - 22 role(s), 22 intern, latest 2026-12-17 - _Software Engineering Co-op_
+- **iCapital** - 18 role(s), 1 intern, latest 2026-12-15 - _ AI Engineer- Assistant Vice President_
+- **Sephora** - 6 role(s), 6 intern, latest 2026-12-18 - _AI Automation Intern, WMS & DC Systems_
+- **Ancestry** - 4 role(s), 3 intern, latest 2026-12-17 - _AI Ops Specialist_
+- **Anrok** - 3 role(s), latest 2026-12-16 - _Software Engineer_
+- **Recursion** - 3 role(s), latest 2026-12-16 - _Director, Translational Computational Biology_
 - **Gong.io** - 2 role(s), latest 2026-12-14 - _AI Enterprise Architect_
-- **Recursion** - 2 role(s), latest 2026-12-14 - _Director, Translational Computational Biology_
-- **Weave** - 2 role(s), latest 2026-12-10 - _Sr. Platform Engineer - Data Infrastructure_
-- **NetDocuments** - 1 role(s), latest 2026-12-10 - _Senior Manager, Software Engineering_
-- **Western Governors University** - 1 role(s), 1 intern, latest 2026-12-11 - _Software Product Intern_
-- **WGU** - 1 role(s), 1 intern, latest 2026-12-11 - _Software Product Intern_
+- **NetDocuments** - 2 role(s), latest 2026-12-17 - _Senior Manager, Software Engineering_
+- **Lightspeed DMS** - 1 role(s), latest 2026-12-17 - _Cloud Security Engineer_
+- **The Church of Jesus Christ of Latter-day Saints** - 1 role(s), 1 intern, latest 2026-12-16 - _Data Scientist Intern_
 
-### Portland (10)
-- **Microsoft** - 53 role(s), 53 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Intel** - 25 role(s), 25 intern, latest 2026-12-14 - _Software Research Intern - PhD_
-- **Ralliant** - 18 role(s), 18 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Trimble** - 17 role(s), 17 intern, latest 2026-12-08 - _AI Developer Intern_
-- **Mercury** - 12 role(s), 3 intern, latest 2026-12-14 - _Data Science Manager - GTM_
-- **Schrödinger** - 4 role(s), latest 2026-12-11 - _Materials Science Machine Learning Scientist_
-- **Panthalassa ** - 3 role(s), latest 2026-12-08 - _Senior HPC Platform Engineer_
-- **Energy Solutions - USA** - 2 role(s), latest 2026-12-09 - _Workday Developer - Temporary (Hybrid - US)_
-- **New Relic** - 1 role(s), latest 2026-12-08 - _Principal Software Engineer - AI Platform_
-- **Surveymonkey** - 1 role(s), latest 2026-12-11 - _Staff Data Scientist_
+### Portland (5)
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Microsoft** - 62 role(s), 62 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Intel** - 27 role(s), 27 intern, latest 2026-12-16 - _Software Research Intern - PhD_
+- **Ralliant** - 20 role(s), 20 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **Dtna** - 6 role(s), 3 intern, latest 2026-12-18 - _Supply Chain Artificial Intelligence & Digital Transformation Intern_
 
 ### Phoenix (16)
-- **Kla** - 106 role(s), 91 intern, latest 2026-12-15 - _Software Engineering Intern_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **General Dynamics Mission Systems** - 48 role(s), 48 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **KLA** - 78 role(s), 78 intern, latest 2026-12-14 - _Software Engineer Intern_
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **General Dynamics Mission Systems** - 47 role(s), 47 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
 - **CVS Health** - 21 role(s), 21 intern, latest 2026-12-14 - _Data Scientist Intern - Grad Conversion_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Commure** - 17 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
-- **Genpact** - 16 role(s), latest 2026-12-15 - _Developer - Automation N 4A_
-- **Fluidstack** - 14 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
-- **Connections Health Solutions** - 13 role(s), latest 2026-12-14 - _Behavioral Health Specialist (FT, Front End Nights)_
-- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **Nordsonhcm** - 5 role(s), 1 intern, latest 2026-12-12 - _Intern (Software Engineering)_
-- **Uhaul** - 5 role(s), 5 intern, latest 2026-12-08 - _Data Analyst Intern_
-- **Gd Ais** - 2 role(s), 2 intern, latest 2026-12-09 - _Network Developer Intern_
-- **Pretiumenterpriseservices** - 2 role(s), latest 2026-12-11 - _Sr. Software Engineer_
-- **Iridium** - 1 role(s), 1 intern, latest 2026-12-09 - _Data Engineering Intern_
+- **Moog** - 18 role(s), 7 intern, latest 2026-12-21 - _Intern, Computer Science_
+- **Connections Health Solutions** - 17 role(s), latest 2026-12-18 - _Behavioral Health Specialist (FT Back End Day)_
+- **Axon** - 16 role(s), 2 intern, latest 2026-12-18 - _CMM Programmer (Onsite)_
+- **Commure** - 15 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
+- **Genpact** - 14 role(s), latest 2026-12-21 - _Sr. Engineer, Cloud & Infra Services 4B_
+- **Nordsonhcm** - 6 role(s), 2 intern, latest 2026-12-15 - _Intern (Software Engineering)_
+- **Republic** - 6 role(s), latest 2026-12-17 - _Senior Auditor - Data Analytics_
+- **Cognite - AI for Industry** - 5 role(s), latest 2026-12-15 - _Director, Go-To-Market Systems & AI_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
 
 ### Minneapolis (8)
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Medtronic** - 23 role(s), latest 2026-12-11 - _Sr. Software Engineer_
-- **AeroVironment** - 19 role(s), 19 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Blank Metal** - 6 role(s), latest 2026-12-11 - _AI Workflow Engineer_
-- **Allianz** - 3 role(s), 3 intern, latest 2026-12-11 - _Graduate Data Science Intern_
-- **Allegiantair** - 2 role(s), latest 2026-12-08 - _Business Intelligence Developer_
-- **Ameriprise** - 1 role(s), latest 2026-12-11 - _Senior Developer/Programmer Analyst_
+- **Tranetechnologies** - 10 role(s), latest 2026-12-21 - _Software Engineer_
+- **Blank Metal** - 6 role(s), latest 2026-12-17 - _AI Workflow Engineer_
+- **Eaton** - 5 role(s), 5 intern, latest 2026-12-18 - _Firmware Engineer Intern/Co-op - Research & Development Engineering_
+- **Graco** - 5 role(s), 1 intern, latest 2026-12-18 - _Embedded Software Engineer_
+- **SPS Commerce** - 3 role(s), 3 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Inspire Medical Systems Inc.** - 2 role(s), latest 2026-12-18 - _Digital Product Owner - Mobile_
+- **PURIS** - 2 role(s), 2 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
 
-### Philadelphia (7)
-- **T-Mobile** - 65 role(s), 65 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Verra Mobility** - 12 role(s), latest 2026-12-09 - _DevOps Engineer_
-- **ParetoHealth** - 5 role(s), 2 intern, latest 2026-12-11 - _Lead Data Scientist_
-- **Creditgenie** - 3 role(s), latest 2026-12-09 - _Senior Software Engineer, Trust Platform_
-- **Philadelphia Gas Works** - 2 role(s), 2 intern, latest 2026-12-11 - _Data Science Intern - Engineering Services_
+### Philadelphia (8)
+- **T-Mobile** - 68 role(s), 68 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Verra Mobility** - 10 role(s), latest 2026-12-16 - _DevOps Engineer_
+- **Mtb** - 7 role(s), latest 2026-12-21 - _Lead Software Engineer_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **HealthVerity** - 1 role(s), latest 2026-12-17 - _Lead, AI Operations_
+- **Matrix Absence Management** - 1 role(s), 1 intern, latest 2026-12-16 - _Software Engineering Co-op_
 
-### Miami (12)
-- **Ramp** - 29 role(s), 8 intern, latest 2026-12-14 - _Senior Engineer, Backend, Vendor Management_
-- **SharkNinja** - 21 role(s), 11 intern, latest 2026-12-14 - _Applied AI, Analytics & Data Science Intern Summer Opportunities (May-Aug 2027)_
-- **Truist** - 17 role(s), latest 2026-12-14 - _Software Engineer_
-- **Stryker** - 12 role(s), 2 intern, latest 2026-12-10 - _Senior Software Engineer_
-- **Socure** - 10 role(s), latest 2026-12-11 - _Staff Backend Engineer_
-- **Lennar** - 7 role(s), latest 2026-12-12 - _Software Engineer II_
-- **Umiami** - 4 role(s), 2 intern, latest 2026-12-11 - _Data Science & AI Intern_
-- **Kaseya Careers** - 3 role(s), latest 2026-12-08 - _Endpoint Agent – Senior Staff Software Development Engineer in Test _
-- **Pelico** - 3 role(s), latest 2026-12-07 - _Fullstack Software Engineer, ADK_
-- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
-- **Alternative Funding Group (AFG)** - 1 role(s), latest 2026-12-10 - _Alternative Funding Group (AFG)_
+### Miami (17)
+- **DoorDash USA** - 29 role(s), 3 intern, latest 2026-12-16 - _Autonomy Platform Engineer_
+- **Ramp** - 22 role(s), 7 intern, latest 2026-12-14 - _AI Solutions Engineer_
+- **SharkNinja** - 20 role(s), 10 intern, latest 2026-12-14 - _Associate Product Developer - Indoor Heated _
+- **Truist** - 15 role(s), latest 2026-12-21 - _Software Engineer_
+- **Hopper** - 12 role(s), latest 2026-12-17 - _Senior Data Scientist- Travel Tech _
+- **Lennar** - 11 role(s), latest 2026-12-16 - _Cloud Engineer II_
+- **Modmed** - 11 role(s), 1 intern, latest 2026-12-17 - _Software Engineering Intern_
+- **Vertiv** - 10 role(s), 10 intern, latest 2026-12-17 - _Data Analytics Intern_
+- **Schonfeld ** - 9 role(s), 6 intern, latest 2026-12-17 - _2027 Software Engineering Intern_
+- **Exowatt** - 8 role(s), 7 intern, latest 2026-12-19 - _Physical Systems & AI Spring Intern (Austin)_
+- **G2I** - 4 role(s), latest 2026-12-15 - _Staff Software Engineer (AI Evals)_
+- **Sbasite** - 4 role(s), latest 2026-12-17 - _Cloud Engineer I_
+- **CohnReznick** - 2 role(s), 2 intern, latest 2026-12-15 - _Back-End Developer Intern_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **Fau** - 1 role(s), latest 2026-12-18 - _Director of Advancement, College of Engineering & Computer Science_
 - **Juno** - 1 role(s), latest 2026-12-14 - _Lead BackEnd PHP Developer_
+- **Matia** - 1 role(s), latest 2026-12-16 - _Senior Software Engineer - US Remote_
 
 ### Detroit / Ann Arbor (11)
-- **Kla** - 106 role(s), 91 intern, latest 2026-12-15 - _Software Engineering Intern_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Lucid Motors** - 48 role(s), 17 intern, latest 2026-12-11 - _CMM Programmer_
-- **Wayve** - 39 role(s), 2 intern, latest 2026-12-12 - _Staff / Senior Machine Learning Engineer, Reinforcement Learning_
-- **Booz Allen** - 37 role(s), 37 intern, latest 2026-12-09 - _Software Developer Intern_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Trace3** - 21 role(s), 5 intern, latest 2026-12-07 - _Architect_
-- **Woven By Toyota** - 20 role(s), 1 intern, latest 2026-12-08 - _AI プラットフォームエンジニア (MLOps/LLMOps)_
-- **May Mobility** - 2 role(s), latest 2026-12-14 - _Lead ML Engineer - Mapping_
-- **StockX** - 2 role(s), latest 2026-12-09 - _Senior Software Engineer, iOS - Discovery, Research & Catalog_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **KLA** - 78 role(s), 78 intern, latest 2026-12-14 - _Software Engineer Intern_
+- **Lucid Motors** - 44 role(s), 17 intern, latest 2026-12-15 - _CMM Programmer_
+- **Trace3** - 22 role(s), 5 intern, latest 2026-12-15 - _Architect_
+- **Woven By Toyota** - 21 role(s), 3 intern, latest 2026-12-16 - _AI/MLエンジニア・Digital Twin Platform（インターンシップ）_
+- **Booz Allen** - 15 role(s), 15 intern, latest 2026-12-21 - _Junior AI Software Developer Intern_
+- **Torc Robotics** - 7 role(s), latest 2026-12-15 - _Autonomy Software Integration Engineer II_
+- **Marianaminerals** - 6 role(s), latest 2026-12-20 - _Sr. Data Scientist _
+- **May Mobility** - 3 role(s), latest 2026-12-15 - _Lead ML Engineer - Mapping_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
+- **GreenLancer** - 1 role(s), 1 intern, latest 2026-12-17 - _Software Engineer Intern - Summer 2027 Internship_
 
-### Columbus (9)
-- **Huntington** - 38 role(s), latest 2026-12-11 - _Mortgage Loan Advisor - Mobile AL_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Clarity Innovations** - 16 role(s), latest 2026-12-14 - _Chief Engineer; Data Engineering _
-- **Path Robotics** - 14 role(s), 2 intern, latest 2026-12-08 - _Data Engineer_
-- **OCLC** - 11 role(s), 11 intern, latest 2026-12-09 - _Software Engineer Intern_
+### Columbus (6)
+- **Huntington** - 36 role(s), latest 2026-12-21 - _Mortgage Loan Advisor - Mobile AL_
+- **Path Robotics** - 15 role(s), 2 intern, latest 2026-12-16 - _Data Engineer_
+- **Clarity Innovations** - 10 role(s), latest 2026-12-21 - _Chief Engineer; Data Engineering _
 - **Horizon Industries** - 6 role(s), latest 2026-12-14 - _Application Programmer (EBS)_
 - **NetJets** - 3 role(s), 3 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Immuta** - 1 role(s), latest 2026-12-11 - _Sr. Data Analytics Engineer_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
 
-### Nashville (5)
-- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Trace3** - 21 role(s), 5 intern, latest 2026-12-07 - _Architect_
-- **Checkr** - 3 role(s), latest 2026-12-14 - _Senior AI Growth Lead_
-- **Built Technologies** - 2 role(s), latest 2026-12-07 - _Innovation Software Engineer 1_
+### Nashville (3)
+- **Trace3** - 22 role(s), 5 intern, latest 2026-12-15 - _Architect_
+- **Qumulo** - 5 role(s), 2 intern, latest 2026-12-18 - _Senior Member of Technical Staff_
+- **Accenture** - 1 role(s), 1 intern, latest 2026-12-18 - _AI/ML Computational Scientist Intern_
 
-### Other US (607)
-- **Prolific Academic Ltd** - 318 role(s), latest 2026-12-09 - _Addiction Medicine Physician - AI Research Participants - United States (Remote)_
-- **SpaceX** - 314 role(s), latest 2026-12-11 - _Aerospace Software Engineer (Starfall)_
-- **Anduril Industries** - 205 role(s), 2 intern, latest 2026-12-14 - _2027 Early Career Firmware Engineer_
-- **Accenture Federal Services** - 167 role(s), latest 2026-12-14 - _AI and Data Engineer_
-- **RTX** - 149 role(s), 148 intern, latest 2026-12-10 - _Software Development Intern - Summer 2027_
-- **Openai** - 128 role(s), 1 intern, latest 2026-12-15 - _Data Scientist, Integrity_
-- **Kla** - 106 role(s), 91 intern, latest 2026-12-15 - _Software Engineering Intern_
-- **Tesla** - 98 role(s), 98 intern, latest 2026-12-14 - _Factory Firmware Integration Intern - Energy Engineering_
-- **Roblox** - 96 role(s), 2 intern, latest 2026-12-15 - _[2027] Applied Scientist - PhD Intern_
-- **Snowflake** - 78 role(s), 9 intern, latest 2026-12-09 - _Staff Software Engineer - Compiler & Spark Runtime _
-- **Anthropic** - 76 role(s), latest 2026-12-15 - _AI Outcomes Manager, Enterprise Tech_
-- **Amazon** - 75 role(s), 75 intern, latest 2026-12-11 - _Software Development Engineer Intern - Summer_
-- **Salesforce** - 69 role(s), 20 intern, latest 2026-12-15 - _Senior Software Engineer, Data Infrastructure_
-- **Capitalone** - 66 role(s), latest 2026-12-15 - _Staff Full-Stack Engineer_
-- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-14 - _Embedded Software Engineer Intern_
-- **T-Mobile** - 65 role(s), 65 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Caci** - 64 role(s), 26 intern, latest 2026-12-15 - _Full-Stack Web Applications Developer_
-- **Keysight Technologies** - 61 role(s), 61 intern, latest 2026-12-09 - _Software Engineer Intern - R&D_
-- **Cloudflare** - 60 role(s), 5 intern, latest 2026-12-14 - _Customer Engineer AI/ Start Up's_
-- **Expedia** - 59 role(s), 4 intern, latest 2026-12-15 - _Software Development Engineer III_
-- **Microsoft** - 53 role(s), 53 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Visa** - 50 role(s), 45 intern, latest 2026-12-14 - _Senior Director, Data Science & Analytics_
-- **General Dynamics Mission Systems** - 48 role(s), 48 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Lucid Motors** - 48 role(s), 17 intern, latest 2026-12-11 - _CMM Programmer_
-- **Walmart** - 48 role(s), 6 intern, latest 2026-12-15 - _Summer 2027 Intern: Intern: Sr Data Science_
-- **Zscaler** - 48 role(s), latest 2026-12-14 - _AI Tech Lead - AI Detection and Response_
-- **Clera** - 45 role(s), 2 intern, latest 2026-12-15 - _AI Engineer, Core Product_
-- **Gdit** - 42 role(s), 2 intern, latest 2026-12-15 - _Summer 2027 Cloud Services Internship_
-- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
-- **Leidos** - 42 role(s), 42 intern, latest 2026-12-12 - _Software Engineer Intern_
-- **ASML** - 40 role(s), 40 intern, latest 2026-12-11 - _Frontend Developer Intern_
-- **General Dynamics Information Technology** - 40 role(s), 40 intern, latest 2026-12-14 - _Software Development Intern_
-- **Reddit** - 40 role(s), latest 2026-12-11 - _Analytics Engineer_
-- **Boston Scientific** - 39 role(s), 39 intern, latest 2026-12-08 - _Data Science Co-op_
-- **Neura Robotics Gmbh** - 39 role(s), 2 intern, latest 2026-12-07 - _Group Lead Edge AI (human)_
-- **Rocket Lab Corporation** - 39 role(s), 2 intern, latest 2026-12-14 - _Analytics Engineer II_
-- **Epic Games** - 38 role(s), 10 intern, latest 2026-12-14 - _AI Programmer Intern_
-- **Horizon3Ai** - 38 role(s), latest 2026-12-07 - _Staff Backend Engineer, Internal_
-- **Huntington** - 38 role(s), latest 2026-12-11 - _Mortgage Loan Advisor - Mobile AL_
-- **NVIDIA** - 38 role(s), 38 intern, latest 2026-12-10 - _PhD Research Intern - Quantum Simulation and AI_
-- **Booz Allen** - 37 role(s), 37 intern, latest 2026-12-09 - _Software Developer Intern_
-- **Rivian** - 37 role(s), 37 intern, latest 2026-12-10 - _Supply Chain Data, AI and Business Intelligence Co-op Intern_
-- **Affirm** - 35 role(s), 4 intern, latest 2026-12-11 - _Analyst, Early Career (Full Stack)_
-- **Xometry** - 34 role(s), latest 2026-12-10 - _Principal Software Engineer_
-- **Applied** - 32 role(s), latest 2026-12-15 - _Software Engineer - Low Speed Motion Planning & Control_
-- **PlayStation Global** - 32 role(s), latest 2026-12-08 - _Animation Tools Programmer_
-- **Sggovterp** - 32 role(s), latest 2026-12-15 - _Lead Software Engineer / Software Engineering Manager_
-- **ATOMS Careers page** - 31 role(s), 2 intern, latest 2026-12-14 - _AI Research Intern (PhD)_
-- **Coinbase** - 30 role(s), latest 2026-12-09 - _Data Analytics Engineer_
-- **Everpure** - 30 role(s), 1 intern, latest 2026-12-14 - _AI Enablement Engineer_
-- **Paccar** - 29 role(s), 29 intern, latest 2026-12-10 - _Warranty Data Analyst Intern_
-- **Palantir** - 29 role(s), 20 intern, latest 2026-12-14 - _Backend Software Engineer - Data Connectors_
-- **Ramp** - 29 role(s), 8 intern, latest 2026-12-14 - _Senior Engineer, Backend, Vendor Management_
-- **Hp** - 28 role(s), 19 intern, latest 2026-12-15 - _Software Internship Roles - HP Solutions (HPS)_
-- **Natera** - 28 role(s), 1 intern, latest 2026-12-07 - _Associate Director of Bioinformatics (Oncology Algorithms)_
-- **Nokia** - 28 role(s), 28 intern, latest 2026-12-11 - _Software Development Co-op - AI Assisted_
-- **Stripe** - 28 role(s), 5 intern, latest 2026-12-11 - _AI Engineer_
-- **Bjakcareer** - 27 role(s), latest 2026-12-10 - _Full Stack Engineer_
-- **Nwis** - 27 role(s), latest 2026-12-10 - _Cloud Infrastructure Engineer_
-- **DigitalOcean** - 26 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
-- **Blueorigin** - 25 role(s), latest 2026-12-15 - _Senior Software Engineer - TeraWave_
-- **Databricks** - 25 role(s), 3 intern, latest 2026-12-14 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
-- **Hcmportal** - 25 role(s), latest 2026-12-12 - _Director, Software Engineering_
-- **Intel** - 25 role(s), 25 intern, latest 2026-12-14 - _Software Research Intern - PhD_
-- **The Aerospace Corporation** - 25 role(s), 25 intern, latest 2026-12-08 - _Machine Learning Engineer Intern_
-- **Toshiba Global Commerce Solutions - External** - 25 role(s), latest 2026-12-10 - _Executive Director of Software Engineering and Operations_
-- **1Password** - 24 role(s), 15 intern, latest 2026-12-11 - _Senior Developer, Developer Ecosystems_
-- **Clickhouse** - 24 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
-- **Artefact** - 23 role(s), 7 intern, latest 2026-12-08 - _AI Applied Engineer_
-- **Globalhr** - 23 role(s), 7 intern, latest 2026-12-15 - _Software Engineering Enablement Specialist (HYBRID)_
-- **Harvey** - 23 role(s), 2 intern, latest 2026-12-14 - _Staff Software Engineer, Backend Platform_
-- **Medtronic** - 23 role(s), latest 2026-12-11 - _Sr. Software Engineer_
-- **Symbotic** - 23 role(s), 9 intern, latest 2026-12-09 - _Intern - Physical AI Engineering_
-- **Veeam Software** - 23 role(s), 3 intern, latest 2026-12-08 - _C# Developer_
-- **Verizon** - 23 role(s), latest 2026-12-14 - _Assoc Dir Mobile-Bus Chnl Mgmt_
-- **Airwallex** - 22 role(s), latest 2026-12-09 - _Staff Data Scientist, Algorithm, Growth_
-- **Bose** - 22 role(s), 22 intern, latest 2026-12-11 - _Data Science Co-op - NLP & GenAI_
-- **Crowe** - 22 role(s), 8 intern, latest 2026-12-15 - _AI Engineering Intern_
-- **Hewlett Packard Enterprise** - 22 role(s), 22 intern, latest 2026-12-10 - _Cloud Developer Intern_
-- **LinkedIn Job Wrapping** - 22 role(s), latest 2026-12-08 - _AI applied Engineer_
-- **Samsara** - 22 role(s), 3 intern, latest 2026-12-14 - _Applied Scientist, Safety AI_
-- **Starfish** - 22 role(s), latest 2026-12-08 - _Zero Trust Cybersecurity Engineer – Cloud & SASE Architecture_
-- **American Family Insurance Group** - 21 role(s), 21 intern, latest 2026-12-11 - _Web Developer Intern_
+### Other US (530)
+- **SpaceX** - 328 role(s), latest 2026-12-21 - _Aerospace Software Engineer (Starfall)_
+- **Prolific Academic Ltd** - 247 role(s), latest 2026-12-16 - _Addiction Medicine Physician - AI Research Participants - United States (Remote)_
+- **Anduril Industries** - 187 role(s), 3 intern, latest 2026-12-21 - _2027 Firmware Engineer Intern_
+- **Accenture Federal Services** - 151 role(s), latest 2026-12-18 - _AI and Data Engineer_
+- **RTX** - 142 role(s), 141 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **Openai** - 134 role(s), 1 intern, latest 2026-12-18 - _Software Engineer, Youth Well-Being_
+- **Amazon** - 102 role(s), 102 intern, latest 2026-12-18 - _Quantum Applied Science Intern - Quantum Technologies team_
+- **Capitalone** - 78 role(s), latest 2026-12-21 - _Senior Manager, Full-stack Engineer_
+- **KLA** - 78 role(s), 78 intern, latest 2026-12-14 - _Software Engineer Intern_
+- **Anthropic** - 75 role(s), latest 2026-12-21 - _AI Outcomes Manager, Life Sciences_
+- **Snowflake** - 71 role(s), 9 intern, latest 2026-12-18 - _Staff Software Engineer - Compiler & Spark Runtime _
+- **T-Mobile** - 68 role(s), 68 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Northrop Grumman** - 65 role(s), 65 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Microsoft** - 62 role(s), 62 intern, latest 2026-12-21 - _Software Engineer Intern_
+- **Salesforce** - 60 role(s), 16 intern, latest 2026-12-21 - _Staff Software Engineer, Data Infrastructure_
+- **Keysight Technologies** - 59 role(s), 59 intern, latest 2026-12-16 - _Software Engineer Intern - AI Developer Tooling_
+- **Clera** - 57 role(s), 2 intern, latest 2026-12-21 - _Senior Member of Technical Staff, Full Stack_
+- **Cloudflare** - 55 role(s), 4 intern, latest 2026-12-21 - _Customer Engineer AI/ Start Up's_
+- **Expedia** - 49 role(s), 2 intern, latest 2026-12-17 - _Machine Learning Engineer III_
+- **General Dynamics Mission Systems** - 47 role(s), 47 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **Lucid Motors** - 44 role(s), 17 intern, latest 2026-12-15 - _CMM Programmer_
+- **ASML** - 42 role(s), 42 intern, latest 2026-12-21 - _Frontend Developer Intern_
+- **General Dynamics Information Technology** - 42 role(s), 42 intern, latest 2026-12-21 - _Software Development Intern_
+- **NVIDIA** - 40 role(s), 40 intern, latest 2026-12-15 - _PhD Research Intern - Quantum Simulation and AI_
+- **Horizon3Ai** - 39 role(s), latest 2026-12-21 - _Staff Backend Engineer, Internal_
+- **Walmart** - 39 role(s), 5 intern, latest 2026-12-21 - _Summer 2027 Intern: Intern: Sr Data Science_
+- **Rocket Lab Corporation** - 38 role(s), 2 intern, latest 2026-12-18 - _Analytics Engineer II_
+- **Neura Robotics Gmbh** - 37 role(s), 2 intern, latest 2026-12-17 - _Frontend Architect (human)_
+- **Affirm** - 36 role(s), 4 intern, latest 2026-12-18 - _Analyst, Early Career (Full Stack)_
+- **Huntington** - 36 role(s), latest 2026-12-21 - _Mortgage Loan Advisor - Mobile AL_
+- **Reddit** - 35 role(s), latest 2026-12-16 - _Analytics Engineer_
+- **Paccar** - 34 role(s), 34 intern, latest 2026-12-17 - _Warranty Data Analyst Intern_
+- **Epic Games** - 33 role(s), 5 intern, latest 2026-12-16 - _AI Programmer Intern_
+- **Micron Technology** - 33 role(s), 33 intern, latest 2026-12-18 - _AI Engineer Intern - SMAI TD AI Engineering Team_
+- **PlayStation Global** - 32 role(s), latest 2026-12-18 - _Animation Tools Programmer_
+- **State Street** - 32 role(s), 32 intern, latest 2026-12-21 - _Agentic AI Engineer Intern_
+- **Coinbase** - 30 role(s), latest 2026-12-16 - _Data Analytics Engineer_
+- **Nokia** - 30 role(s), 30 intern, latest 2026-12-17 - _AI R&D Engineer Co-op_
+- **Palantir** - 30 role(s), 20 intern, latest 2026-12-17 - _Backend Software Engineer - Data Connectors_
+- **CACI** - 29 role(s), 29 intern, latest 2026-12-15 - _Software Engineer Intern - Summer 2027_
+- **Nwis** - 29 role(s), 1 intern, latest 2026-12-18 - _Software Developer Intern/Coop_
+- **Sggovterp** - 29 role(s), latest 2026-12-21 - _Lead Software Engineer / Software Engineering Manager_
+- **Bjakcareer** - 27 role(s), latest 2026-12-21 - _Full Stack Engineer_
+- **Everpure** - 27 role(s), 1 intern, latest 2026-12-17 - _AI Enablement Engineer_
+- **Intel** - 27 role(s), 27 intern, latest 2026-12-16 - _Software Research Intern - PhD_
+- **Statestreet** - 27 role(s), 14 intern, latest 2026-12-21 - _Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)_
+- **Applied** - 26 role(s), latest 2026-12-16 - _Software Engineer - Low Speed Motion Planning & Control_
+- **Copart** - 26 role(s), 23 intern, latest 2026-12-21 - _SDET Intern_
+- **Hp** - 26 role(s), 18 intern, latest 2026-12-18 - _Software Engineering - Distributed Agentic AI Systems_
+- **Natera** - 26 role(s), 1 intern, latest 2026-12-17 - _Associate Director, Computational Biology - Translational Research_
+- **Perplexity** - 26 role(s), latest 2026-12-18 - _Member of Technical Staff (Software Engineer, Cybersecurity Products)_
+- **Xometry** - 26 role(s), latest 2026-12-17 - _Data Science Analyst II, Product Analytics_
+- **Paloaltonetworks** - 25 role(s), latest 2026-12-21 - _Senior Staff Forward Deployed Engineer_
+- **Smartsheet** - 25 role(s), 18 intern, latest 2026-12-16 - _Employee Data Analyst (Hybrid Eligible - Costa Rica)_
+- **Starfish** - 25 role(s), latest 2026-12-18 - _Full Stack Developer_
+- **1Password** - 24 role(s), 15 intern, latest 2026-12-18 - _Senior Developer, Developer Ecosystems_
+- **Artefact** - 24 role(s), 7 intern, latest 2026-12-17 - _AI Applied Engineer_
+- **Databricks** - 24 role(s), 3 intern, latest 2026-12-16 - _AI Engineer – Forward Deployed Engineering (AI FDE)_
+- **Proofpoint** - 24 role(s), 23 intern, latest 2026-12-21 - _AI Program Intern_
+- **Draper** - 23 role(s), 5 intern, latest 2026-12-16 - _Software Engineering Intern (Summer 2027)_
+- **MongoDB** - 23 role(s), 3 intern, latest 2026-12-18 - _2027 - AI and People Transformation Intern, NYC_
+- **Roche** - 23 role(s), 11 intern, latest 2026-12-21 - _2027 Summer Intern - AI Foundational Research (AIBT, DELTA)_
+- **Cisco** - 22 role(s), 22 intern, latest 2026-12-18 - _Software Engineer Full Stack / Backend 1 Intern_
+- **Crowe** - 22 role(s), 8 intern, latest 2026-12-17 - _Security AI Engineer_
+- **Motorola Solutions** - 22 role(s), 22 intern, latest 2026-12-17 - _Software Engineering Co-op_
+- **Ramp** - 22 role(s), 7 intern, latest 2026-12-14 - _AI Solutions Engineer_
+- **Trace3** - 22 role(s), 5 intern, latest 2026-12-15 - _Architect_
+- **Veeam Software** - 22 role(s), 3 intern, latest 2026-12-18 - _C# Developer_
 - **CVS Health** - 21 role(s), 21 intern, latest 2026-12-14 - _Data Scientist Intern - Grad Conversion_
-- **Flagship Pioneering, Inc.** - 21 role(s), 7 intern, latest 2026-12-10 - _AI Research Scientist_
-- **SharkNinja** - 21 role(s), 11 intern, latest 2026-12-14 - _Applied AI, Analytics & Data Science Intern Summer Opportunities (May-Aug 2027)_
-- **Trace3** - 21 role(s), 5 intern, latest 2026-12-07 - _Architect_
-- **Esri** - 20 role(s), 4 intern, latest 2026-12-11 - _Accessibility Web Developer II – ArcGIS Enterprise_
-- **Kcura** - 20 role(s), latest 2026-12-11 - _Advanced Software Engineer_
-- **MongoDB** - 20 role(s), 3 intern, latest 2026-12-11 - _2027 - AI and People Transformation Intern, NYC_
-- **Radiancetech** - 20 role(s), 1 intern, latest 2026-12-15 - _Software Engineer Intern Spring/Summer 2027_
-- **Woven By Toyota** - 20 role(s), 1 intern, latest 2026-12-08 - _AI プラットフォームエンジニア (MLOps/LLMOps)_
-- **AeroVironment** - 19 role(s), 19 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Aptiv** - 19 role(s), 18 intern, latest 2026-12-15 - _Cloud Networking Senior Software Developer_
-- **Ensono** - 19 role(s), latest 2026-12-14 - _Expert Mainframe Systems Programmer - IMS Physical_
-- **Airbnb** - 18 role(s), 2 intern, latest 2026-12-14 - _Engineering Manager, External Search & AI Optimization_
-- **Athenahealth** - 18 role(s), latest 2026-12-11 - _Senior Software Engineer, Patient Record and Insights_
-- **Att** - 18 role(s), latest 2026-12-15 - _Lead Embedded Firmware Engineer – Residential Gateways (prplOS & Wireless)_
-- **BILL** - 18 role(s), latest 2026-12-12 - _Senior Data & AI Automation Analyst_
-- **Cadence** - 18 role(s), 9 intern, latest 2026-12-15 - _Intern Product Validation Engineering: AI Quality Assurance (QA)_
-- **Copart** - 18 role(s), 14 intern, latest 2026-12-09 - _Software Engineering Intern_
-- **Lambda** - 18 role(s), latest 2026-12-15 - _Staff Software Engineer - Infrastructure Storage_
-- **Motorola Solutions** - 18 role(s), 18 intern, latest 2026-12-14 - _Software Engineering Co-op_
-- **Plaid** - 18 role(s), latest 2026-12-10 - _Senior Analytics Engineer_
-- **Ralliant** - 18 role(s), 18 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Twilio** - 18 role(s), latest 2026-12-14 - _Architect, Software Engineering_
-- **Zebra Technologies** - 18 role(s), 18 intern, latest 2026-12-11 - _Intern - AI_
-- **Allstate** - 17 role(s), 6 intern, latest 2026-12-09 - _AI Software Engineer_
-- **Caresource** - 17 role(s), 12 intern, latest 2026-12-09 - _Technical Delivery Lead, EES (NiCE Cognigy AI)_
-- **Commure** - 17 role(s), latest 2026-12-14 - _Staff Software Engineer, Claims & AI Billing_
-- **Genentech** - 17 role(s), 17 intern, latest 2026-12-14 - _Applied GenAI Scientist Intern - GenAI Applications_
-- **Relativity Space** - 17 role(s), latest 2026-12-10 - _Flight Software Engineer II_
-- **Tencent** - 17 role(s), 5 intern, latest 2026-12-12 - _Tencent Cloud - (Senior) AI & LLM Solution Architect_
-- **Toast** - 17 role(s), latest 2026-12-10 - _Senior Manager, Software Engineering (Android) - POS Payments Experience_
-- **Travelers** - 17 role(s), 2 intern, latest 2026-12-14 - _Data Science Leadership Development Program (DSLDP) Intern_
-- **Trimble** - 17 role(s), 17 intern, latest 2026-12-08 - _AI Developer Intern_
-- **Truist** - 17 role(s), latest 2026-12-14 - _Software Engineer_
-- **Voyager Technologies, Inc.** - 17 role(s), 2 intern, latest 2026-12-07 - _2027 Software Engineering Intern _
-- **ALTEN Technology USA** - 16 role(s), latest 2026-12-08 - _Data Analyst / Architect_
-- **Clarity Innovations** - 16 role(s), latest 2026-12-14 - _Chief Engineer; Data Engineering _
-- **Cmu** - 16 role(s), 3 intern, latest 2026-12-12 - _AI Engineer Intern - Mission Innovation Lab (Summer 2027)_
-- **Genpact** - 16 role(s), latest 2026-12-15 - _Developer - Automation N 4A_
-- **New Leaf Energy, Inc.** - 16 role(s), latest 2026-12-14 - _Associate Project Developer, Mid-Atlantic_
-- **Smartsheet** - 16 role(s), 9 intern, latest 2026-12-11 - _Employee Data Analyst (Hybrid Eligible - Costa Rica)_
-- **Vailexa ** - 16 role(s), latest 2026-12-14 - _AI Customer Assurance Engineer / AI Product Support Engineer_
-- **Capgroup** - 15 role(s), latest 2026-12-11 - _Senior Platform Engineer- Integration, Messaging Technologies_
-- **John Deere** - 15 role(s), 13 intern, latest 2026-12-10 - _Software Engineer Part-Time Student_
-- **Pwc** - 15 role(s), latest 2026-12-15 - _PMO Senior Manager, JIRA, AI and Reporting Lead_
-- **Saabgroup** - 15 role(s), latest 2026-12-15 - _Junior Software Engineer_
-- **Samsung Research America** - 15 role(s), 9 intern, latest 2026-12-10 - _Android Systems Security Engineer _
-- **Bigcommerce** - 14 role(s), latest 2026-12-15 - _Lead Infrastructure Engineer_
-- **Boseallaboutme** - 14 role(s), 8 intern, latest 2026-12-12 - _DSP/ML Research Engineer Intern_
-- **Innodata Inc.** - 14 role(s), latest 2026-12-07 - _AI Agentic Workflow Reviewer_
-- **M9 Solutions** - 14 role(s), latest 2026-12-11 - _Cloud Developer_
-- **Mdtkangaroo** - 14 role(s), latest 2026-12-15 - _Senior Software Quality Engineer_
-- **Recar** - 14 role(s), latest 2026-12-15 - _SDE I_
-- **Stone - Linkedin** - 14 role(s), latest 2026-12-10 - _[BANCO DE TALENTOS] Engenharia de Software - Exclusiva para Pessoas com Deficiência (PcD) _
-- **Syneoshealth** - 14 role(s), latest 2026-12-15 - _Oracle Fusion ERP Cloud Technical Developer_
-- **Zeta Global** - 14 role(s), latest 2026-12-11 - _Lead Data Engineer_
-- **Connections Health Solutions** - 13 role(s), latest 2026-12-14 - _Behavioral Health Specialist (FT, Front End Nights)_
-- **Elevenlabs** - 13 role(s), latest 2026-12-14 - _Full-Stack Engineer (Backend Leaning)_
-- **Fivetran ** - 13 role(s), latest 2026-12-11 - _AI Technical Engineer_
-- **GitLab** - 13 role(s), latest 2026-12-10 - _Director, Analytics Engineering _
-- **Handshake** - 13 role(s), latest 2026-12-14 - _Member of Technical Staff, Post-Training_
-- **Innovative Defense Technologies** - 13 role(s), 13 intern, latest 2026-12-08 - _Software Systems Engineer Intern_
-- **Johns Hopkins Applied Physics Laboratory** - 13 role(s), 13 intern, latest 2026-12-11 - _AI and Autonomous Systems Engineer Intern_
-- **Nord Security** - 13 role(s), latest 2026-12-14 - _DevOps Engineer_
-- **Alkami** - 12 role(s), latest 2026-12-12 - _Sr. Data Engineer_
-- **Labcorp** - 12 role(s), 6 intern, latest 2026-12-15 - _Data Engineer - Consumer_
-- **Life360** - 12 role(s), latest 2026-12-11 - _Principal Agentic Engineer, AI Ecosystem_
-- **Ngc** - 12 role(s), latest 2026-12-15 - _Sentinel Sr Principal Software Engineer - 20831_
-- **Proofpoint** - 12 role(s), 12 intern, latest 2026-12-11 - _AI Program Intern_
-- **Psu** - 12 role(s), latest 2026-12-15 - _Research Engineer - Nanofabrication_
-- **Red Cell Partners** - 12 role(s), latest 2026-12-10 - _Defcon AI - Proposal Manager_
-- **Rula** - 12 role(s), latest 2026-12-09 - _Staff Software Engineer - Provider Growth & Activation_
-- **Scout Motors** - 12 role(s), latest 2026-12-14 - _AI Infrastructure Engineer_
-- **Sentilink** - 12 role(s), latest 2026-12-11 - _Senior Software Engineer, Data Platform_
-- **Stryker** - 12 role(s), 2 intern, latest 2026-12-10 - _Senior Software Engineer_
-- **Terac** - 12 role(s), latest 2026-12-12 - _P&C Insurance Experts: AI Training Tasks_
-- **Verra Mobility** - 12 role(s), latest 2026-12-09 - _DevOps Engineer_
-- **Abridge** - 11 role(s), 3 intern, latest 2026-12-14 - _Member of Technical Staff, Machine Learning_
-- **Armadin** - 11 role(s), 3 intern, latest 2026-12-10 - _Senior Red Team Operator, AI/LLM_
-- **Gevernova** - 11 role(s), latest 2026-12-15 - _Responsable de la transformation IA (F/H)/ AI Transformation Leader (F/M)_
-- **Harmattan Ai** - 11 role(s), latest 2026-12-11 - _Deployment Lead - Software Platform Morocco_
-- **Hims And Hers** - 11 role(s), latest 2026-12-11 - _Sr. Software Engineer (Fullstack/Backend)_
-- **iFood** - 11 role(s), latest 2026-12-11 - _Analytics Engineer Especialista: Qualificação de Oferta e Catálogo_
-- **Insperity** - 11 role(s), 5 intern, latest 2026-12-09 - _Software Engineer w/AI Enabled Experience_
-- **Instacart** - 11 role(s), latest 2026-12-14 - _Applied AI Lead_
+- **Esri** - 21 role(s), 3 intern, latest 2026-12-18 - _Accessibility Web Developer II – ArcGIS Enterprise_
+- **Flagship Pioneering, Inc.** - 21 role(s), 7 intern, latest 2026-12-21 - _AI Research Scientist_
+- **Genentech** - 21 role(s), 21 intern, latest 2026-12-21 - _Applied GenAI Scientist Intern - GenAI Applications_
+- **Samsara** - 21 role(s), 3 intern, latest 2026-12-17 - _Applied Scientist, Safety AI_
+- **Woven By Toyota** - 21 role(s), 3 intern, latest 2026-12-16 - _AI/MLエンジニア・Digital Twin Platform（インターンシップ）_
+- **Globalfoundries** - 20 role(s), 13 intern, latest 2026-12-18 - _Intern - AI Runtime Software_
+- **Ralliant** - 20 role(s), 20 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **SharkNinja** - 20 role(s), 10 intern, latest 2026-12-14 - _Associate Product Developer - Indoor Heated _
+- **Voyager Technologies, Inc.** - 20 role(s), 2 intern, latest 2026-12-18 - _2027 Software Engineering Intern _
+- **Ensono** - 19 role(s), latest 2026-12-15 - _Expert Mainframe Systems Programmer - IMS Physical_
+- **Lambda** - 19 role(s), latest 2026-12-18 - _Senior Systems Engineer - Enterprise AI Platforms_
+- **Airbnb** - 18 role(s), 3 intern, latest 2026-12-21 - _Engineering Manager, External Search & AI Optimization_
+- **iCapital** - 18 role(s), 1 intern, latest 2026-12-15 - _ AI Engineer- Assistant Vice President_
+- **Innodata Inc.** - 18 role(s), latest 2026-12-15 - _CBRNE AI Safety Evaluator_
+- **Moog** - 18 role(s), 7 intern, latest 2026-12-21 - _Intern, Computer Science_
+- **Plaid** - 18 role(s), latest 2026-12-17 - _Senior Analytics Engineer_
+- **Twenty** - 18 role(s), latest 2026-12-17 - _Applied AI Engineer_
+- **Verizon** - 18 role(s), latest 2026-12-21 - _Principal Forward Deployed AI Engineer_
+- **Apple** - 17 role(s), 12 intern, latest 2026-12-18 - _SoC Machine Learning Software Engineer Intern_
+- **Connections Health Solutions** - 17 role(s), latest 2026-12-18 - _Behavioral Health Specialist (FT Back End Day)_
+- **Fiserv** - 17 role(s), latest 2026-12-21 - _Software Development Engineering - Advisor I_
+- **Muon Space** - 17 role(s), 8 intern, latest 2026-12-18 - _Flight Software Engineering Intern (Summer 2027)_
+- **Samsung Research America** - 17 role(s), 9 intern, latest 2026-12-17 - _Android Systems Security Engineer _
+- **Axon** - 16 role(s), 2 intern, latest 2026-12-18 - _CMM Programmer (Onsite)_
+- **Centene** - 16 role(s), 16 intern, latest 2026-12-17 - _AI Enablement Intern_
+- **Applied Materials** - 15 role(s), 15 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **Appliedis** - 15 role(s), latest 2026-12-14 - _Linux Automation Administrator_
+- **Booz Allen** - 15 role(s), 15 intern, latest 2026-12-21 - _Junior AI Software Developer Intern_
+- **Handshake** - 15 role(s), 3 intern, latest 2026-12-17 - _Software Engineer I, Promotions_
+- **Marvell** - 15 role(s), 15 intern, latest 2026-12-21 - _AI engineer intern_
+- **Mdtkangaroo** - 15 role(s), latest 2026-12-21 - _Senior Software Quality Engineer_
+- **Radiancetech** - 15 role(s), 1 intern, latest 2026-12-14 - _Software Engineer Intern Spring/Summer 2027_
+- **Truist** - 15 role(s), latest 2026-12-21 - _Software Engineer_
+- **Twilio** - 15 role(s), latest 2026-12-14 - _Architect, Software Engineering_
+- **Vailexa ** - 15 role(s), latest 2026-12-18 - _AI Customer Assurance Engineer / AI Product Support Engineer_
+- **ALTEN Technology USA** - 14 role(s), latest 2026-12-16 - _ADAS-  Software Engineer_
+- **Bigcommerce** - 14 role(s), latest 2026-12-17 - _Lead Infrastructure Engineer_
+- **Corrohealth** - 14 role(s), latest 2026-12-18 - _Profee ED Coding Specialist_
+- **Elevenlabs** - 14 role(s), latest 2026-12-18 - _Full-Stack Engineer (Backend Leaning)_
+- **Blackrock** - 13 role(s), 1 intern, latest 2026-12-15 - _Lead Full Stack Engineer, Vice President - SMA Solutions_
+- **Cohere** - 13 role(s), latest 2026-12-15 - _Member of Technical Staff, Search_
+- **Hcmportal** - 13 role(s), latest 2026-12-18 - _Director, Software Engineering_
+- **iFood** - 13 role(s), latest 2026-12-21 - _Analista Business Intelligence Junior_
+- **Lockheed Martin** - 13 role(s), 13 intern, latest 2026-12-17 - _Software Engineer Intern_
+- **New Leaf Energy, Inc.** - 13 role(s), latest 2026-12-15 - _Associate Project Developer, Mid-Atlantic_
+- **Planet** - 13 role(s), 8 intern, latest 2026-12-17 - _Geospatial Data Scientist_
+- **Pwc** - 13 role(s), latest 2026-12-21 - _AI Engineer - Senior Associate_
+- **Regeneron** - 13 role(s), latest 2026-12-21 - _Principal AI Engineer, Responsible AI_
+- **Scout Motors** - 13 role(s), latest 2026-12-16 - _AI Infrastructure Engineer_
+- **Simspace Corporation** - 13 role(s), latest 2026-12-18 - _Hybrid Infrastructure Engineer_
+- **Toast** - 13 role(s), latest 2026-12-18 - _Principal Software Engineer, Android _
+- **Two Six Technologies** - 13 role(s), 2 intern, latest 2026-12-16 - _Associate Research Director – Artificial Intelligence & Machine Learning _
+- **Agility Robotics** - 12 role(s), latest 2026-12-16 - _AI Research Engineer III_
+- **Alkami** - 12 role(s), latest 2026-12-15 - _Sr. Data Engineer_
+- **Axiomspace** - 12 role(s), latest 2026-12-15 - _AI&T Engineering Support Specialist_
+- **Fis** - 12 role(s), latest 2026-12-21 - _Engineer Senior (SRE, Websphere, Jboss)- 4 to 7 Years_
+- **Fivetran ** - 12 role(s), latest 2026-12-18 - _AI Technical Engineer_
+- **GM financial** - 12 role(s), 12 intern, latest 2026-12-18 - _Software Development Engineer Intern_
+- **Hadrian Automation** - 12 role(s), latest 2026-12-18 - _All Levels:  Frontend Software Engineer_
+- **Harmattan Ai** - 12 role(s), 1 intern, latest 2026-12-15 - _Deployment Lead - Software Platform Morocco_
+- **Hims And Hers** - 12 role(s), latest 2026-12-16 - _Sr. Software Engineer (Fullstack/Backend)_
+- **Honeywell** - 12 role(s), 12 intern, latest 2026-12-17 - _Artificial Intelligence/Machine Learning Co-op_
+- **Hopper** - 12 role(s), latest 2026-12-17 - _Senior Data Scientist- Travel Tech _
+- **Life360** - 12 role(s), latest 2026-12-15 - _Principal Agentic Engineer, AI Ecosystem_
+- **Symbotic** - 12 role(s), 7 intern, latest 2026-12-21 - _Intern- Software Engineer_
+- **Syneoshealth** - 12 role(s), latest 2026-12-18 - _Sr. Clinical Research Scientist_
+- **Terac** - 12 role(s), latest 2026-12-16 - _LLM and Data Engineers: Interview on AI-Native Development_
+- **Allstate** - 11 role(s), 6 intern, latest 2026-12-16 - _AI Software Engineer_
+- **Draftkings** - 11 role(s), 3 intern, latest 2026-12-21 - _Software Architect_
+- **Dropbox** - 11 role(s), latest 2026-12-15 - _Backend Product Software Engineer, Product Trust_
+- **GitLab** - 11 role(s), latest 2026-12-18 - _Intermediate Backend Engineer_
+- **Lennar** - 11 role(s), latest 2026-12-16 - _Cloud Engineer II_
+- **Lplfinancial** - 11 role(s), latest 2026-12-17 - _Data Engineer, II_
+- **Marmon** - 11 role(s), 1 intern, latest 2026-12-17 - _Commercial Data Analyst_
 - **Medpace** - 11 role(s), 11 intern, latest 2026-12-14 - _Junior Business Intelligence Engineer Intern_
-- **Neros Technologies** - 11 role(s), 2 intern, latest 2026-12-07 - _Embedded Software Engineer III, Cameras_
-- **Rescale** - 11 role(s), 9 intern, latest 2026-12-11 - _Software Engineer, Money Team_
-- **Robert Bosch Venture Capital** - 11 role(s), 11 intern, latest 2026-12-07 - _AI Engineering Intern_
-- **Samsung Semiconductor** - 11 role(s), 11 intern, latest 2026-12-08 - _Systems Software Engineering Intern_
-- **Sanofi** - 11 role(s), 6 intern, latest 2026-12-15 - _internship 3 to 4 months data science and ai_
-- **Spgi** - 11 role(s), latest 2026-12-15 - _AI Workflow Specialist_
-- **Texas Instruments** - 11 role(s), 11 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **Alarm.com** - 10 role(s), latest 2026-12-09 - _Cloud Systems Engineer_
-- **Amplitude** - 10 role(s), latest 2026-12-14 - _Staff Software Engineer - iOS SDK _
-- **Defense Unicorns** - 10 role(s), latest 2026-12-07 - _Agentic AI Engineer_
-- **Dropbox** - 10 role(s), latest 2026-12-11 - _FDE & AI Platform Engineering Manager, Corp IT_
-- **Earlywarning** - 10 role(s), latest 2026-12-14 - _Staff Engineer - Platform Engineering_
-- **Fictiv** - 10 role(s), latest 2026-12-09 - _AI Ops Engineer_
-- **G2** - 10 role(s), 4 intern, latest 2026-12-07 - _Software Engineering Director, Agentic Evaluations_
-- **Hercules** - 10 role(s), latest 2026-12-11 - _Staff Software Engineer, Product_
-- **Iceye** - 10 role(s), latest 2026-12-08 - _Satellite Systems, Software Verification Team Lead_
-- **Lockheed Martin** - 10 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
-- **RE:BUILD** - 10 role(s), latest 2026-12-15 - _CNC Programmer_
-- **Redhat** - 10 role(s), latest 2026-12-15 - _Software Engineer_
-- **Rsm** - 10 role(s), latest 2026-12-09 - _Infrastructure DevOps Senior Engineer 1_
-- **Son** - 10 role(s), latest 2026-12-10 - _IT Applications Developer/Senior - Configuration Management_
-- **Trustly** - 10 role(s), latest 2026-12-07 - _Staff Software Engineer, Payment Gateway_
-- **Tsc** - 10 role(s), latest 2026-12-11 - _Mid-Level Embedded Software Engineer_
-- **Turing** - 10 role(s), latest 2026-12-07 - _AI Engagement Lead (Enterprise AI Daniel)_
-- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
-- **Capital Technology Group** - 9 role(s), 6 intern, latest 2026-12-10 - _CyberArk SME / DevOps Engineer_
+- **RE:BUILD** - 11 role(s), latest 2026-12-17 - _Application and Cloud Security Engineer_
+- **Red Cell Partners** - 11 role(s), latest 2026-12-21 - _Defcon AI - Proposal Manager_
+- **Snorkel AI** - 11 role(s), 2 intern, latest 2026-12-18 - _Director, Coding Fellows_
+- **Sparksoft Corporation** - 11 role(s), 2 intern, latest 2026-12-16 - _BI Developer_
+- **Trm Labs** - 11 role(s), latest 2026-12-17 - _Senior Software Engineer, Data Infrastructure (RDBMS) _
+- **Trustly** - 11 role(s), latest 2026-12-18 - _Staff Software Engineer, Payment Gateway_
+- **Abridge** - 10 role(s), 2 intern, latest 2026-12-18 - _Member of Technical Staff, Machine Learning_
+- **Aerovect** - 10 role(s), latest 2026-12-21 - _Staff Full Stack Engineer, Infrastructure _
+- **Alarm.com** - 10 role(s), latest 2026-12-17 - _Cloud Systems Engineer_
+- **Aledade** - 10 role(s), latest 2026-12-21 - _Director, Clinical AI, Remote_
+- **Axle** - 10 role(s), latest 2026-12-15 - _Bioinformatics / Data Scientist_
+- **Capital Technology Group** - 10 role(s), 6 intern, latest 2026-12-16 - _CyberArk SME / DevOps Engineer_
+- **Clarity Innovations** - 10 role(s), latest 2026-12-21 - _Chief Engineer; Data Engineering _
+- **Gen Digital** - 10 role(s), latest 2026-12-21 - _Sr Software Engineer_
+- **Greendotcorp** - 10 role(s), latest 2026-12-17 - _Sr. Engineer, Software Development_
+- **Iceye** - 10 role(s), latest 2026-12-16 - _Satellite Systems, Software Verification Team Lead_
+- **Infleqtion** - 10 role(s), 10 intern, latest 2026-12-18 - _Quantum Software Intern - Quantum Software_
+- **Minitab ** - 10 role(s), 4 intern, latest 2026-12-15 - _AI Security and Assurance Engineer_
+- **Nord Security** - 10 role(s), latest 2026-12-16 - _DevOps Engineer_
+- **Recar** - 10 role(s), latest 2026-12-14 - _SDE I_
+- **Redhat** - 10 role(s), latest 2026-12-15 - _Senior Principal Machine Learning Engineer, Project Lightwell_
+- **Redhorsecorp** - 10 role(s), latest 2026-12-16 - _AI Engineer_
+- **Robots and Pencils** - 10 role(s), latest 2026-12-16 - _Principal AI Architect_
+- **Rula** - 10 role(s), latest 2026-12-16 - _Sr. Staff Engineer - Applied AI, Patient_
+- **Tranetechnologies** - 10 role(s), latest 2026-12-21 - _Software Engineer_
+- **Verra Mobility** - 10 role(s), latest 2026-12-16 - _DevOps Engineer_
+- **Vertiv** - 10 role(s), 10 intern, latest 2026-12-17 - _Data Analytics Intern_
+- **Xero** - 10 role(s), latest 2026-12-18 - _Staff/Lead Software Engineer, Payments_
+- **1X** - 9 role(s), latest 2026-12-20 - _Staff Firmware Engineer — Charger_
+- **Amplitude** - 9 role(s), latest 2026-12-16 - _Staff Software Engineer - iOS SDK _
+- **Baxter International** - 9 role(s), 9 intern, latest 2026-12-21 - _Data Science Intern_
 - **Clear Street** - 9 role(s), latest 2026-12-14 - _Developer Relations Lead_
-- **DLH ** - 9 role(s), 2 intern, latest 2026-12-07 - _AI Process Automation Engineer - Security (Job 1534)_
+- **Cohere Health** - 9 role(s), latest 2026-12-18 - _AI Engineer II_
+- **Evercommerce** - 9 role(s), latest 2026-12-18 - _EverHealth - Data Engineer (Remote, US)_
 - **Fal Ai** - 9 role(s), latest 2026-12-15 - _Machine Learning Engineer, Safety_
-- **Guidehouse** - 9 role(s), latest 2026-12-15 - _Senior Software Engineer_
-- **i360technologies, Inc.** - 9 role(s), latest 2026-12-09 - _OIC Interface Developer_
-- **Marmon** - 9 role(s), 1 intern, latest 2026-12-15 - _Commercial Data Analyst_
-- **Robots and Pencils** - 9 role(s), latest 2026-12-14 - _ Principal Applied Scientist _
-- **Samsung Research America Internship** - 9 role(s), 9 intern, latest 2026-12-10 - _2027 Spring/Summer Intern, Computer Vision_
-- **SixGen, Inc.** - 9 role(s), latest 2026-12-10 - _AI/ML Engineer-TS/SCI  & CI POLY_
-- **Snorkel AI** - 9 role(s), 1 intern, latest 2026-12-15 - _Director, Coding Fellows_
-- **Systems Planning and Analysis** - 9 role(s), 9 intern, latest 2026-12-09 - _Data Engineer Intern_
-- **Tripledot Studios** - 9 role(s), latest 2026-12-11 - _Data Analyst_
-- **Aledade** - 8 role(s), latest 2026-12-14 - _Director, GTM Automation & AI Effectiveness (Remote)_
-- **Americanredcross** - 8 role(s), latest 2026-12-15 - _Service to the Armed Forces (SAF) Specialist, Mobile_
+- **GuidePoint Security** - 9 role(s), 3 intern, latest 2026-12-18 - _AI Security Engineer - North Central region (Remote in the U.S.)_
+- **Meridianlink** - 9 role(s), latest 2026-12-16 - _Forward Deployed AI Engineer _
+- **Onebrief** - 9 role(s), latest 2026-12-18 - _Platform Engineer_
+- **Revvity** - 9 role(s), 3 intern, latest 2026-12-16 - _Senior Full Stack Software Engineer – AI/ML & MaaS (Remote - US)_
+- **Rivet** - 9 role(s), 1 intern, latest 2026-12-17 - _Senior Software Engineer, SLAM/VIO_
+- **Schonfeld ** - 9 role(s), 6 intern, latest 2026-12-17 - _2027 Software Engineering Intern_
+- **Tanium** - 9 role(s), 1 intern, latest 2026-12-18 - _AI Data Scientist Intern - Summer 2027 _
+- **Tsc** - 9 role(s), latest 2026-12-16 - _Developer Experience & AI Enablement Lead_
+- **Turing** - 9 role(s), latest 2026-12-18 - _AI Engagement Lead (Enterprise AI Daniel)_
+- **Vercel** - 9 role(s), latest 2026-12-16 - _Security Software Engineer, Detection & Response_
 - **Analog Devices** - 8 role(s), 8 intern, latest 2026-12-14 - _Machine Learning for Computational Sensing Research Intern_
-- **Astera** - 8 role(s), latest 2026-12-11 - _Full-Stack Robotics & AI Engineer_
-- **Axion** - 8 role(s), latest 2026-12-14 - _AI Deployment Strategist _
-- **Citjpl** - 8 role(s), latest 2026-12-08 - _Enterprise Applications Software Engineer III - Alfresco Administrator_
-- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
-- **Fico** - 8 role(s), latest 2026-12-11 - _Senior Research Engineer – Applied AI - Formal Verification (Reasoning & Verification)_
-- **Gaig** - 8 role(s), 4 intern, latest 2026-12-09 - _Extreme Programming Engineer Intern - Summer 2027_
+- **Anduril** - 8 role(s), 8 intern, latest 2026-12-16 - _Firmware Engineer Intern_
+- **Arrow** - 8 role(s), latest 2026-12-16 - _Senior Site Reliability Engineer (SRE)_
+- **Crowdstrike** - 8 role(s), 2 intern, latest 2026-12-17 - _Sr. Software Engineer, Cloud - Vulnerability Management (Hybrid)_
+- **Cuspai** - 8 role(s), latest 2026-12-21 - _ML Researcher - Digital Twin_
+- **Five9** - 8 role(s), latest 2026-12-16 - _Manager, AI & Automation Solutions_
+- **Headway** - 8 role(s), latest 2026-12-18 - _Senior Data Scientist_
 - **Heron Power** - 8 role(s), 5 intern, latest 2026-12-14 - _Hardware Validation Systems Developer_
-- **Infleqtion** - 8 role(s), 8 intern, latest 2026-12-15 - _Quantum Software Intern - Quantum Software_
-- **Jbtm** - 8 role(s), 1 intern, latest 2026-12-09 - _Software/Controls Engineering Intern_
-- **Pinterest** - 8 role(s), 8 intern, latest 2026-12-07 - _Machine Learning Intern_
-- **Scanhealthplan** - 8 role(s), latest 2026-12-13 - _Senior Staff Software Engineer_
-- **Shi** - 8 role(s), latest 2026-12-08 - _Software Engineer - Integration Center_
-- **Sparksoft Corporation** - 8 role(s), latest 2026-12-15 - _Business / Data Analyst_
+- **Instacart** - 8 role(s), 3 intern, latest 2026-12-16 - _Data Science PhD Intern_
+- **Inter Carreiras** - 8 role(s), latest 2026-12-18 - _DATA ANALYST II_
+- **Marmon Holdings** - 8 role(s), 8 intern, latest 2026-12-17 - _AI Development Intern - Data Services_
+- **NICE** - 8 role(s), latest 2026-12-17 - _AI Interactions Engineer, CX_
+- **Psu** - 8 role(s), latest 2026-12-18 - _Assistant Professor of Learning, Design, and Technology (AI and Learning Technologies)_
 - **Staples** - 8 role(s), 8 intern, latest 2026-12-14 - _Software Engineer Intern - Marketplace Platform_
-- **Ulse** - 8 role(s), 1 intern, latest 2026-12-07 - _Summer 2027 Data Science Intern - Fire Safety Research Institute_
-- **Zocdoc** - 8 role(s), latest 2026-12-07 - _Senior Software Engineer, Data_
-- **Bristol Myers Squibb** - 7 role(s), 7 intern, latest 2026-12-11 - _Deep Learning & Foundation Models for Drug Discovery Intern_
-- **Coder** - 7 role(s), latest 2026-12-07 - _Senior Software Engineer (Agentic Engineering, US)_
-- **Cohere Health** - 7 role(s), latest 2026-12-14 - _AI Engineer II_
-- **Cowboyspace** - 7 role(s), 1 intern, latest 2026-12-09 - _Software Engineer_
-- **Desjardins** - 7 role(s), latest 2026-12-15 - _Senior Advisor, Artificial Intelligence and Automation_
-- **FormFactor** - 7 role(s), 7 intern, latest 2026-12-11 - _Electrical Design Automation Intern - AI & EDA Automation_
-- **Frostbank** - 7 role(s), latest 2026-12-15 - _Data Analyst Supervisor_
-- **Grafana Labs** - 7 role(s), latest 2026-12-07 - _Senior Backend Engineer - Databases - Analytics_
-- **Grow Therapy** - 7 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
-- **Kong** - 7 role(s), latest 2026-12-14 - _Site Reliability Engineer 2_
-- **Lennar** - 7 role(s), latest 2026-12-12 - _Software Engineer II_
-- **LIGHTFEATHER IO LLC** - 7 role(s), latest 2026-12-11 - _Azure Cloud Security Engineer_
-- **Mark43** - 7 role(s), latest 2026-12-10 - _Senior Front-End Engineer - CAD_
-- **Meridianlink** - 7 role(s), latest 2026-12-07 - _Forward Deployed AI Engineer _
-- **NICE** - 7 role(s), latest 2026-12-11 - _AI Software Engineer _
+- **APEX Analytix** - 7 role(s), 7 intern, latest 2026-12-15 - _Software Engineer Intern - Platform Tooling_
+- **Athenahealth** - 7 role(s), latest 2026-12-17 - _Senior Coding Associate – Product Line Partner, Customer Experience_
+- **Boeing** - 7 role(s), latest 2026-12-21 - _Programmer Analyst Subject Matter Expert_
+- **Clearwateranalytics** - 7 role(s), latest 2026-12-18 - _Sr. Software Development Engineer_
+- **Core One** - 7 role(s), latest 2026-12-18 - _Back End Developer_
+- **Disney** - 7 role(s), 7 intern, latest 2026-12-19 - _Product & Technology Software Engineering Intern_
+- **Empower** - 7 role(s), latest 2026-12-21 - _Senior Engineer Site Reliability - Data Operations_
+- **Hippocratic%20Ai** - 7 role(s), latest 2026-12-18 - _Senior Engineer, Reinforcement Learning_
+- **LIGHTFEATHER IO LLC** - 7 role(s), latest 2026-12-18 - _Azure Cloud Security Engineer_
+- **Mtb** - 7 role(s), latest 2026-12-21 - _Lead Software Engineer_
+- **NeuraFlash, Part of Accenture** - 7 role(s), latest 2026-12-18 - _Forward Deployed Engineer, AI & Agentforce_
+- **Oddball** - 7 role(s), latest 2026-12-17 - _Data Engineer_
 - **Oneapp** - 7 role(s), latest 2026-12-14 - _Platform Engineer, Builder Experience_
-- **Patrianna** - 7 role(s), latest 2026-12-14 - _AI DevOps and SRE Specialist_
-- **Preply** - 7 role(s), latest 2026-12-14 - _Senior Engineering Manager (GenAI & Agentic Platforms)_
-- **Upbound** - 7 role(s), latest 2026-12-07 - _Senior Software Engineer - Enablement_
-- **Ursa Major** - 7 role(s), 4 intern, latest 2026-12-10 - _Director, Enterprise Systems & Software_
-- **Verily** - 7 role(s), latest 2026-12-09 - _Counsel, Tech, AI, and IP_
-- **6Sense** - 6 role(s), latest 2026-12-10 - _Sr. AI Engineer_
-- **APEX Analytix** - 6 role(s), 6 intern, latest 2026-12-11 - _Software Engineer Intern - Platform Tooling_
-- **Asana** - 6 role(s), 1 intern, latest 2026-12-10 - _Senior Staff Engineer, AI_
+- **RAVE Aerospace** - 7 role(s), 7 intern, latest 2026-12-15 - _Software Engineering Intern_
+- **Rochester** - 7 role(s), latest 2026-12-16 - _Data Analyst II, Simon Admissions Operations_
+- **Solvd** - 7 role(s), latest 2026-12-15 - _Senior Data Engineer — Retrieval & RAG Platform _
+- **Spgi** - 7 role(s), latest 2026-12-21 - _Associate Director, Software Engineering_
+- **Sphera** - 7 role(s), latest 2026-12-21 - _Associate Data Analyst_
+- **Torc Robotics** - 7 role(s), latest 2026-12-15 - _Autonomy Software Integration Engineer II_
+- **Unisys** - 7 role(s), 3 intern, latest 2026-12-16 - _Senior Delivery Manager - Cloud and Infra Managed Services Operations_
+- **3Cloud** - 6 role(s), latest 2026-12-17 - _Architect - AI_
+- **Aircall.io, Inc.** - 6 role(s), latest 2026-12-15 - _Director, Data Engineering_
+- **Akasa** - 6 role(s), latest 2026-12-17 - _Sr. Software Engineer, Backend_
+- **Americanredcross** - 6 role(s), latest 2026-12-17 - _SAF - IS Regional Program Specialist, Mobile_
+- **Applied Research Associates** - 6 role(s), 6 intern, latest 2026-12-21 - _Software Engineer Intern_
 - **Atlas Copco Group** - 6 role(s), 6 intern, latest 2026-12-14 - _Applications Engineer Intern - AI_
-- **Axos** - 6 role(s), 2 intern, latest 2026-12-12 - _Software Development Intern_
-- **Betsson Group** - 6 role(s), latest 2026-12-11 - _Backend .NET Software Engineer - Campaigns & Rewards_
-- **Bosch Home Comfort** - 6 role(s), 6 intern, latest 2026-12-10 - _Robot Learning Intern_
-- **Brigade Health** - 6 role(s), latest 2026-12-11 - _Geriatric Primary Care NP/PA (Mobile Practice)_
-- **Core One** - 6 role(s), latest 2026-12-11 - _Cloud DevOps Architect_
-- **EquipmentShare** - 6 role(s), latest 2026-12-10 - _ Mobile Mechanic_
-- **Espace** - 6 role(s), latest 2026-12-08 - _Core Software Engineer_
-- **Fox** - 6 role(s), 1 intern, latest 2026-12-09 - _Software Engineer II_
-- **Genesys** - 6 role(s), latest 2026-12-11 - _Sr. Salesforce Developer_
-- **GoFundMe** - 6 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern, Masters or PHD Summer 2027_
-- **Halter** - 6 role(s), latest 2026-12-09 - _Lead Machine Learning Engineer_
-- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
+- **Axion** - 6 role(s), latest 2026-12-14 - _Forward Deployed Engineer_
+- **CentralReach** - 6 role(s), latest 2026-12-17 - _AI Integration Engineer _
+- **Condenast** - 6 role(s), latest 2026-12-14 - _Software Engineer 3, Puzzles and Games_
+- **Dragos** - 6 role(s), latest 2026-12-18 - _Principal Software Engineer_
+- **Dtna** - 6 role(s), 3 intern, latest 2026-12-18 - _Supply Chain Artificial Intelligence & Digital Transformation Intern_
+- **EquipmentShare** - 6 role(s), latest 2026-12-16 - _ Mobile Mechanic_
 - **Horizon Industries** - 6 role(s), latest 2026-12-14 - _Application Programmer (EBS)_
-- **Hyundai Motor Company** - 6 role(s), 6 intern, latest 2026-12-10 - _ADAS Software Engineer Intern_
-- **IDEMIA** - 6 role(s), 6 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **IonQ** - 6 role(s), latest 2026-12-15 - _Principal Distributed Systems Engineer_
-- **Marmon Holdings** - 6 role(s), 6 intern, latest 2026-12-08 - _AI Development Intern - Data Services_
-- **Medaviehs** - 6 role(s), latest 2026-12-15 - _Senior Data Warehouse Developer - Sr. Programmer/Analyst_
-- **Menasha** - 6 role(s), 6 intern, latest 2026-12-11 - _Data Analyst Intern_
-- **Nationalindemnity** - 6 role(s), latest 2026-12-15 - _Senior Software Engineer (Guidewire)_
-- **Njit** - 6 role(s), latest 2026-12-12 - _Hourly Data Analyst/Chemical and Materials Engineering_
-- **Onebrief** - 6 role(s), latest 2026-12-14 - _Platform Engineer_
-- **Pathward, N.A. ** - 6 role(s), latest 2026-12-08 - _BI Software Engineer II (Req 1336)_
-- **RAVE Aerospace** - 6 role(s), 6 intern, latest 2026-12-07 - _Software Engineer Intern_
-- **Regions** - 6 role(s), latest 2026-12-15 - _Software Engineer - .Net, SQL, API_
-- **RF-SMART** - 6 role(s), 3 intern, latest 2026-12-08 - _AI Engineering Lead_
-- **Seagate Technology** - 6 role(s), 6 intern, latest 2026-12-11 - _Software and Data Analytics Development Intern, AFM_
-- **Signetjewelers** - 6 role(s), 4 intern, latest 2026-12-10 - _Developer Intern_
-- **Spear Ai** - 6 role(s), latest 2026-12-11 - _Meridian: Forward Deployed Infrastructure Engineer (Senior / Suitland, MD / Hybrid) [TS/SC_
-- **Texascapitalbank** - 6 role(s), latest 2026-12-14 - _Software Engineer Director_
-- **Vast** - 6 role(s), latest 2026-12-11 - _Avionics Test Software Engineer_
-- **Alliedsolutions** - 5 role(s), latest 2026-12-12 - _Senior Data Engineer_
-- **Archer** - 5 role(s), latest 2026-12-12 - _Senior AI Research Engineer_
-- **Attain** - 5 role(s), latest 2026-12-09 - _Director of Site Reliability Engineering, Consumer_
-- **AvidXchange, Inc.** - 5 role(s), latest 2026-12-15 - _Principal Data Engineer_
-- **Baxter International** - 5 role(s), 5 intern, latest 2026-12-14 - _Data Science Intern_
-- **C5MI Insight** - 5 role(s), latest 2026-12-09 - _Data & Analytics Architect_
+- **Kong** - 6 role(s), latest 2026-12-14 - _Software Engineer_
+- **Lincoln Property Company** - 6 role(s), latest 2026-12-18 - _AI Solutions ANalyst_
+- **Marianaminerals** - 6 role(s), latest 2026-12-20 - _Sr. Data Scientist _
+- **Medaviehs** - 6 role(s), latest 2026-12-18 - _Senior Data Warehouse Developer - Sr. Programmer/Analyst_
+- **Njit** - 6 role(s), latest 2026-12-18 - _Hourly Data Analyst_
+- **Nordsonhcm** - 6 role(s), 2 intern, latest 2026-12-15 - _Intern (Software Engineering)_
+- **Pae** - 6 role(s), latest 2026-12-21 - _Entry Level Software Engineer_
+- **Preply** - 6 role(s), latest 2026-12-14 - _Senior Engineering Manager (GenAI & Agentic Platforms)_
+- **Prologis** - 6 role(s), 2 intern, latest 2026-12-18 - _Lead AI Engineer_
+- **Republic** - 6 role(s), latest 2026-12-17 - _Senior Auditor - Data Analytics_
+- **Schneider Electric** - 6 role(s), 6 intern, latest 2026-12-16 - _AI Quality & Continuous Improvement Intern_
+- **Sephora** - 6 role(s), 6 intern, latest 2026-12-18 - _AI Automation Intern, WMS & DC Systems_
+- **Son** - 6 role(s), latest 2026-12-17 - _IT Application Developer/Senior_
+- **Upenn** - 6 role(s), latest 2026-12-17 - _Principal Data Analyst_
+- **Vannevar** - 6 role(s), latest 2026-12-17 - _DevOps Engineer_
+- **Allwyn Corp** - 5 role(s), latest 2026-12-21 - _API Developer_
+- **Alpaca ** - 5 role(s), latest 2026-12-15 - _AI Security Engineer_
+- **Baxter** - 5 role(s), 4 intern, latest 2026-12-21 - _Intern - Embedded Software - R&D_
+- **BetterHelp** - 5 role(s), latest 2026-12-17 - _Data Science Extern_
 - **Celestica** - 5 role(s), 5 intern, latest 2026-12-15 - _Student Intern - Software & Hardware Engineer_
-- **Clearwateranalytics** - 5 role(s), latest 2026-12-15 - _Staff Quantitative Developer, Commodities_
-- **Dragos** - 5 role(s), latest 2026-12-08 - _Principal Software Engineer_
-- **Empower** - 5 role(s), latest 2026-12-12 - _Principal Software Engineer_
-- **Excellus BCBS** - 5 role(s), 5 intern, latest 2026-12-10 - _Software Engineering Intern_
-- **ExtraHop** - 5 role(s), latest 2026-12-07 - _Principal Software Engineer_
-- **Flagstar** - 5 role(s), latest 2026-12-11 - _Special Assets Data Analytics & Operations Officer_
-- **Johnson Controls** - 5 role(s), 5 intern, latest 2026-12-10 - _Software Engineer Co-op_
-- **Legend Biotech US** - 5 role(s), 3 intern, latest 2026-12-10 - _Data Science, Omics Intern_
-- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
+- **Cencora** - 5 role(s), 5 intern, latest 2026-12-16 - _Software Intern_
+- **Clarivate** - 5 role(s), latest 2026-12-14 - _Senior Software Engineer (Java)_
+- **Eaton** - 5 role(s), 5 intern, latest 2026-12-18 - _Firmware Engineer Intern/Co-op - Research & Development Engineering_
+- **Fastly** - 5 role(s), latest 2026-12-15 - _Senior Customer Solutions Engineer, Cloud_
+- **Gevernova** - 5 role(s), latest 2026-12-21 - _Développeur(euse) Fullstack Senior_
+- **Graco** - 5 role(s), 1 intern, latest 2026-12-18 - _Embedded Software Engineer_
+- **Hitachi** - 5 role(s), 5 intern, latest 2026-12-17 - _Research Intern - Knowledge Engineering & Generative AI_
+- **itD Tech** - 5 role(s), latest 2026-12-15 - _Data Engineer – Data Infrastructure & eDiscovery-6387_
 - **Lilt Corporate** - 5 role(s), latest 2026-12-15 - _Senior Full Stack Engineer_
-- **Livekit** - 5 role(s), latest 2026-12-10 - _Senior Infrastructure Engineer_
-- **Loft Federal** - 5 role(s), latest 2026-12-10 - _Cloud Infrastructure Engineer_
-- **Mozilla** - 5 role(s), latest 2026-12-10 - _Senior Machine Learning Engineer_
-- **Nordsonhcm** - 5 role(s), 1 intern, latest 2026-12-12 - _Intern (Software Engineering)_
-- **ParetoHealth** - 5 role(s), 2 intern, latest 2026-12-11 - _Lead Data Scientist_
-- **Prologis** - 5 role(s), 2 intern, latest 2026-12-15 - _Data Scientist_
-- **QTS** - 5 role(s), 5 intern, latest 2026-12-09 - _People Services Data Analytics Intern_
-- **Quantum Space** - 5 role(s), latest 2026-12-08 - _Flight Software Engineer I_
-- **Quince** - 5 role(s), latest 2026-12-14 - _Associate Color Developer - Home_
-- **Rain Technologies** - 5 role(s), latest 2026-12-09 - _Senior Backend Engineer_
-- **Sailorhealth** - 5 role(s), latest 2026-12-07 - _Founding Data & Analytics Engineer (NYC)_
-- **Schnucks** - 5 role(s), 2 intern, latest 2026-12-09 - _2027 Data Science - Generative AI Internship_
-- **Shure** - 5 role(s), 5 intern, latest 2026-12-07 - _Embedded Software Intern_
-- **Standardbots** - 5 role(s), latest 2026-12-10 - _Senior Embedded Software Engineer -Functional Safety _
-- **Stifel** - 5 role(s), 5 intern, latest 2026-12-09 - _Data Analyst Intern_
-- **Westernunion** - 5 role(s), latest 2026-12-11 - _Software Engineering Architect/Engineer_
-- **Wisconsin** - 5 role(s), latest 2026-12-11 - _Developer/Analyst_
-- **Xero** - 5 role(s), latest 2026-12-13 - _Staff/Lead Software Engineer, Payments_
-- **Allwyn Corp** - 4 role(s), latest 2026-12-09 - _API Developer_
-- **Ancestry** - 4 role(s), 3 intern, latest 2026-12-11 - _AI Discovery Co-Op - Agentic Personalization_
-- **AstraZeneca** - 4 role(s), 4 intern, latest 2026-12-10 - _Manufacturing Digital and AI Intern_
-- **BambooHR** - 4 role(s), latest 2026-12-11 - _Principal Architect, AI-Native Developer Experience_
-- **Cengage** - 4 role(s), latest 2026-12-10 - _Sr Software Engineer_
-- **CentralReach** - 4 role(s), latest 2026-12-07 - _AI Integration Engineer _
-- **Coalition, Inc.** - 4 role(s), latest 2026-12-10 - _Embedded AI Builder_
-- **Conductorai** - 4 role(s), 2 intern, latest 2026-12-10 - _Forward Deployed Software Engineer_
-- **Dodmg** - 4 role(s), 1 intern, latest 2026-12-10 - _FPGA/ Firmware Engineering Manager_
-- **Fastly** - 4 role(s), latest 2026-12-11 - _Senior Customer Solutions Engineer, Cloud_
-- **Firefly Aerospace** - 4 role(s), 4 intern, latest 2026-12-07 - _Software Engineering Intern_
+- **Menasha** - 5 role(s), 4 intern, latest 2026-12-16 - _CMM Programmer/ Quality Technician_
+- **Par%20Technology** - 5 role(s), latest 2026-12-17 - _Software Engineer_
+- **PayIt** - 5 role(s), latest 2026-12-17 - _Associate Cloud Engineer_
+- **Posthog** - 5 role(s), latest 2026-12-18 - _AI Research Engineer_
+- **Prove** - 5 role(s), latest 2026-12-18 - _Director, Enterprise AI Transformation_
+- **Qube Research & Technologies** - 5 role(s), latest 2026-12-18 - _AI Developer_
+- **Quince** - 5 role(s), latest 2026-12-16 - _Associate Color Developer - Home_
+- **Red Bull** - 5 role(s), 5 intern, latest 2026-12-16 - _Data Science Intern_
+- **Saabgroup** - 5 role(s), latest 2026-12-21 - _Enterprise AI Capability Lead_
+- **Siemens** - 5 role(s), 5 intern, latest 2026-12-15 - _Python Backend Developer Intern - Energy Flexibility Platform_
+- **Skyworks** - 5 role(s), 5 intern, latest 2026-12-17 - _Software Engineer Intern - Software R&D_
+- **Vectra** - 5 role(s), latest 2026-12-14 - _Customer AI & Automation Engineer_
+- **Ília** - 5 role(s), latest 2026-12-17 - _JR Desenvolvimento Full Stack (Java e React) (Afirmativa para Pessoas com Deficiência - PC_
+- **Adventhealth** - 4 role(s), latest 2026-12-21 - _Data Scientist II_
+- **Alsacstjude** - 4 role(s), latest 2026-12-17 - _Cloud Data Engineer III (Engineer III - Data/Info Architecture)_
+- **Ancestry** - 4 role(s), 3 intern, latest 2026-12-17 - _AI Ops Specialist_
+- **Angi** - 4 role(s), 3 intern, latest 2026-12-15 - _Senior Salesforce Developer_
+- **Anyone Ai** - 4 role(s), latest 2026-12-17 - _Senior Software Engineer – Open Source & SWE-Bench Evaluation_
+- **Backblaze External Website** - 4 role(s), latest 2026-12-17 - _AI Specialist & Executive Program Lead_
+- **BambooHR** - 4 role(s), latest 2026-12-18 - _Principal Architect, AI-Native Developer Experience_
+- **Brunswick** - 4 role(s), 2 intern, latest 2026-12-14 - _Mercury Marine: Software Controls Engineering Intern_
+- **Conehealth** - 4 role(s), latest 2026-12-16 - _Data Scientist Intermediate_
+- **Corning** - 4 role(s), 4 intern, latest 2026-12-18 - _Engineering Data Analyst Intern_
+- **Csusystem** - 4 role(s), latest 2026-12-21 - _AI for Sustainable Transportation Systems - Assistant Professor (Tenure Track Faculty) Pos_
+- **Desjardins** - 4 role(s), latest 2026-12-16 - _Denodo Data Engineering Advisor_
+- **Dev Technology** - 4 role(s), latest 2026-12-15 - _Cloud Architect_
 - **Freenome** - 4 role(s), latest 2026-12-15 - _Senior Manager, Software Engineering_
-- **Gen Digital** - 4 role(s), latest 2026-12-09 - _Senior Software Engineer_
-- **Gsknch** - 4 role(s), 1 intern, latest 2026-12-15 - _Innovation Research Scientist - Industrial Placement_
-- **IDEMIA North America** - 4 role(s), 4 intern, latest 2026-12-07 - _Cloud Software Engineering Intern_
-- **Imagineart** - 4 role(s), latest 2026-12-09 - _Senior Backend Engineer_
-- **Imprint** - 4 role(s), latest 2026-12-11 - _Software BE Engineer - Payments & Messaging_
-- **Irhythmtech** - 4 role(s), latest 2026-12-09 - _Staff Software Design Quality Engineer_
-- **Launch Potato** - 4 role(s), latest 2026-12-10 - _Senior Engineer, Backend_
-- **Mesh** - 4 role(s), latest 2026-12-14 - _Infrastructure Engineer_
-- **Nava PBC** - 4 role(s), latest 2026-12-08 - _Senior Infrastructure Manager (Cloud Hosting)_
-- **Ondo Finance** - 4 role(s), latest 2026-12-10 - _Data Scientist_
-- **Owner** - 4 role(s), latest 2026-12-10 - _Senior/Staff Software Engineer, Guest Lifecycle & Loyalty_
-- **Par%20Technology** - 4 role(s), latest 2026-12-11 - _Software Engineer_
-- **PatientPoint** - 4 role(s), 2 intern, latest 2026-12-08 - _Engineering Manager, Android & Device Platforms_
-- **Pru** - 4 role(s), latest 2026-12-09 - _Director, AI Product & MarTech Enablement_
-- **Qube Research & Technologies** - 4 role(s), latest 2026-12-08 - _AI Developer_
-- **Quora** - 4 role(s), latest 2026-12-08 - _Senior Software Engineer - Infrastructure Security (Remote)_
-- **SentinelOne** - 4 role(s), latest 2026-12-11 - _Principal AI Architect_
-- **Sidecar Health** - 4 role(s), latest 2026-12-09 - _Senior Software Engineer, Full Stack (Member Experience)_
-- **Siemens** - 4 role(s), 4 intern, latest 2026-12-11 - _Python Backend Developer Intern - Energy Flexibility Platform_
-- **Smithnephew** - 4 role(s), 2 intern, latest 2026-12-15 - _Intern AI Engineer R&D_
-- **Solace** - 4 role(s), latest 2026-12-10 - _Senior Full Stack Engineer_
-- **Southwest Power Pool** - 4 role(s), 4 intern, latest 2026-12-10 - _Operations Developer Intern_
-- **StackAdapt** - 4 role(s), latest 2026-12-10 - _Senior Software Engineer, Bidding_
-- **State of North Carolina** - 4 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern_
-- **Tiaa** - 4 role(s), latest 2026-12-08 - _Senior Associate-Cyber Cloud Security Senior Specialist_
+- **G2I** - 4 role(s), latest 2026-12-15 - _Staff Software Engineer (AI Evals)_
+- **Gc Ai** - 4 role(s), latest 2026-12-17 - _Member of Technical Staff, Applied AI_
+- **Geaerospace** - 4 role(s), latest 2026-12-21 - _AI Catalyst, Avio Aero_
+- **Global Partners** - 4 role(s), 4 intern, latest 2026-12-17 - _Data Science Intern_
+- **Gsknch** - 4 role(s), latest 2026-12-21 - _Stability Data Scientist_
+- **Hhmi** - 4 role(s), latest 2026-12-21 - _Research Scientist - Tolbert Lab_
+- **Humana** - 4 role(s), 3 intern, latest 2026-12-21 - _Supply Chain & Business Intelligence Intern - Summer 2027_
+- **Independencepetgroup** - 4 role(s), latest 2026-12-16 - _Software Engineer - Principal_
+- **Kalepa** - 4 role(s), latest 2026-12-16 - _Forward Deployed Engineer - Kalepa for IT_
+- **Kontoor Brands** - 4 role(s), 4 intern, latest 2026-12-18 - _Data Science Intern - Demand Planning_
+- **Leantechniques** - 4 role(s), latest 2026-12-16 - _Software Engineer - Node and React_
+- **Lilly** - 4 role(s), latest 2026-12-15 - _Executive Director - Clinical Research Scientist_
+- **Mouser** - 4 role(s), 4 intern, latest 2026-12-16 - _Software Engineer Intern_
+- **P 1%20Ai** - 4 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
+- **PayNearMe, Inc.** - 4 role(s), latest 2026-12-16 - _Sr. AI Security Engineer_
+- **Quest Analytics** - 4 role(s), 4 intern, latest 2026-12-14 - _Software Engineer Intern - C# - ASP.NET_
+- **Rehlko** - 4 role(s), latest 2026-12-17 - _Staff Engineer - Embedded Software_
+- **Ringcentral** - 4 role(s), latest 2026-12-21 - _Site Reliability Engineer_
+- **Runlayer** - 4 role(s), latest 2026-12-16 - _Member of Technical Staff - Security_
+- **Second Nature** - 4 role(s), latest 2026-12-15 - _Staff Software Engineer _
+- **Sony** - 4 role(s), 4 intern, latest 2026-12-16 - _Research Engineer Intern - Ethical Creative and Protective AI Lab_
+- **Standardbots** - 4 role(s), latest 2026-12-21 - _Senior Embedded Software Engineer -Functional Safety _
+- **Texascapitalbank** - 4 role(s), latest 2026-12-21 - _Full Stack AI Developer_
+- **Tilthq** - 4 role(s), latest 2026-12-18 - _Staff Machine Learning Engineer_
 - **Toll Brothers** - 4 role(s), 4 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Umiami** - 4 role(s), 2 intern, latest 2026-12-11 - _Data Science & AI Intern_
-- **Vectra** - 4 role(s), latest 2026-12-10 - _Customer AI & Automation Engineer_
-- **Wiley** - 4 role(s), latest 2026-12-14 - _Prototyping and Tools Developer_
-- **Williammary** - 4 role(s), latest 2026-12-08 - _Professor of Data Science_
-- **Zone 5 Technologies** - 4 role(s), latest 2026-12-12 - _AI Assisted Software Engineer_
-- **Allianz** - 3 role(s), 3 intern, latest 2026-12-11 - _Graduate Data Science Intern_
-- **Amainc** - 3 role(s), latest 2026-12-09 - _Materials Research Engineer_
-- **Americancentury** - 3 role(s), latest 2026-12-09 - _Software Engineer Associate_
-- **Americanfidelity** - 3 role(s), latest 2026-12-15 - _Security Operation Software Engineer_
-- **ApexIT** - 3 role(s), latest 2026-12-08 - _Oracle Cloud CX Architect - DCS & Service_
-- **Aptima** - 3 role(s), 3 intern, latest 2026-12-09 - _AI Engineer Intern_
-- **Artemis** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer  _
-- **Axcelis Technologies** - 3 role(s), 3 intern, latest 2026-12-08 - _Manufacturing Software Development Co-op_
-- **Cambiumlearning** - 3 role(s), latest 2026-12-12 - _Senior Data Scientist I_
-- **Conehealth** - 3 role(s), latest 2026-12-10 - _Analytic Developer Intermediate_
-- **Csusystem** - 3 role(s), latest 2026-12-10 - _AI for Sustainable Transportation Systems - Assistant Professor (Tenure Track Faculty) Pos_
+- **W.R. Berkley** - 4 role(s), 4 intern, latest 2026-12-15 - _Data Science Intern_
+- **Wellsky** - 4 role(s), latest 2026-12-15 - _Software Engineer_
+- **Wellth** - 4 role(s), latest 2026-12-17 - _Senior Health Informatics Data Analyst_
+- **Wexinc** - 4 role(s), latest 2026-12-17 - _Staff Agentic AI Engineer - Mobility Engineering_
+- **Williammary** - 4 role(s), latest 2026-12-17 - _Professor of Data Science_
+- **Zoetis** - 4 role(s), 2 intern, latest 2026-12-21 - _Clinical and Statistical Data Programmer_
+- **A Place For Mom** - 3 role(s), latest 2026-12-18 - _Senior Software Engineer - Lead Platform_
+- **Airbus** - 3 role(s), 3 intern, latest 2026-12-16 - _Operational Excellence Analyst Intern - Data Analytics - Operational Excellence_
+- **Apex** - 3 role(s), 3 intern, latest 2026-12-18 - _Flight Software Engineer Intern_
+- **AvidXchange, Inc.** - 3 role(s), latest 2026-12-15 - _Principal Software Engineer_
+- **Bannerhealth** - 3 role(s), latest 2026-12-15 - _Neuropathology Research Scientist Brain and Body Donation Program_
+- **Bcbsri** - 3 role(s), latest 2026-12-15 - _Senior Technical Software Architect_
+- **Bcbst** - 3 role(s), latest 2026-12-17 - _AI Engineer_
+- **Biogen** - 3 role(s), 3 intern, latest 2026-12-18 - _Data Science Co-op_
+- **BlackSky** - 3 role(s), latest 2026-12-16 - _Senior Geospatial Software Developer_
+- **Businessolver** - 3 role(s), 3 intern, latest 2026-12-15 - _Business Intelligence Analyst Intern - Innovation & Data Science_
+- **CarMax** - 3 role(s), 3 intern, latest 2026-12-15 - _Software Engineer Intern - Pay Platform_
+- **Centerfield** - 3 role(s), 3 intern, latest 2026-12-21 - _Software Engineer Intern (6-Month)_
+- **Crestwood Behavioral Health** - 3 role(s), latest 2026-12-16 - _Crisis Communication Specialist (Mobile Response Team Access Line Staff)_
+- **CSL** - 3 role(s), 3 intern, latest 2026-12-18 - _Data Engineering Co-op_
 - **Dalio Family Office** - 3 role(s), latest 2026-12-14 - _Power Platform DevOps Engineer_
-- **Dev Technology** - 3 role(s), latest 2026-12-14 - _M365 Front-end Developer, Web Publisher_
-- **Doctolib** - 3 role(s), 1 intern, latest 2026-12-10 - _Software Engineering intern - Fullstack (x/f/m) - Nantes_
-- **Epiqsystems** - 3 role(s), latest 2026-12-15 - _Lead AI Software Engineer_
-- **Ffive** - 3 role(s), latest 2026-12-15 - _Software Development Engineer III — Salesforce_
-- **Georgia** - 3 role(s), latest 2026-12-12 - _Bioinformatics Specialist 2_
-- **Hummingbird** - 3 role(s), latest 2026-12-15 - _Senior Software Engineer, Monitoring_
-- **Idaho National Laboratory** - 3 role(s), 3 intern, latest 2026-12-10 - _Software Engineering Intern, Java/API Development for Neutronics Code_
-- **Independencepetgroup** - 3 role(s), latest 2026-12-12 - _Software Engineer - Principal_
-- **Ivanti** - 3 role(s), latest 2026-12-09 - _Full-Stack Web Developer_
-- **Jll** - 3 role(s), latest 2026-12-15 - _Senior Data Engineer_
-- **Kaseya Careers** - 3 role(s), latest 2026-12-08 - _Endpoint Agent – Senior Staff Software Development Engineer in Test _
-- **Koch Industries** - 3 role(s), 3 intern, latest 2026-12-11 - _Software Engineer Co-op - Information Technology_
-- **Legend Biotech** - 3 role(s), 3 intern, latest 2026-12-10 - _Data Science, Omics Intern_
-- **Livenation** - 3 role(s), latest 2026-12-14 - _Senior Data Engineer_
-- **Lnw** - 3 role(s), 1 intern, latest 2026-12-15 - _Intern Software Engineering_
-- **Newtonx** - 3 role(s), latest 2026-12-09 - _Senior DevOps Engineer_
-- **nLIGHT** - 3 role(s), 3 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Nttlimited** - 3 role(s), latest 2026-12-15 - _AI Solution Architect_
-- **Omada Health** - 3 role(s), latest 2026-12-10 - _Clinical Research Scientist_
-- **Parallel Systems** - 3 role(s), 2 intern, latest 2026-12-11 - _Senior Machine Learning/Computer Vision Engineer_
-- **Paxos** - 3 role(s), latest 2026-12-11 - _Senior Software Engineer, Identity & Experience_
-- **Propio Language Services** - 3 role(s), 3 intern, latest 2026-12-09 - _Software Engineer Intern_
-- **Quest Analytics** - 3 role(s), 3 intern, latest 2026-12-14 - _Software Engineer Intern - C# - ASP.NET_
+- **Doctolib** - 3 role(s), latest 2026-12-17 - _Business Developer B2B (H/F)_
+- **Dominion Energy** - 3 role(s), 3 intern, latest 2026-12-17 - _GIS Development Data Analyst Intern_
+- **Evergreenix** - 3 role(s), latest 2026-12-16 - _Senior Software Engineer (TS/SCI Preferred)_
+- **Foundationhealthcareers** - 3 role(s), latest 2026-12-17 - _Principal Software Engineer_
+- **Galaxy** - 3 role(s), 1 intern, latest 2026-12-21 - _2027 Site Reliability Engineer Intern-Afton, Texas_
+- **Garner Health** - 3 role(s), latest 2026-12-17 - _Senior Machine Learning Operations Engineer_
+- **Gorgias** - 3 role(s), latest 2026-12-21 - _Senior FullStack Engineer_
+- **May Mobility** - 3 role(s), latest 2026-12-15 - _Lead ML Engineer - Mapping_
+- **Monster Energy** - 3 role(s), latest 2026-12-15 - _AI Architect_
+- **Nerdwallet** - 3 role(s), latest 2026-12-16 - _Staff Software Engineer, CKD_
+- **Oregon State University** - 3 role(s), 3 intern, latest 2026-12-17 - _Student Developer Intern - CASS Software Development Group_
+- **Panasonic Holdings** - 3 role(s), 3 intern, latest 2026-12-16 - _Data Analytics Intern_
+- **Ping Identity** - 3 role(s), latest 2026-12-17 - _Senior Director, Site Reliability Engineering_
+- **Recursion** - 3 role(s), latest 2026-12-16 - _Director, Translational Computational Biology_
+- **Referral Board** - 3 role(s), latest 2026-12-16 - _Director of Data and Analytics, Self Service Cloud_
+- **Resend** - 3 role(s), latest 2026-12-18 - _Software Engineer, Trust & Safety _
+- **Ribbon** - 3 role(s), 3 intern, latest 2026-12-15 - _AI Engineer Co-op_
 - **Salmon Group** - 3 role(s), latest 2026-12-14 - _Data Analyst_
-- **Schneider Electric** - 3 role(s), 3 intern, latest 2026-12-09 - _AI Quality & Continuous Improvement Intern_
-- **Second Nature** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer _
 - **Shyftlabs** - 3 role(s), latest 2026-12-15 - _Azure Devops Engineer_
-- **Silver** - 3 role(s), latest 2026-12-11 - _TrashLab - Sr. Software Backend Engineer_
-- **Sourcegraph** - 3 role(s), latest 2026-12-07 - _AI Transformation Architect [IC4]_
-- **Spscommerce** - 3 role(s), latest 2026-12-12 - _Senior Software Engineer_
-- **Squarespace** - 3 role(s), latest 2026-12-10 - _Senior Manager, Data Science and Machine Learning_
+- **Siftstack** - 3 role(s), latest 2026-12-15 - _Software Engineering Manager (Mission Ops)_
+- **Springboard** - 3 role(s), latest 2026-12-15 - _Data Analytics Subject Matter Expert_
+- **Starburst** - 3 role(s), latest 2026-12-17 - _AI Agent Engineer_
 - **Starkey** - 3 role(s), 3 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Statestreet** - 3 role(s), 3 intern, latest 2026-12-08 - _Software Engineering Intern - Full-time Internship (Jan - June 2027)_
-- **Tandemdiabetes** - 3 role(s), latest 2026-12-15 - _Software Test Engineer I (Systems Test)_
-- **Teradyne** - 3 role(s), 3 intern, latest 2026-12-09 - _Software Engineering Intern_
-- **TextNow, Inc.** - 3 role(s), latest 2026-12-11 - _Data Scientist_
-- **Textron** - 3 role(s), 3 intern, latest 2026-12-07 - _Industrial Software Engineer Intern_
-- **Topstep** - 3 role(s), latest 2026-12-14 - _Junior Software Development Engineer in Test (SDET)_
-- **TraceLink, Inc** - 3 role(s), latest 2026-12-07 - _Applied Research Scientist, AI Agents_
-- **Ttc** - 3 role(s), 1 intern, latest 2026-12-11 - _Data Science Intern - The Toro Company_
-- **Universal Health Services** - 3 role(s), 3 intern, latest 2026-12-10 - _Software Engineer Intern_
-- **Vay** - 3 role(s), latest 2026-12-11 - _Senior Analytics Engineer_
-- **VT Industries** - 3 role(s), 3 intern, latest 2026-12-11 - _Software Development Intern_
+- **Takeda** - 3 role(s), 3 intern, latest 2026-12-16 - _Process Data Engineer Intern_
+- **Tandemdiabetes** - 3 role(s), latest 2026-12-15 - _Embedded Software Engineer I_
+- **TEGNA Inc.** - 3 role(s), latest 2026-12-17 - _Hybrid Cloud Analyst_
+- **Think of Us** - 3 role(s), latest 2026-12-18 - _AI- Enabled Full-Stack Engineer_
+- **Trust Wallet** - 3 role(s), latest 2026-12-17 - _Senior AI Engineer_
+- **Udacity** - 3 role(s), latest 2026-12-21 - _On-Call Maintenance Specialist, School of Cloud - Contract Role (India)_
+- **Universe** - 3 role(s), latest 2026-12-16 - _Junior AI Motion Designer _
 - **Warp Sciences** - 3 role(s), 3 intern, latest 2026-12-14 - _Robot Learning Intern - Robotics Learning_
-- **Adapty Io** - 2 role(s), latest 2026-12-10 - _Developer Advocate (France)_
-- **Adventhealth** - 2 role(s), latest 2026-12-11 - _RN Coding Liaison_
-- **Airbus** - 2 role(s), 2 intern, latest 2026-12-14 - _Operational Excellence Analyst Intern - Data Analytics - Operational Excellence_
-- **ALBERT** - 2 role(s), latest 2026-12-10 - _ALBERT_
-- **Allegiantair** - 2 role(s), latest 2026-12-08 - _Business Intelligence Developer_
-- **Allen Integrated Solutions** - 2 role(s), latest 2026-12-07 - _Software Developer II - #958_
-- **Amentum** - 2 role(s), 2 intern, latest 2026-12-10 - _Immersive Imagery Software/Hardware Lab Development Intern_
+- **WPS Health Solutions** - 3 role(s), 3 intern, latest 2026-12-17 - _Data Analyst Intern_
+- **Zoll** - 3 role(s), latest 2026-12-21 - _Senior Software Engineer, Advanced Development_
+- **8th Light** - 2 role(s), latest 2026-12-18 - _Lead Software Engineer (Remote)_
+- **Abacus Insights** - 2 role(s), latest 2026-12-17 - _Principal DevOps Engineer_
+- **Accuray** - 2 role(s), latest 2026-12-18 - _Senior Software Engineer_
+- **Arrive** - 2 role(s), latest 2026-12-15 - _Senior Software Engineer (Backend-Focused)_
+- **Arthrex** - 2 role(s), 2 intern, latest 2026-12-16 - _3D Application Developer Intern_
 - **Ascend Learning** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Ascension** - 2 role(s), 2 intern, latest 2026-12-10 - _Data Science Intern_
-- **Aspire Health and Community Services** - 2 role(s), latest 2026-12-10 - _Mobile Crisis Clinician_
-- **Bannerhealth** - 2 role(s), latest 2026-12-11 - _Neuropathology Research Scientist Brain and Body Donation Program_
-- **Bayesian Health** - 2 role(s), 2 intern, latest 2026-12-09 - _Data Science Intern_
-- **Betmgminc** - 2 role(s), latest 2026-12-09 - _Sr. Machine Learning Ops Engineer_
+- **August** - 2 role(s), latest 2026-12-15 - _AI Deployment Strategist (UK)_
+- **AvePoint** - 2 role(s), latest 2026-12-16 - _Senior Data Engineer- Product Engineering_
+- **Axelera** - 2 role(s), latest 2026-12-21 - _Field Application Engineer AI-Infrastructure (EMEA)_
+- **B. Braun Group** - 2 role(s), 2 intern, latest 2026-12-16 - _Software Engineering Intern_
+- **Barracuda Networks** - 2 role(s), 2 intern, latest 2026-12-16 - _Data Engineer Intern_
 - **BioMarin** - 2 role(s), 2 intern, latest 2026-12-14 - _AI Data Scientist Intern_
 - **Block Labs** - 2 role(s), latest 2026-12-14 - _Applied AI Engineer_
-- **Bnl** - 2 role(s), latest 2026-12-12 - _Postdoctoral Research Associate — AI-Driven Automation for 2D Materials_
 - **Bombardier** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Bpinternational** - 2 role(s), latest 2026-12-12 - _Senior AI Delivery Engineer_
-- **Brightwheel** - 2 role(s), latest 2026-12-08 - _Principal AI Software Engineer, Platform_
+- **Boulevard** - 2 role(s), latest 2026-12-18 - _Staff Enterprise AI Systems Engineer_
+- **Calm.com** - 2 role(s), latest 2026-12-17 - _Director, Data Science_
 - **Calyxo** - 2 role(s), latest 2026-12-13 - _Data Scientist (Biostatistics) - Remote, USA_
 - **Campus** - 2 role(s), latest 2026-12-14 - _Medical Billing and Coding Teaching Assistant_
-- **Canadiansolar** - 2 role(s), 1 intern, latest 2026-12-09 - _Data Engineering Intern_
-- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
-- **Careerstrengo** - 2 role(s), latest 2026-12-14 - _Senior Cloud Engineer (Kubernetes)_
-- **CarMax** - 2 role(s), 2 intern, latest 2026-12-11 - _Software Engineer Intern - Pay Platform_
+- **Canonical** - 2 role(s), latest 2026-12-18 - _Engineering Manager - Developer Tools (Starcraft)_
+- **Careerstrengo** - 2 role(s), latest 2026-12-18 - _Senior Cloud Engineer (Kubernetes)_
+- **Charlottenc** - 2 role(s), latest 2026-12-15 - _Data Analytics Specialist_
 - **City of Greeley** - 2 role(s), 2 intern, latest 2026-12-14 - _AI Development and Testing Intern 2-3_
-- **ClearEdge** - 2 role(s), 2 intern, latest 2026-12-10 - _Software Engineer Intern - Artificial Intelligence/Machine Learning_
-- **Comfrt** - 2 role(s), latest 2026-12-08 - _Mobile App Manager_
 - **CoServ** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Engineer Intern_
 - **Cyberhaven** - 2 role(s), latest 2026-12-14 - _Staff Software Engineer (Cloud API)_
-- **Damen** - 2 role(s), 2 intern, latest 2026-12-11 - _Internship: AI Adoption_
-- **Datafold** - 2 role(s), latest 2026-12-11 - _Data Scientist - Migration Intelligence _
-- **Doma Technology LLC** - 2 role(s), latest 2026-12-09 - _Senior Platform Engineer_
-- **Empirical Security** - 2 role(s), latest 2026-12-12 - _Forward Deployed Data Scientist_
-- **Energy Solutions - USA** - 2 role(s), latest 2026-12-09 - _Workday Developer - Temporary (Hybrid - US)_
-- **EnergyHub** - 2 role(s), latest 2026-12-10 - _Director, AI Enablement_
-- **Epianeuro** - 2 role(s), latest 2026-12-10 - _Senior Data Scientist_
+- **Dallascityhall** - 2 role(s), latest 2026-12-19 - _Manager - GIS (Data Analytics & Business Intelligence [DBI] Dept., Unclassified Position) _
+- **Doma Technology LLC** - 2 role(s), latest 2026-12-18 - _Senior Data Analyst_
+- **EPRI** - 2 role(s), 2 intern, latest 2026-12-18 - _Energy Supply Student Internship: Data Analytics and Data Science Intern_
+- **Everai** - 2 role(s), latest 2026-12-18 - _LLM Engineer — Post-Training (Remote - Armenia)_
 - **Ewing Marion Kauffman Foundation** - 2 role(s), 2 intern, latest 2026-12-14 - _Data & AI Analyst Intern_
-- **Flex** - 2 role(s), 1 intern, latest 2026-12-07 - _Staff Data Scientist, New Verticals _
-- **Flipturn** - 2 role(s), latest 2026-12-08 - _Senior Software Engineer, Embedded_
-- **Geoprobe Systems** - 2 role(s), 2 intern, latest 2026-12-08 - _Software Development Intern_
-- **Glencorecorp** - 2 role(s), 1 intern, latest 2026-12-12 - _Working Student (40%) – ESG Reporting & Climate Data Analytics_
-- **Glia** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer, Sudo_
-- **Global Partners** - 2 role(s), 2 intern, latest 2026-12-14 - _Data Science Intern_
+- **Ffive** - 2 role(s), latest 2026-12-21 - _Senior Software Engineer - Ingress Controller_
+- **Fronius** - 2 role(s), latest 2026-12-21 - _Embedded C++ Software Engineer für sicherheitsrelevante Systeme (m/w/d)_
+- **Gea** - 2 role(s), latest 2026-12-17 - _CNC Programmer_
+- **Global** - 2 role(s), 2 intern, latest 2026-12-17 - _Data Science Intern_
+- **GoFasti** - 2 role(s), latest 2026-12-15 - _1206 - Mid AI Engineer_
 - **Gong.io** - 2 role(s), latest 2026-12-14 - _AI Enterprise Architect_
-- **Goto** - 2 role(s), latest 2026-12-15 - _Senior Privacy & AI Analyst_
+- **Granted** - 2 role(s), latest 2026-12-18 - _Head of Operations & AI_
 - **Graymatter Robotics** - 2 role(s), latest 2026-12-15 - _Forward Deployed Engineer_
-- **Guardsquare** - 2 role(s), latest 2026-12-07 - _Java R&D Software Engineer - Leuven_
-- **Hologic** - 2 role(s), 2 intern, latest 2026-12-11 - _Software Engineer Co-op_
-- **HRL Laboratories** - 2 role(s), 2 intern, latest 2026-12-08 - _GNC Embedded Software Engineer Intern Co-op_
-- **iFIT** - 2 role(s), latest 2026-12-14 - _Director, Data & Analytics_
-- **ITERRA** - 2 role(s), latest 2026-12-11 - _Cloud & Machine Learning, Engineer_
-- **JazzX AI** - 2 role(s), latest 2026-12-09 - _Associate – Mortgage AI_
-- **Kaida** - 2 role(s), latest 2026-12-11 - _Kaida_
-- **Kailera Therapeutics, Inc.** - 2 role(s), latest 2026-12-14 - _Associate Director, Statistical Programming _
-- **Kentucky Farm Bureau** - 2 role(s), 2 intern, latest 2026-12-08 - _Application Programmer Analyst Intern_
-- **Lilly** - 2 role(s), latest 2026-12-09 - _Executive Director - Clinical Research Scientist_
-- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
-- **Lowes Foods Grocery Stores** - 2 role(s), 2 intern, latest 2026-12-09 - _Data Analytics Intern - Merchandising - Trend Development_
-- **May Mobility** - 2 role(s), latest 2026-12-14 - _Lead ML Engineer - Mapping_
-- **MrBeast** - 2 role(s), latest 2026-12-11 - _Principal Software Engineer_
-- **Nc** - 2 role(s), latest 2026-12-15 - _Quality Assurance and Data Analyst_
-- **Nshe** - 2 role(s), latest 2026-12-09 - _Senior Cloud Engineer, Information Technology [R0150849]_
-- **Ntta** - 2 role(s), latest 2026-12-11 - _Data Analyst_
-- **Oportun** - 2 role(s), latest 2026-12-14 - _Sr. Data Analytics Engineer (R14153)_
-- **Propio** - 2 role(s), 2 intern, latest 2026-12-09 - _Software Engineering Intern_
-- **Protective** - 2 role(s), latest 2026-12-11 - _Associate Data Engineer - Obsidian_
-- **Recursion** - 2 role(s), latest 2026-12-14 - _Director, Translational Computational Biology_
-- **Redapt** - 2 role(s), 2 intern, latest 2026-12-09 - _Artificial Intelligence Intern - AI_
-- **Rockwoolgroup** - 2 role(s), latest 2026-12-10 - _AI Engineer_
-- **Rwazi** - 2 role(s), latest 2026-12-08 - _Forward Deployed Engineer_
-- **Sartorius** - 2 role(s), latest 2026-12-15 - _Software Test Engineer (x|w|m)_
-- **SirenOpt** - 2 role(s), latest 2026-12-10 - _Senior Machine Learning Engineer_
-- **Sixfold** - 2 role(s), latest 2026-12-11 - _Design Lead, AI Underwriter (P&C)_
-- **Smucker** - 2 role(s), latest 2026-12-08 - _Lead Developer, Glovia_
-- **Springboard** - 2 role(s), latest 2026-12-08 - _Data Analytics Subject Matter Expert_
+- **Harbor** - 2 role(s), latest 2026-12-21 - _Machine Learning Engineer _
+- **Harriscomputer** - 2 role(s), latest 2026-12-15 - _Senior Software Engineer, Applied AI_
+- **Henry Ford Health** - 2 role(s), 2 intern, latest 2026-12-21 - _College Intern Data Analytics_
+- **Imh** - 2 role(s), latest 2026-12-21 - _Software Engineer_
+- **IMVT Corporation** - 2 role(s), latest 2026-12-18 - _Senior Director, Clinical Research Scientist_
+- **InMobi ** - 2 role(s), latest 2026-12-17 - _AI Engineer_
+- **Investure** - 2 role(s), 2 intern, latest 2026-12-18 - _Software Engineer Intern_
+- **Jellyfish** - 2 role(s), latest 2026-12-17 - _Senior Platform Engineer_
+- **Keyfactor** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Development Intern - Analytics & AI_
+- **Lands' End** - 2 role(s), 2 intern, latest 2026-12-15 - _Master's Level Intern - Data Science & AI_
+- **Mattermost** - 2 role(s), latest 2026-12-18 - _Lead Site Reliability Engineer _
+- **Minnstate** - 2 role(s), latest 2026-12-21 - _Assistant Professor of Data Science or Statistics_
+- **Mobius** - 2 role(s), latest 2026-12-15 - _Insider Threat Data Scientist and Analyst_
+- **Moss** - 2 role(s), 1 intern, latest 2026-12-21 - _Senior Backend Engineer (f/m/d)_
+- **Nc** - 2 role(s), latest 2026-12-18 - _Software Engineer – EHRA_
+- **Ncontracts** - 2 role(s), latest 2026-12-18 - _Software Developer - L5_
+- **New Era Technology** - 2 role(s), latest 2026-12-15 - _DevSecOps Architect – Software Supply Chain Security   _
+- **Ngc** - 2 role(s), latest 2026-12-21 - _Principal / Sr. Principal Software Engineer_
+- **Olemiss** - 2 role(s), latest 2026-12-18 - _Senior Report Developer_
+- **Oscilar** - 2 role(s), latest 2026-12-18 - _Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)_
+- **RLI** - 2 role(s), 2 intern, latest 2026-12-16 - _Data Scientist Intern_
 - **STARKEY DE MÉXICO S.A. DE C.V.** - 2 role(s), 2 intern, latest 2026-12-14 - _Software Engineering Intern_
+- **Talkiatry** - 2 role(s), latest 2026-12-17 - _Software Engineer DOLCE_
 - **Tampa International Forest Products** - 2 role(s), 2 intern, latest 2026-12-14 - _AI & Business Systems Development Intern_
-- **The City of Fort Worth** - 2 role(s), latest 2026-12-10 - _Recreation Programmer_
+- **Teknor Apex Company** - 2 role(s), 2 intern, latest 2026-12-18 - _Analytics Engineer Co-op_
+- **Thehartford** - 2 role(s), latest 2026-12-18 - _Director, Early Career Programs, Technology, Data & AI_
 - **Thyssenkruppmaterialsna** - 2 role(s), latest 2026-12-14 - _Data Engineer I_
-- **University of Nevada, Reno** - 2 role(s), 1 intern, latest 2026-12-08 - _Computer Science Engineer Student Worker_
-- **UntilLabs** - 2 role(s), 2 intern, latest 2026-12-10 - _Robotics & Software Intern_
-- **Upenn** - 2 role(s), latest 2026-12-14 - _Data Analyst C_
-- **Walkerdunlop** - 2 role(s), latest 2026-12-08 - _Lead Data Engineer_
-- **Williams International** - 2 role(s), 2 intern, latest 2026-12-08 - _Full Stack Developer Intern_
+- **Tokio Marine North America Services** - 2 role(s), 2 intern, latest 2026-12-18 - _Software Engineer Intern - Application Development_
+- **University of Arkansas** - 2 role(s), 2 intern, latest 2026-12-15 - _Student Cloud Data Integration and Infrastructure Analytics Intern_
+- **University of Phoenix** - 2 role(s), 2 intern, latest 2026-12-17 - _Data Engineer Intern_
+- **Veterinary Emergency Group (VEG)** - 2 role(s), latest 2026-12-17 - _Manager, AI Enablement_
+- **Volexity** - 2 role(s), latest 2026-12-16 - _Infrastructure and Platform Engineer_
+- **Whisker** - 2 role(s), 2 intern, latest 2026-12-15 - _Machine Learning Engineer Intern_
 - **WSP** - 2 role(s), 2 intern, latest 2026-12-15 - _Data Science Intern_
-- **Acceldata** - 1 role(s), latest 2026-12-07 - _Senior Software Engineer - Data & Agentic AI_
-- **Ambarella** - 1 role(s), latest 2026-12-08 - _Senior Staff Engineer, Cloud Enterprise Services_
-- **Amfam** - 1 role(s), latest 2026-12-11 - _Associate Data & AI Governance Specialist_
-- **APPLICATIONS CLOSED** - 1 role(s), latest 2026-12-12 - _APPLICATIONS CLOSED_
-- **Aquia** - 1 role(s), latest 2026-12-10 - _Senior Data Engineer_
-- **Arrive** - 1 role(s), latest 2026-12-07 - _Senior Software Engineer (Backend-Focused)_
-- **Aspire Fiber** - 1 role(s), latest 2026-12-07 - _Aspire Fiber_
+- **aboutGolf** - 1 role(s), latest 2026-12-15 - _aboutGolf_
+- **Allica Bank** - 1 role(s), latest 2026-12-17 - _Lead Platform Engineer_
+- **Antunes** - 1 role(s), 1 intern, latest 2026-12-16 - _Firmware Engineering Intern_
 - **Assured** - 1 role(s), latest 2026-12-14 - _Staff Data Scientist_
-- **Athenago** - 1 role(s), latest 2026-12-10 - _Revenue Operations & AI Systems Lead_
-- **B. Braun Group** - 1 role(s), 1 intern, latest 2026-12-10 - _Software Engineering Intern_
-- **Bayesianhealth** - 1 role(s), 1 intern, latest 2026-12-09 - _Data Science Intern_
-- **Benchmark** - 1 role(s), latest 2026-12-13 - _Full Stack AI Engineer_
-- **Blueprint Technologies** - 1 role(s), latest 2026-12-10 - _Senior UX/CX Designer - AI Prototyping_
-- **Bynder** - 1 role(s), latest 2026-12-09 - _Software Engineering Manager_
-- **Cars** - 1 role(s), latest 2026-12-11 - _Principal Software Engineer_
-- **CDPHP** - 1 role(s), 1 intern, latest 2026-12-10 - _College Intern - AI Engineering_
-- **Censys** - 1 role(s), latest 2026-12-12 - _Senior Detection and Deception Engineer, Applied AI, Intelligence_
-- **Charlottenc** - 1 role(s), latest 2026-12-12 - _Software Developer Lead_
-- **Coalesce** - 1 role(s), latest 2026-12-09 - _Senior Software Engineer, Agent Infrastructure _
+- **ATSG** - 1 role(s), 1 intern, latest 2026-12-15 - _Enterprise Data Analytics Intern, ATG_
+- **Backbase** - 1 role(s), latest 2026-12-16 - _Senior Applied AI Engineer (Backend) _
+- **Barbaricum** - 1 role(s), latest 2026-12-16 - _Artificial Intelligence Cyber Lead - Tampa, FL_
+- **BAYADA Home Health Care** - 1 role(s), latest 2026-12-16 - _Home Care RN_
+- **Bci** - 1 role(s), latest 2026-12-17 - _Platform Engineer (DevSecOps)_
+- **Bestbuycanada** - 1 role(s), latest 2026-12-21 - _SDET 1_
+- **Betmgminc** - 1 role(s), latest 2026-12-15 - _Senior Machine Learning Ops Engineer_
+- **Black Duck Software, Inc.** - 1 role(s), latest 2026-12-17 - _Lead Software Quality Auditor_
+- **Bluestone Physician Services** - 1 role(s), latest 2026-12-16 - _Senior Healthcare Data Analyst_
+- **Brightli** - 1 role(s), latest 2026-12-17 - _Mobile Crisis Specialist (Weekdays 11:30PM - 8AM)_
+- **Brooksauto** - 1 role(s), latest 2026-12-21 - _Software Engineer (m/f/d)_
+- **Brown** - 1 role(s), latest 2026-12-15 - _Front-end Web Developer_
+- **Captify** - 1 role(s), latest 2026-12-21 - _Senior Full Stack Engineer - Verve for Advertisers (VFA) (contract)_
+- **Central California Alliance for Health** - 1 role(s), latest 2026-12-16 - _Web and Digital Media Developer (Temporary)_
+- **Climate Cabinet** - 1 role(s), latest 2026-12-18 - _Data Engineer_
+- **Clorox** - 1 role(s), 1 intern, latest 2026-12-16 - _Data Analytics Intern_
+- **Colliers** - 1 role(s), latest 2026-12-16 - _Business Intelligence Analyst_
 - **Conagrabrands** - 1 role(s), latest 2026-12-15 - _Associate Automation & AI Engineer_
-- **Corelab** - 1 role(s), latest 2026-12-11 - _CNC Programmer I_
-- **Cradlebio** - 1 role(s), latest 2026-12-09 - _Software Engineer in Machine Learning_
-- **Director Of Coders [doc.] - REMOTE (US/EU) - senior dev squa** - 1 role(s), latest 2026-12-08 - _Director Of Coders [doc.] - REMOTE (US/EU) - senior dev squad for web apps, MVPs, AI autom_
+- **Cow Dao** - 1 role(s), latest 2026-12-15 - _Junior Software/Data Engineer_
+- **Cube** - 1 role(s), latest 2026-12-15 - _Master Data Analyst_
+- **Dandelionhealth** - 1 role(s), latest 2026-12-18 - _Senior Clinical Informaticist, Research & AI_
+- **Databento** - 1 role(s), latest 2026-12-16 - _Lead Developer Advocate_
+- **Dr. Squatch** - 1 role(s), latest 2026-12-15 - _Fragrance Product Developer_
+- **Envita Solutions** - 1 role(s), 1 intern, latest 2026-12-18 - _Data Analyst Intern - Operations_
 - **Epicorsoftware** - 1 role(s), latest 2026-12-15 - _Principal Product Developer_
-- **EPRI** - 1 role(s), 1 intern, latest 2026-12-09 - _Energy Supply Student Internship: Data Analytics and Data Science Intern_
-- **Fermilab** - 1 role(s), latest 2026-12-10 - _SCIENTIFIC COMPUTING DEVELOPER_
-- **Flpoly** - 1 role(s), latest 2026-12-10 - _DevOps Engineer I or II_
-- **Fullsteam** - 1 role(s), latest 2026-12-11 - _Senior AI Engineer_
-- **Galileo** - 1 role(s), latest 2026-12-08 - _Business Developer H/F/X_
-- **Global** - 1 role(s), 1 intern, latest 2026-12-15 - _Data Science Intern_
-- **Global Development Incubator (GDI)** - 1 role(s), latest 2026-12-11 - _Global Development Incubator (GDI)_
-- **Goodwillaz** - 1 role(s), latest 2026-12-15 - _Software Engineer III_
+- **Ewe** - 1 role(s), latest 2026-12-18 - _Mitarbeiter Business Intelligence (w/d/m)_
+- **Fairlife** - 1 role(s), latest 2026-12-17 - _Software Developer_
+- **First Due** - 1 role(s), latest 2026-12-18 - _Senior Cloud & Infrastructure Security Engineer_
+- **Firstnational** - 1 role(s), latest 2026-12-21 - _Sr. Developer, Mainframe (COBOL, z/OS, CICS, JCL) Omaha or KC_
+- **Focused** - 1 role(s), 1 intern, latest 2026-12-16 - _Working Student - AI Enablement (f/m/d)_
+- **Freseniusglobal** - 1 role(s), latest 2026-12-21 - _Global Product Owner Salesforce Life Sciences Cloud (m/f/d)_
+- **Fullsteam** - 1 role(s), latest 2026-12-21 - _Technical Analyst – Web Development Lead_
+- **Globalhr** - 1 role(s), latest 2026-12-21 - _Software Quality Engineer onsite Woburn, MA_
 - **Guardify** - 1 role(s), 1 intern, latest 2026-12-14 - _Software Engineer Intern_
-- **Haier** - 1 role(s), latest 2026-12-11 - _Senior Software Application Engineer – Logistics_
 - **half radiation llc** - 1 role(s), latest 2026-12-14 - _half radiation llc_
-- **Havocai** - 1 role(s), latest 2026-12-14 - _Backend Software Team Lead _
-- **Hi James,** - 1 role(s), latest 2026-12-09 - _Hi James,_
-- **Hi there, I'm a Senior React Native & Full-Stack JS dev (6+** - 1 role(s), latest 2026-12-11 - _Hi there, I'm a Senior React Native & Full-Stack JS dev (6+ yrs; live fintech, chat, socia_
-- **Homevision** - 1 role(s), latest 2026-12-07 - _Data & Analytics Engineer_
-- **Hopscotch Primary Care** - 1 role(s), latest 2026-12-08 - _Director of Clinical Programming_
-- **IDT** - 1 role(s), 1 intern, latest 2026-12-08 - _AI Software Engineer Intern_
-- **Inmar** - 1 role(s), latest 2026-12-11 - _Engineer II, Software_
-- **Intactfc** - 1 role(s), latest 2026-12-08 - _Technology Manager, AI, Products & Architecture_
-- **Intelligent Technical Solutions** - 1 role(s), latest 2026-12-10 - _Senior Developer (Remote)_
-- **Intellistack** - 1 role(s), latest 2026-12-11 - _AI GTM Operations Specialist_
-- **iodyne** - 1 role(s), latest 2026-12-09 - _iodyne_
-- **Juvare** - 1 role(s), latest 2026-12-09 - _Senior DevOps Engineer – Cloud & Data Platforms_
+- **HiddenLayer** - 1 role(s), latest 2026-12-15 - _AI Red Teamer_
+- **Ico** - 1 role(s), latest 2026-12-21 - _Data and AI Adoption Lead_
+- **iFIT** - 1 role(s), latest 2026-12-14 - _Director, Data & Analytics_
+- **Incode Technologies** - 1 role(s), latest 2026-12-21 - _Machine Learning Data Analyst (Data Quality & Annotation)_
+- **Institute for Building Technology and Safety** - 1 role(s), 1 intern, latest 2026-12-14 - _AI Customer Contact Testing Intern_
 - **K18 Hair** - 1 role(s), latest 2026-12-14 - _Computational Biologist & Data Scientist - Postdoc (Temporary)_
-- **Kauffman** - 1 role(s), 1 intern, latest 2026-12-15 - _Data & AI Analyst Intern_
-- **Keyfactor** - 1 role(s), 1 intern, latest 2026-12-14 - _Software Development Intern, Analytics & AI_
-- **Komatsu** - 1 role(s), 1 intern, latest 2026-12-11 - _Data Science Intern_
-- **Landmark Credit Union** - 1 role(s), 1 intern, latest 2026-12-10 - _Data Analytics Intern_
-- **Lucas James Talent Partners** - 1 role(s), 1 intern, latest 2026-12-09 - _Data Science Intern_
-- **Lucia Protocol** - 1 role(s), latest 2026-12-10 - _Lucia Protocol_
-- **Magna** - 1 role(s), 1 intern, latest 2026-12-09 - _AI & Business Process Improvement Intern_
+- **Koch** - 1 role(s), 1 intern, latest 2026-12-16 - _Data Engineering Intern_
+- **Lexroom** - 1 role(s), latest 2026-12-21 - _Senior AI Engineer (Sofia)_
+- **Lumimeds** - 1 role(s), latest 2026-12-21 - _AI UGC Video Ads Creator_
 - **MANI** - 1 role(s), 1 intern, latest 2026-12-14 - _MANI_
 - **Medical Associates** - 1 role(s), 1 intern, latest 2026-12-14 - _IT AI Development Intern_
-- **Mercer Advisors** - 1 role(s), latest 2026-12-07 - _Senior Software Engineer_
-- **Minnstate** - 1 role(s), latest 2026-12-12 - _Artificial Intelligence (AI) and Digital Literacies Librarian - Full-time, Tenure Track, P_
-- **MLT Business Consulting** - 1 role(s), latest 2026-12-10 - _MLT Business Consulting_
-- **Mouser** - 1 role(s), 1 intern, latest 2026-12-10 - _Software Engineer Intern_
+- **Medical Associates Clinic & Health Plans** - 1 role(s), 1 intern, latest 2026-12-18 - _IT AI Development Intern_
+- **MillerKnoll** - 1 role(s), 1 intern, latest 2026-12-18 - _AI Solutions Engineering Intern_
+- **Multimatic** - 1 role(s), latest 2026-12-16 - _PLC/Robot Programmer_
+- **Nabancard** - 1 role(s), latest 2026-12-14 - _Senior AWS Cloud Engineer_
+- **Neural Earth** - 1 role(s), latest 2026-12-19 - _AI/ML Engineer II_
+- **Nightwing** - 1 role(s), 1 intern, latest 2026-12-16 - _Software Developer Co-op_
+- **Nightwing Intelligence Solutions** - 1 role(s), 1 intern, latest 2026-12-16 - _Software Developer Intern/Co-op_
+- **Ntta** - 1 role(s), latest 2026-12-15 - _Data Analyst_
 - **Octave** - 1 role(s), latest 2026-12-14 - _Sr. Engineer II - Fullstack, Wisematch_
-- **Olemiss** - 1 role(s), latest 2026-12-11 - _Senior Report Developer_
-- **PACCAR Technical Center** - 1 role(s), 1 intern, latest 2026-12-10 - _Vehicle Software and Diagnostics Engineer Intern_
-- **Panasonic Holdings** - 1 role(s), 1 intern, latest 2026-12-14 - _Data Analytics Intern_
-- **Post Holdings** - 1 role(s), 1 intern, latest 2026-12-09 - _SAP Programming/ABAP Intern_
+- **Oportun** - 1 role(s), latest 2026-12-14 - _Staff Machine Learning Scientist (R14406)_
+- **OppFi** - 1 role(s), latest 2026-12-17 - _Senior Security Engineer I, Cloud and Identity_
+- **Osean Labs K.K.** - 1 role(s), latest 2026-12-16 - _Osean Labs K.K._
+- **Pierrefabre** - 1 role(s), latest 2026-12-21 - _Data Analyst & Dataviz - Stage - H/F_
+- **Pivot Bio** - 1 role(s), latest 2026-12-18 - _Senior Applications Developer_
 - **Precision AQ** - 1 role(s), latest 2026-12-14 - _Senior Research Scientist, Evidence Synthesis_
 - **Precision Medicine Group** - 1 role(s), latest 2026-12-14 - _Senior Research Scientist, Evidence Synthesis_
-- **Premierinc** - 1 role(s), latest 2026-12-12 - _Vice President, Data Platform Engineering_
-- **Prysmiangroup** - 1 role(s), latest 2026-12-08 - _Manufacturing Data Analyst_
-- **Rebuy** - 1 role(s), latest 2026-12-11 - _Director, Revenue Operations and Business Intelligence_
-- **Replicant** - 1 role(s), latest 2026-12-09 - _Senior Site Reliability Engineer_
+- **Premierinc** - 1 role(s), latest 2026-12-15 - _Senior Site Reliability Engineer_
+- **Proceptbiorobotics** - 1 role(s), latest 2026-12-18 - _Clinical Specialist - Mobile, AL_
+- **RapidSOS** - 1 role(s), latest 2026-12-16 - _Senior Software Engineer, AI_
 - **Revieve** - 1 role(s), latest 2026-12-14 - _Revieve_
-- **SAIC** - 1 role(s), 1 intern, latest 2026-12-11 - _SOC AI Cybersecurity Intern_
-- **Securian Financial Group** - 1 role(s), 1 intern, latest 2026-12-08 - _Data Engineering Apprentice - Application Development_
-- **SEEKING WORK** - 1 role(s), latest 2026-12-09 - _SEEKING WORK_
-- **Sentradel** - 1 role(s), latest 2026-12-12 - _Computer Vision Engineer_
-- **Serendy** - 1 role(s), latest 2026-12-08 - _Serendy_
-- **Smithfieldfoods** - 1 role(s), latest 2026-12-11 - _Data Analyst_
-- **SmithRx** - 1 role(s), latest 2026-12-10 - _Senior Data Engineer_
-- **Snapfinance** - 1 role(s), latest 2026-12-15 - _Senior Software Engineer_
-- **Software Engineer — Remote — US Only — US Work Authorization** - 1 role(s), latest 2026-12-07 - _Software Engineer — Remote — US Only — US Work Authorization Required_
-- **Sphinx Defense builds software to solve complex national sec** - 1 role(s), latest 2026-12-07 - _Sphinx Defense builds software to solve complex national security problems for America and_
+- **RFA Engineering** - 1 role(s), 1 intern, latest 2026-12-15 - _Software Engineer Intern_
+- **Rollsroyce** - 1 role(s), latest 2026-12-16 - _Praktikant (m/w/d) Projektcontrolling & Commercial Management - Business Unit Mobile_
+- **SalesJack** - 1 role(s), latest 2026-12-16 - _SalesJack_
+- **Sandia National Laboratories** - 1 role(s), 1 intern, latest 2026-12-21 - _Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite_
+- **Savannah River National Laboratory** - 1 role(s), 1 intern, latest 2026-12-15 - _Undergraduate Software Developer Intern, ASPIRE_
+- **Sciensbuildingsolutions** - 1 role(s), latest 2026-12-16 - _Director of Data & Analytics_
+- **Scopely** - 1 role(s), latest 2026-12-15 - _Senior Game Software Engineer — MONOPOLY GO!_
+- **Setpoint Medical Corporation** - 1 role(s), 1 intern, latest 2026-12-19 - _Software/Firmware Engineering Co-op_
+- **Spectrum Brands** - 1 role(s), 1 intern, latest 2026-12-19 - _AI & Automation Development Intern_
 - **Sprinter Health** - 1 role(s), latest 2026-12-14 - _Mobile Medical Assistant - Kentucky_
-- **Stealth AI agents startup (Brazil)** - 1 role(s), latest 2026-12-10 - _Stealth AI agents startup (Brazil)_
+- **Stark** - 1 role(s), latest 2026-12-21 - _Senior Platform Engineer_
+- **Steelhead Technologies** - 1 role(s), 1 intern, latest 2026-12-17 - _Software Engineer Co-op_
 - **Stellar Health** - 1 role(s), latest 2026-12-14 - _Senior Software Engineer 2_
-- **Stjude** - 1 role(s), latest 2026-12-11 - _AI Scientific Computing Engineer_
-- **Sturdymemorial** - 1 role(s), latest 2026-12-10 - _Nursing Research Scientist - Per Diem - (MSN required)_
-- **SumerSports** - 1 role(s), latest 2026-12-11 - _SumerSports_
 - **Tahoe Therapeutics** - 1 role(s), 1 intern, latest 2026-12-15 - _Machine Learning Research Intern_
-- **Taskdesk** - 1 role(s), latest 2026-12-10 - _Taskdesk_
-- **The Princeton Review** - 1 role(s), latest 2026-12-07 - _AP Tutor, Computer Science_
-- **Turquoise** - 1 role(s), latest 2026-12-09 - _Turquoise_
-- **Unite Us** - 1 role(s), latest 2026-12-09 - _Staff Cloud Security Engineer _
-- **Vanguard** - 1 role(s), latest 2026-12-07 - _Data Scientist, Specialist_
-- **Veterinary Emergency Group (VEG)** - 1 role(s), latest 2026-12-09 - _Manager, AI Enablement_
-- **VITALL** - 1 role(s), 1 intern, latest 2026-12-10 - _Software QA Intern_
-- **Vizo Financial Corporate Credit Union** - 1 role(s), 1 intern, latest 2026-12-12 - _Software Development Intern_
-- **Volarisgroup** - 1 role(s), latest 2026-12-11 - _Ai Operations Specialist_
-- **Vwr** - 1 role(s), latest 2026-12-11 - _CDP System Developer (Customer Data Platform)_
+- **Taleo Social Sourcing** - 1 role(s), 1 intern, latest 2026-12-16 - _Software Development Intern_
+- **Unanet** - 1 role(s), 1 intern, latest 2026-12-18 - _AI Builder Intern_
+- **Valleychildrens** - 1 role(s), latest 2026-12-17 - _Manager CDI & Inpatient Coding_
 - **Wheel** - 1 role(s), latest 2026-12-14 - _Staff Software Engineer, AI-Native Systems_
-- **WITF** - 1 role(s), 1 intern, latest 2026-12-12 - _Data Analytics Intern_
-- **Xboxgaming** - 1 role(s), latest 2026-12-14 - _Principal Java Backend Developer_
-- **ZYAKU LLC** - 1 role(s), latest 2026-12-07 - _ZYAKU LLC_
 
-## 8-30 days ago (1084 companies)
+## 8-30 days ago (1124 companies)
 
-### SF Bay Area (269)
-- **Signalfire** - 48 role(s), latest 2026-11-17 - _Staff Full Stack Software Engineer - VC Backed Startups_
-- **Braze** - 46 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
-- **General Motors** - 41 role(s), 41 intern, latest 2026-12-04 - _Software Engineer Intern - Digital Product: Software Engineering_
+### SF Bay Area (286)
+- **Waymo** - 65 role(s), 40 intern, latest 2026-12-10 - _2027 Summer Intern, BS/MS, Machine Learning Engineer_
+- **ByteDance** - 51 role(s), 51 intern, latest 2026-12-08 - _Student Researcher Intern - Seed Model - Seed Responsible AI_
+- **General Motors** - 39 role(s), 39 intern, latest 2026-12-04 - _AI/ML Engineer Intern - Autonomous Vehicle: Simulation_
+- **Wayve** - 38 role(s), 2 intern, latest 2026-12-12 - _Staff / Senior Machine Learning Engineer, Reinforcement Learning_
+- **Braze** - 37 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
+- **Pinterest** - 34 role(s), 8 intern, latest 2026-12-08 - _Data Science Manager II, Search Quality & Intelligence_
 - **Astera Labs** - 33 role(s), 23 intern, latest 2026-12-05 - _Firmware Engineer_
-- **Micron Technology** - 32 role(s), 32 intern, latest 2026-11-29 - _AI Engineer Intern - SMAI TD AI Engineering Team_
-- **Mercor** - 31 role(s), 9 intern, latest 2026-12-05 - _Software Engineer, Enterprise Applied AI_
-- **Astranis** - 24 role(s), 15 intern, latest 2026-11-24 - _AI Enablement & Learning and Development Partner_
-- **Klaviyo** - 23 role(s), 6 intern, latest 2026-12-04 - _Engineering Manager, Amplify Engineering & AI Agents_
-- **Cisco** - 21 role(s), 21 intern, latest 2026-11-30 - _Software Engineer Intern, Embedded Systems II_
-- **Zipline ** - 21 role(s), 4 intern, latest 2026-11-28 - _AI Tooling Software Engineer - Data Platform, Autonomy_
-- **Sierra** - 20 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
-- **C3 AI** - 18 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
-- **Writer** - 17 role(s), latest 2026-12-04 - _AI transformation lead (Central)_
-- **Marvell** - 16 role(s), 16 intern, latest 2026-11-25 - _SRAM Software Engineer Intern_
-- **AMD** - 15 role(s), 15 intern, latest 2026-11-24 - _AI Model Optimization & Software Engineer Intern/Co-op_
-- **Nuro** - 15 role(s), latest 2026-11-30 - _Embedded Software Engineer_
+- **Crusoe** - 30 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
+- **DocuSign** - 26 role(s), 26 intern, latest 2026-12-12 - _Software Engineer Intern - Self-Service Directory Diagnostics_
+- **Lila Sciences** - 26 role(s), 4 intern, latest 2026-12-09 - _Associate Director/Director, Frontier and AI Product Counsel_
+- **Rivian** - 26 role(s), 26 intern, latest 2026-12-10 - _Engineering Intern Co-op - Machine Learning Hardware_
+- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
+- **Verkada** - 25 role(s), latest 2026-12-07 - _Backend Engineer - Connectivity_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Samsung** - 23 role(s), 23 intern, latest 2026-12-08 - _Power-Thermal Simulation Software Engineer Intern_
+- **Astranis** - 22 role(s), 15 intern, latest 2026-11-24 - _AI Enablement & Learning and Development Partner_
+- **Hewlett Packard Enterprise** - 22 role(s), 22 intern, latest 2026-12-10 - _Cloud Developer Intern_
+- **Roku** - 22 role(s), 3 intern, latest 2026-12-11 - _AI Engineering Internship Program (Summer 2027)_
+- **DigitalOcean** - 21 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
+- **Airwallex** - 20 role(s), latest 2026-12-09 - _Staff Data Scientist, Algorithm, Growth_
+- **Zipline ** - 20 role(s), 4 intern, latest 2026-11-28 - _AI Tooling Software Engineer - Data Platform, Autonomy_
+- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
+- **Rivian and Volkswagen Group Technologies** - 17 role(s), 17 intern, latest 2026-12-03 - _Embedded Systems Software Engineering Intern - January - August 2027_
+- **Xdof** - 17 role(s), latest 2026-12-07 - _Member of Technical Staff, Forward Deployed Engineer (FDE) _
+- **Baseten** - 16 role(s), latest 2026-12-11 - _Base Labs Research Scientist - RL Environments_
+- **Reliable Robotics** - 16 role(s), 5 intern, latest 2026-12-08 - _Simulation Software Engineer_
+- **Tri** - 16 role(s), 11 intern, latest 2026-12-11 - _Accelerated Science Intern, Machine Learning/Agentic AI_
+- **Brex** - 15 role(s), 2 intern, latest 2026-12-11 - _Data Scientist II, Applied ML_
 - **Strava** - 15 role(s), 11 intern, latest 2026-12-03 - _Senior Data Engineer_
-- **Thinkingmachines** - 15 role(s), latest 2026-12-04 - _Software Engineer, Sandboxing_
-- **Toyota Research Institute** - 15 role(s), 15 intern, latest 2026-12-01 - _Human-Centered AI Research Intern - Causal Reasoning Models_
-- **Twitch** - 15 role(s), 4 intern, latest 2026-12-04 - _Applied Scientist_
 - **Veeva** - 15 role(s), latest 2026-11-24 - _Associate Software Engineer - 2027 Start Dates_
-- **Applied Materials** - 14 role(s), 14 intern, latest 2026-11-28 - _Software Engineer Intern_
-- **Bedrock Robotics** - 14 role(s), 6 intern, latest 2026-12-02 - _Software Engineer, Fleet Platform_
-- **Cohere** - 13 role(s), latest 2026-11-17 - _Member of Technical Staff, Search_
-- **Intuitive** - 13 role(s), 8 intern, latest 2026-12-04 - _Software Engineer_
-- **Primeintellect** - 13 role(s), latest 2026-11-30 - _Member of Technical Staff - Sandbox Platform_
-- **Simspace Corporation** - 13 role(s), latest 2026-12-03 - _Hybrid Infrastructure Engineer_
-- **Rivian and Volkswagen Group Technologies** - 12 role(s), 12 intern, latest 2026-12-03 - _Embedded Systems Software Engineering Intern - January - August 2027_
-- **Trm Labs** - 12 role(s), latest 2026-12-02 - _Senior Software Engineer, Data Infrastructure (RDBMS) _
-- **Agility Robotics** - 11 role(s), latest 2026-12-01 - _AI Research Engineer III_
-- **Apple** - 11 role(s), 11 intern, latest 2026-12-01 - _SoC Machine Learning Software Engineer Intern_
-- **GlobalFoundries** - 11 role(s), 11 intern, latest 2026-11-20 - _Software Engineer Intern_
+- **Beaconai** - 14 role(s), latest 2026-12-12 - _Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)_
+- **Thinkingmachines** - 14 role(s), latest 2026-12-04 - _Software Engineer, Data Infrastructure_
+- **Toyota Research Institute** - 14 role(s), 14 intern, latest 2026-12-01 - _Robotics Intern - World Foundation Models_
+- **Fluidstack** - 13 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
+- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
+- **Primeintellect** - 12 role(s), latest 2026-11-30 - _Member of Technical Staff - Sandbox Platform_
+- **Apptronik** - 11 role(s), latest 2026-12-10 - _Research Engineer - Dexterous Sim-to-Real_
+- **Armadin** - 11 role(s), 3 intern, latest 2026-12-10 - _Senior Red Team Operator, AI/LLM_
 - **IXL Learning** - 11 role(s), 3 intern, latest 2026-11-25 - _Senior Site Reliability Engineer_
-- **OneTrust** - 11 role(s), latest 2026-12-03 - _AI Systems Engineer_
+- **Samsung Semiconductor** - 11 role(s), 11 intern, latest 2026-12-08 - _Systems Software Engineering Intern_
 - **Scale AI** - 11 role(s), 2 intern, latest 2026-12-01 - _Applied AI Engineer_
 - **Swarmaero** - 11 role(s), latest 2026-11-30 - _Software Engineer, Real-Time Generalist_
-- **Benchling** - 10 role(s), 3 intern, latest 2026-11-23 - _Software Engineer, CDC_
+- **Texas Instruments** - 11 role(s), 11 intern, latest 2026-12-10 - _Software Engineer Intern_
+- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
+- **Bedrock Robotics** - 10 role(s), 3 intern, latest 2026-12-02 - _Software Engineer, Fleet Platform_
 - **First Resonance** - 10 role(s), 3 intern, latest 2026-12-03 - _Forward Deployed Software Engineer (San Francisco)_
-- **Higgsfieldai** - 10 role(s), latest 2026-11-27 - _Backend Software Engineer, Trust & Safety (Anti-Fraud)_
+- **Hercules** - 10 role(s), latest 2026-12-11 - _Staff Software Engineer, Product_
 - **Maxinsights** - 10 role(s), 2 intern, latest 2026-11-21 - _Machine Learning Engineer Intern - Video Foundation Models & Agentic AI_
 - **Mirendil** - 10 role(s), latest 2026-11-29 - _Member of Technical Staff, Product Development_
-- **Together AI** - 10 role(s), 4 intern, latest 2026-11-30 - _Forward Deployed Engineer, Applied AI_
-- **Vercel** - 10 role(s), latest 2026-11-30 - _Security Software Engineer, Detection & Response_
-- **Aerovect** - 9 role(s), latest 2026-11-18 - _Staff Software Engineer, Localization_
-- **Deepgram** - 9 role(s), latest 2026-12-01 - _Senior Data Scientist, Audio_
-- **Docker** - 9 role(s), latest 2026-12-04 - _Senior Software Engineer, AI Gateway_
+- **Robert Bosch Venture Capital** - 10 role(s), 10 intern, latest 2026-12-07 - _Software Engineering Co-op_
+- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+- **C3 AI** - 9 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
 - **E2B** - 9 role(s), latest 2026-12-03 - _Software Engineer, Infrastructure_
-- **Faire** - 9 role(s), 1 intern, latest 2026-11-30 - _Senior Analytics Engineer - Retailer Growth_
-- **Figure** - 9 role(s), 6 intern, latest 2026-12-03 - _Developer Productivity Intern [Winter 2027]_
-- **Gallatin** - 9 role(s), latest 2026-11-20 - _Machine Learning Operations (MLOps) Engineer_
-- **Generalmotors** - 9 role(s), 9 intern, latest 2026-12-05 - _2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Ma_
-- **itD Tech** - 9 role(s), latest 2026-12-02 - _Data Analyst V (6347)_
-- **Matx** - 9 role(s), latest 2026-11-23 - _Software Engineer - Kernels_
-- **Parallel** - 9 role(s), latest 2026-12-04 - _GTM, AI-Native_
-- **Reflectionai** - 9 role(s), latest 2026-11-16 - _Member of Technical Staff - Safety_
+- **Espace** - 9 role(s), latest 2026-12-08 - _Core Software Engineer_
+- **Fictiv** - 9 role(s), latest 2026-12-09 - _AI Ops Engineer_
+- **Foundational%20Industries** - 9 role(s), latest 2026-12-11 - _Member of Technical Staff - Machine Learning Software Engineer_
+- **Higgsfieldai** - 9 role(s), latest 2026-11-27 - _Backend Software Engineer, Trust & Safety (Anti-Fraud)_
 - **Replit** - 9 role(s), 1 intern, latest 2026-12-02 - _Senior Software Engineer, Compute Platform_
+- **Samsung Research America Internship** - 9 role(s), 9 intern, latest 2026-12-10 - _2027 Spring/Summer Intern, Computer Vision_
+- **AMD** - 8 role(s), 8 intern, latest 2026-11-24 - _Applied Artificial Intelligence Engineering Intern - Hardware AI_
 - **Architect** - 8 role(s), latest 2026-11-30 - _Member of Technical Staff - Research Scientist_
-- **Arlo** - 8 role(s), latest 2026-11-21 - _Senior Developer - AI Developer Tools_
-- **Cadence Design Systems** - 8 role(s), 8 intern, latest 2026-11-23 - _Software Engineering Intern_
+- **Astera** - 8 role(s), latest 2026-12-11 - _Full-Stack Robotics & AI Engineer_
+- **Chime Financial, Inc** - 8 role(s), latest 2026-12-09 - _Director, Data Engineering_
+- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
+- **Coderabbit** - 8 role(s), 4 intern, latest 2026-12-07 - _Software Engineer - Enterprise Engineering_
 - **CoStar Group** - 8 role(s), 8 intern, latest 2026-12-04 - _Embedded Software Engineer Intern_
-- **Discord** - 8 role(s), latest 2026-12-01 - _Data Engineer_
-- **Headway** - 8 role(s), latest 2026-11-16 - _Senior Data Engineer_
-- **LinkedIn** - 8 role(s), 8 intern, latest 2026-11-20 - _Software Engineer Intern_
-- **Liquid Ai** - 8 role(s), latest 2026-12-06 - _Member of Technical Staff - Applied ML, Audio_
-- **Navan** - 8 role(s), latest 2026-11-25 - _AI Architect_
+- **Deepgram** - 8 role(s), latest 2026-12-01 - _Research Staff, LLMs_
+- **Gallatin** - 8 role(s), latest 2026-11-20 - _Senior Frontend Engineer _
 - **Netic** - 8 role(s), 3 intern, latest 2026-12-04 - _Software Engineer, Product_
+- **OneTrust** - 8 role(s), latest 2026-12-03 - _Manager, Cloud Ops_
 - **Pantograph** - 8 role(s), latest 2026-11-21 - _Member of Technical Staff, Robotics Software Engineer_
-- **Rivet** - 8 role(s), 1 intern, latest 2026-11-29 - _Senior Software Engineer, SLAM/VIO_
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
-- **Superhuman%20Platform%20Inc** - 8 role(s), latest 2026-12-04 - _Software Engineer, Full-Stack - Growth Platform_
 - **Tessera Labs** - 8 role(s), 2 intern, latest 2026-12-03 - _Forward-Deployed Engineer_
-- **Via** - 8 role(s), latest 2026-12-02 - _Director of AI Engineering, Internal Products_
-- **Box** - 7 role(s), latest 2026-12-04 - _Senior Incident Commander, Cloud Ops_
-- **Exiger** - 7 role(s), latest 2026-12-01 - _AI Product Builder _
-- **Hippocratic%20Ai** - 7 role(s), latest 2026-12-02 - _Senior Fullstack Engineer, Reinforced Learning_
+- **VIA** - 8 role(s), latest 2026-12-02 - _Senior Agentic Software Engineer_
+- **Cowboyspace** - 7 role(s), 1 intern, latest 2026-12-09 - _Software Engineer_
+- **Discord** - 7 role(s), latest 2026-12-01 - _Data Engineer_
+- **Docker** - 7 role(s), latest 2026-12-04 - _Senior Software Engineer, AI Gateway_
+- **Heartflow** - 7 role(s), 3 intern, latest 2026-12-07 - _Platform Engineering Intern (Summer 2027)_
 - **Ifm Us** - 7 role(s), latest 2026-12-04 - _Developer Relations Manager_
 - **Latitude AI** - 7 role(s), latest 2026-12-02 - _Operations Data Analyst II (Contractor)_
-- **Moloco** - 7 role(s), 4 intern, latest 2026-12-01 - _Machine Learning Engineer Intern (2027 Summer U.S.)   _
-- **Profound** - 7 role(s), latest 2026-12-02 - _Member of Technical Staff, Researcher/Economist_
-- **Radai** - 7 role(s), latest 2026-12-02 - _Senior Data Engineer_
-- **Shield** - 7 role(s), 7 intern, latest 2026-11-23 - _Embedded Firmware Intern_
-- **Triumph Arcade** - 7 role(s), latest 2026-11-25 - _Senior Software Engineer, Rips (Web)_
+- **Matx** - 7 role(s), latest 2026-11-23 - _Software Engineer - Kernels_
+- **Namespace** - 7 role(s), latest 2026-12-11 - _Infrastructure Software Engineer_
 - **Zip** - 7 role(s), latest 2026-11-24 - _Software Engineer, Frontend (All Levels)_
-- **1X** - 6 role(s), latest 2026-12-02 - _Senior DevOps Engineer _
 - **Alpha Design Ai Inc** - 6 role(s), latest 2026-12-01 - _Research Engineer, ML for EDA_
-- **Arena** - 6 role(s), latest 2026-12-01 - _Software Engineer - Full Stack_
 - **Autodesk** - 6 role(s), 5 intern, latest 2026-12-02 - _PhD Researcher Intern - Machine Learning for Construction_
+- **Box** - 6 role(s), latest 2026-12-04 - _Senior Incident Commander, Cloud Ops_
+- **Brigade Health** - 6 role(s), latest 2026-12-11 - _Geriatric Primary Care NP/PA (Mobile Practice)_
+- **Cadence Design Systems** - 6 role(s), 6 intern, latest 2026-11-23 - _AI / Agentic AI / GenAI Intern - IT_
+- **DiDi Labs** - 6 role(s), latest 2026-12-12 - _Machine Learning Engineer - Agentic AI_
+- **Exa** - 6 role(s), latest 2026-12-08 - _Research Engineer, Index Intelligence_
+- **Exiger** - 6 role(s), latest 2026-12-01 - _Forward Deployed Data Engineer_
 - **Fin** - 6 role(s), latest 2026-11-25 - _GTM Data Scientist_
-- **Five9** - 6 role(s), latest 2026-12-02 - _Manager, AI & Automation Solutions_
-- **Formenergy** - 6 role(s), latest 2026-12-03 - _Senior Data Analytics Engineer, Factory Software_
+- **GoFundMe** - 6 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern, Masters or PHD Summer 2027_
+- **Grow Therapy** - 6 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
+- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
 - **HeyGen** - 6 role(s), 2 intern, latest 2026-11-25 - _Agent Infrastructure Engineer_
-- **Hud** - 6 role(s), latest 2026-11-30 - _Research Engineer, Simulation_
-- **ICONIQ Capital** - 6 role(s), 6 intern, latest 2026-11-16 - _Data & Analytics Intern_
-- **Lightmatter** - 6 role(s), 5 intern, latest 2026-11-25 - _Data & AI Platform, Intern - Summer 2027_
-- **Nourish** - 6 role(s), latest 2026-12-03 - _Analytics Engineering Lead_
+- **Moloco** - 6 role(s), 4 intern, latest 2026-12-01 - _Machine Learning Engineer Intern (2027 Summer U.S.)   _
 - **Ntt Data Aivista** - 6 role(s), latest 2026-11-24 - _Member of Technical Staff - Applied Scientist I                                           _
+- **Profound** - 6 role(s), latest 2026-11-23 - _Member of Technical Staff, Researcher/Economist_
+- **Radai** - 6 role(s), latest 2026-12-02 - _Senior Data Engineer_
+- **Seagate Technology** - 6 role(s), 6 intern, latest 2026-12-11 - _Software and Data Analytics Development Intern, AFM_
+- **Socure** - 6 role(s), latest 2026-12-11 - _Staff Backend Engineer_
 - **Tensorwave** - 6 role(s), 2 intern, latest 2026-12-04 - _Full Stack Engineer_
-- **Unconventional, Inc.** - 6 role(s), latest 2026-12-04 - _AI Silicon, Analog CAD Engineer_
-- **Xona Space** - 6 role(s), 1 intern, latest 2026-11-30 - _Sr. Software Engineer - Build & Release_
-- **Akasa** - 5 role(s), latest 2026-12-05 - _Sr. Software Engineer, Backend_
-- **Anyscale** - 5 role(s), latest 2026-11-26 - _ Staff Software Engineer, Platform Infrastructure (Foundations)_
-- **AssemblyAI** - 5 role(s), latest 2026-12-01 - _Applied AI Engineer_
+- **6Sense** - 5 role(s), latest 2026-12-10 - _Sr. AI Engineer_
+- **Arena** - 5 role(s), latest 2026-12-01 - _Machine Learning Engineer_
+- **Asana** - 5 role(s), 1 intern, latest 2026-12-10 - _Senior Staff Engineer, AI_
 - **Astro Mechanica** - 5 role(s), 3 intern, latest 2026-12-02 - _Senior Ground Software Engineer_
-- **AXS** - 5 role(s), latest 2026-11-18 - _Lead Software Engineer - Fullstack _
+- **Attain** - 5 role(s), latest 2026-12-09 - _Director of Site Reliability Engineering, Consumer_
+- **Bosch Home Comfort** - 5 role(s), 5 intern, latest 2026-12-10 - _Multi-modal Sensing AI Research Intern_
+- **Cloudzero** - 5 role(s), latest 2026-12-07 - _Staff / Principal Software Engineer_
 - **Cognition** - 5 role(s), latest 2026-12-04 - _Research Engineer, Safety & Alignment_
-- **Disney** - 5 role(s), 5 intern, latest 2026-12-02 - _Product & Technology Software Engineering Intern_
-- **Elorian Ai Inc** - 5 role(s), latest 2026-11-18 - _Software Engineer - Core Platform_
-- **Kodiak** - 5 role(s), latest 2026-12-01 - _DevOps Engineer - Infrastructure_
-- **Lumentum** - 5 role(s), 3 intern, latest 2026-11-17 - _Internship - Data Science & Analytics_
-- **NetApp** - 5 role(s), 5 intern, latest 2026-11-14 - _Software Engineer Intern_
-- **OKX** - 5 role(s), latest 2026-11-19 - _Sr Software Engineer, Card_
+- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
+- **Nourish** - 5 role(s), latest 2026-12-03 - _Analytics Engineering Manager_
 - **Parspec** - 5 role(s), 3 intern, latest 2026-12-04 - _Applied AI Engineer Intern_
 - **SambaNova** - 5 role(s), 5 intern, latest 2026-11-25 - _AI Performance Engineer Intern_
 - **ServiceNow** - 5 role(s), 5 intern, latest 2026-11-20 - _Software Engineer Intern_
-- **SK hynix memory solutions America Inc.** - 5 role(s), 2 intern, latest 2026-12-03 - _Embedded Software Engineer Intern_
-- **Thumbtack** - 5 role(s), latest 2026-12-04 - _Senior Software Engineer, Developer Experience_
-- **Western Digital** - 5 role(s), 5 intern, latest 2026-11-18 - _Recording Electronics Data Analytics & Optimization Co-op_
-- **Abby Care** - 4 role(s), latest 2026-11-17 - _Applied AI, Tech Lead Manager_
+- **Taskrabbit** - 5 role(s), latest 2026-12-08 - _Senior Full Stack Engineer - AI Innovation_
+- **Together AI** - 5 role(s), latest 2026-11-30 - _Forward Deployed Engineer, Post-Training_
+- **Adyen** - 4 role(s), latest 2026-12-08 - _Machine Learning Engineering Manager, Credit & Underwriting_
 - **Airbyte** - 4 role(s), latest 2026-11-30 - _Senior Backend Engineer, Agent Infrastructure_
-- **Braintrust** - 4 role(s), latest 2026-11-25 - _Software Engineer, SDK_
+- **Archer** - 4 role(s), latest 2026-12-12 - _Senior AI Research Engineer_
+- **Braintrust** - 4 role(s), latest 2026-11-25 - _Software Engineer, Billing_
 - **Charge Robotics** - 4 role(s), latest 2026-12-02 - _Senior Robotics Software Engineer_
 - **David Ai** - 4 role(s), latest 2026-11-24 - _Research Engineer_
-- **Depthfirst** - 4 role(s), latest 2026-11-19 - _Senior Software Engineer, Corporate Security_
-- **Ema** - 4 role(s), 1 intern, latest 2026-11-18 - _Software Engineer, Full-Stack _
-- **Fieldguide** - 4 role(s), latest 2026-11-24 - _Business process, SOX Manager/Senior Manager and AI Specialist - Contractor_
-- **Granica** - 4 role(s), latest 2026-11-18 - _Research Scientist – Diffusion Models_
+- **Ensemblehp** - 4 role(s), latest 2026-12-09 - _Engineer, Software_
+- **Formenergy** - 4 role(s), latest 2026-12-03 - _Senior Data Analytics Engineer, Factory Software_
+- **Forward Networks** - 4 role(s), 4 intern, latest 2026-12-09 - _AI Engineering Intern_
+- **Highnote** - 4 role(s), latest 2026-12-08 - _Data Analyst _
+- **Imprint** - 4 role(s), latest 2026-12-11 - _Software BE Engineer - Payments & Messaging_
 - **Instead** - 4 role(s), 2 intern, latest 2026-11-24 - _Senior Director of Data Analytics & Business Systems_
-- **Litellm** - 4 role(s), latest 2026-11-20 - _Senior Backend Engineer_
-- **Motive** - 4 role(s), latest 2026-11-19 - _Data Analyst II_
-- **Mudflap** - 4 role(s), latest 2026-12-03 - _Senior Data Scientist, Product _
+- **Launch Potato** - 4 role(s), latest 2026-12-10 - _Senior Engineer, Backend_
 - **Netflix** - 4 role(s), 4 intern, latest 2026-12-01 - _Software Engineer Intern_
 - **Netskope** - 4 role(s), latest 2026-12-01 - _Cloud Systems Engineer_
-- **Nexxen** - 4 role(s), latest 2026-12-04 - _Senior Software Engineer - AdTech Bidding Platform / Traffic Shaping Specialist_
-- **Nooks** - 4 role(s), 2 intern, latest 2026-11-24 - _Software Engineer, Intern_
 - **Odewithanthropic** - 4 role(s), latest 2026-12-02 - _Member of Technical Staff (SF)_
-- **Pear Vc** - 4 role(s), latest 2026-11-17 - _AI Implementation Analyst (Construction Management) - Gryps_
-- **Physicalintelligence** - 4 role(s), latest 2026-11-16 - _ML Infra Engineer, Platform_
-- **Pinecone** - 4 role(s), latest 2026-11-19 - _Staff Developer Advocate _
-- **Plenful** - 4 role(s), latest 2026-11-19 - _Senior Full-Stack Engineer_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Overjet** - 4 role(s), latest 2026-12-10 - _Forward Deployed Engineer_
+- **Poesis** - 4 role(s), latest 2026-12-10 - _Head of AI_
 - **Render** - 4 role(s), latest 2026-11-25 - _Software Engineer, Network Infrastructure_
+- **Ricursive%20Intelligence** - 4 role(s), latest 2026-12-07 - _Member of Technical Staff - Design Verification _
 - **SambaNova Systems** - 4 role(s), 4 intern, latest 2026-11-25 - _Machine Learning Engineer Intern_
+- **Scout AI** - 4 role(s), 4 intern, latest 2026-12-08 - _AI Engineer Intern - Fury Team_
+- **Sfcompute** - 4 role(s), latest 2026-12-09 - _Network Software Engineer_
+- **Slash Financial** - 4 role(s), latest 2026-12-11 - _Software Engineer, Product_
 - **Solidigm** - 4 role(s), 4 intern, latest 2026-12-03 - _AI Software Engineer Intern_
 - **Speak** - 4 role(s), latest 2026-11-26 - _Software Engineer - Enterprise_
-- **Telnyx** - 4 role(s), latest 2026-11-20 - _Developer Advocate, Edge & IoT_
+- **Topsort** - 4 role(s), latest 2026-12-11 - _Senior AI Engineer_
 - **Veeva Systems** - 4 role(s), 4 intern, latest 2026-11-25 - _Software Engineer Intern_
+- **Amainc** - 3 role(s), latest 2026-12-08 - _Materials Research Engineer_
+- **Anyscale** - 3 role(s), latest 2026-11-26 - _Forward Deployed Engineer - AI/ML Platforms_
+- **Arc Institute** - 3 role(s), latest 2026-12-07 - _Machine Learning Research Scientist, Causal Inference & Discovery, Alzheimer's Disease Ini_
 - **Artificial Analysis** - 3 role(s), latest 2026-12-03 - _Artificial Analysis_
-- **Aureliussystems** - 3 role(s), latest 2026-11-16 - _Principal Robotic Software Engineer_
-- **Aviatrix** - 3 role(s), latest 2026-11-25 - _Staff Cloud Network Engineer_
 - **Baton** - 3 role(s), latest 2026-12-01 - _Baton_
 - **Beacon AI** - 3 role(s), latest 2026-12-01 - _Beacon AI_
 - **Cocodelivery** - 3 role(s), 1 intern, latest 2026-12-01 - _ML Engineer Internship_
-- **Column** - 3 role(s), latest 2026-11-17 - _Software Engineer_
 - **Coram Ai** - 3 role(s), latest 2026-11-24 - _Member of Technical Staff, Real Time Systems_
-- **Doss** - 3 role(s), latest 2026-11-16 - _Staff Frontend Engineer_
+- **Energy Solutions - USA** - 3 role(s), latest 2026-12-09 - _Software Engineer II (Hybrid - US)_
+- **Fieldguide** - 3 role(s), latest 2026-11-24 - _Business process, SOX Manager/Senior Manager and AI Specialist - Contractor_
 - **Formal** - 3 role(s), latest 2026-11-23 - _Software Engineer_
-- **Kikoff** - 3 role(s), latest 2026-11-16 - _Senior Data Scientist_
-- **Lightfield** - 3 role(s), latest 2026-11-18 - _Research Scientist (Staff+)_
+- **Hypercubic** - 3 role(s), 3 intern, latest 2026-12-09 - _Founding Software Engineer (Backend) - Intern_
+- **Lanteris Space** - 3 role(s), 3 intern, latest 2026-12-09 - _Quality Engineering Intern, AI Integration & Data Analytics_
+- **Lovable** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer, Enterprise_
 - **Middesk** - 3 role(s), latest 2026-12-01 - _Middesk_
-- **Odysseyml** - 3 role(s), latest 2026-12-01 - _Member of Technical Staff, Diffusion World Models & Robotics_
+- **Mudflap** - 3 role(s), latest 2026-12-03 - _Senior Data Scientist, Product _
+- **Oklo** - 3 role(s), latest 2026-12-09 - _Software Engineer II_
+- **Omnifold** - 3 role(s), latest 2026-12-09 - _Member of Technical Staff_
+- **Onoshealth** - 3 role(s), latest 2026-12-10 - _Lead Software Engineer (AI)_
 - **Outset Medical** - 3 role(s), latest 2026-12-02 - _Manager, Software Quality Engineering_
-- **Pacific Fusion** - 3 role(s), 3 intern, latest 2026-11-16 - _Summer 2027 HPC/DevOps Engineering Intern_
 - **Paramark** - 3 role(s), latest 2026-12-01 - _Paramark_
-- **Pebl** - 3 role(s), latest 2026-12-03 - _Senior Software Engineer_
+- **Periodic Labs** - 3 role(s), latest 2026-12-11 - _Research Scientist/Research Engineer, Midtraining_
 - **Pond AI** - 3 role(s), latest 2026-12-01 - _Pond AI_
-- **Renesas Electronics** - 3 role(s), 3 intern, latest 2026-11-20 - _Software Engineer Intern_
 - **Shepherd (Series B)** - 3 role(s), latest 2026-12-01 - _Shepherd (Series B)_
 - **Simile** - 3 role(s), latest 2026-12-01 - _Data Products - Member of Technical Staff_
+- **Standinsurance** - 3 role(s), 1 intern, latest 2026-12-07 - _Machine Learning Engineer (Physics AI)_
+- **Stuut Ai** - 3 role(s), latest 2026-12-09 - _Member of the Technical Staff — Applied AI, Fullstack_
 - **STV** - 3 role(s), 3 intern, latest 2026-12-07 - _Data Engineer Intern_
 - **Substack** - 3 role(s), latest 2026-12-02 - _Full Stack Software Engineer - Payments_
 - **SwingVision** - 3 role(s), 3 intern, latest 2026-12-01 - _SwingVision_
+- **Tamarindbio** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer / Technical Lead_
+- **TextNow, Inc.** - 3 role(s), latest 2026-12-11 - _Data Scientist_
 - **Thunder Compute (YC S24)** - 3 role(s), latest 2026-12-02 - _Thunder Compute (YC S24)_
 - **Titan Msp** - 3 role(s), latest 2026-11-23 - _Member of Technical Staff, Applied AI_
-- **Trener Robotics** - 3 role(s), latest 2026-11-19 - _Senior Cloud Infrastructure Engineer - Product_
-- **Tubi** - 3 role(s), latest 2026-12-03 - _Director Product, Discovery & AI_
-- **Valon** - 3 role(s), latest 2026-11-16 - _Senior Cloud Infrastructure Engineer_
-- **Virtahealth** - 3 role(s), latest 2026-11-20 - _Senior Software Engineer - Client Lifecycle_
-- **2K** - 2 role(s), latest 2026-11-18 - _Senior AI Tools Engineer_
-- **Ambrook** - 2 role(s), latest 2026-11-23 - _Software Engineer, Product_
+- **Universalagi** - 3 role(s), latest 2026-12-10 - _ML Engineer_
+- **Whop** - 3 role(s), latest 2026-12-07 - _Member of Technical Staff - Economic Intelligence_
+- **XPENG** - 3 role(s), 1 intern, latest 2026-12-11 - _Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL_
+- **Achira** - 2 role(s), latest 2026-12-07 - _Machine Learning Research Engineer (MLRE) — Data_
 - **Bank of Montreal** - 2 role(s), 2 intern, latest 2026-11-30 - _Software Engineer Co-op Intern_
-- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
 - **Brigit** - 2 role(s), latest 2026-12-04 - _Lead Data Scientist_
+- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
 - **Candidhealth** - 2 role(s), latest 2026-11-28 - _AI/ML Engineer_
-- **Cartesia** - 2 role(s), latest 2026-11-19 - _Research Engineer, Text Data_
 - **Chalk** - 2 role(s), latest 2026-11-23 - _Senior/Lead Developer Relations _
-- **Circle** - 2 role(s), latest 2026-11-26 - _Manager, Software Engineering, Platform Engineering_
-- **Corcept Therapeutics** - 2 role(s), latest 2026-11-19 - _Associate Director, AWS Cloud Engineering_
+- **Checkr** - 2 role(s), latest 2026-12-02 - _Senior AI Growth Lead_
 - **Cosmic Robotics** - 2 role(s), latest 2026-11-25 - _Senior Software Engineer - Calibration, Localization & Mapping_
-- **CrowdStrike** - 2 role(s), 2 intern, latest 2026-11-30 - _AI Research Intern - Launch_
 - **Doximity** - 2 role(s), latest 2026-12-02 - _Senior Software Engineer_
-- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
-- **Everops** - 2 role(s), latest 2026-11-17 - _Senior Infrastructure Engineer (Network Infrastructure)_
-- **Hyperbolic** - 2 role(s), latest 2026-11-23 - _Member of Technical Staff - Inference Infrastructure_
-- **Infinitus** - 2 role(s), latest 2026-11-19 - _Data Analyst_
-- **Insitro** - 2 role(s), latest 2026-11-25 - _Full Stack Software Engineer, Lab Platform (LIMS)_
+- **Endor Labs** - 2 role(s), latest 2026-12-10 - _Senior Platform Engineer - Infrastructure / MongoDB_
+- **Forward ** - 2 role(s), 2 intern, latest 2026-12-09 - _AI Engineering Intern_
+- **General Medicine** - 2 role(s), latest 2026-12-07 - _Full-stack Engineer (Boston)_
+- **Hatch** - 2 role(s), latest 2026-12-10 - _Forward Deployed Engineer_
+- **Haydenai** - 2 role(s), latest 2026-12-10 - _Engineering Manager, Cloud Infrastructure_
 - **Interdigital** - 2 role(s), 2 intern, latest 2026-11-24 - _PhD Research Intern - AI Lab_
-- **Kira Learning** - 2 role(s), 2 intern, latest 2026-11-18 - _Software Engineer Intern_
-- **Kleinerperkinsfellows** - 2 role(s), latest 2026-12-01 - _2027 Kleiner Perkins Engineering Fellow (SWE)_
+- **Ivo Inc** - 2 role(s), latest 2026-12-10 - _Senior AI Researcher_
+- **JazzX AI** - 2 role(s), latest 2026-12-09 - _Associate – Mortgage AI_
 - **Knit Health** - 2 role(s), latest 2026-12-01 - _AI Solutions Engineer _
 - **Komodo Health** - 2 role(s), latest 2026-12-03 - _Senior Data Platform Engineer_
-- **Lancedb** - 2 role(s), latest 2026-11-24 - _Senior Software Engineer_
-- **Lucidcomputing** - 2 role(s), latest 2026-12-04 - _Member of Technical Staff — Network Engineer (Software)_
+- **Lavendo** - 2 role(s), latest 2026-12-07 - _Solutions Architect, AI Infrastructure (SF/NYC, Hybrid)_
+- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
+- **Listenlabs** - 2 role(s), latest 2026-12-10 - _Member of Technical Staff, Application Security_
+- **Mercury** - 2 role(s), 2 intern, latest 2026-12-08 - _Software Engineer Intern_
 - **Momentus Space LLC** - 2 role(s), latest 2026-12-02 - _Flight Software Engineer _
-- **Multiplylabs** - 2 role(s), latest 2026-12-03 - _Senior Robotics Infrastructure Engineer_
 - **Navi** - 2 role(s), latest 2026-11-25 - _Forward Deployed Engineer, Commercial Aviation_
-- **NeuroSpark** - 2 role(s), 2 intern, latest 2026-11-16 - _AI Inference & Training Framework Engineer Intern_
+- **Neuralconcept** - 2 role(s), latest 2026-12-07 - _Senior CAE and AI Expert_
 - **Nimble Robotics** - 2 role(s), latest 2026-12-03 - _Senior Infrastructure Engineer_
-- **Numeral** - 2 role(s), latest 2026-11-30 - _Software Engineer, Growth_
-- **Opusclip** - 2 role(s), 1 intern, latest 2026-11-20 - _AI Research Intern_
+- **Pebl** - 2 role(s), latest 2026-12-03 - _Senior Staff Software Engineer - UI Architect_
+- **Philo Labs** - 2 role(s), 2 intern, latest 2026-12-08 - _Member of Technical Staff Intern_
 - **Rhombus Power, Inc.** - 2 role(s), latest 2026-11-20 - _Data Engineer, Palo Alto_
 - **Rodriguez Services** - 2 role(s), 2 intern, latest 2026-12-01 - _Software Engineer Intern_
 - **Rox Data Corp** - 2 role(s), latest 2026-11-25 - _Data Scientist, Growth_
 - **Sanity** - 2 role(s), latest 2026-11-25 - _AI & Innovation Lead, G&A_
+- **Sekai** - 2 role(s), latest 2026-12-08 - _Senior Machine Learning Engineer, Recommendation_
 - **SemiAnalysis** - 2 role(s), 2 intern, latest 2026-12-06 - _Data Engineer Intern_
 - **Span** - 2 role(s), latest 2026-11-30 - _Embedded Linux Software Engineer, XFRA_
 - **Stand Insurance** - 2 role(s), 2 intern, latest 2026-11-30 - _Applied Science Software Engineer Intern_
 - **Superdial** - 2 role(s), latest 2026-11-29 - _Forward Deployed Engineer (Multiple Levels)_
 - **Tensordyne** - 2 role(s), 2 intern, latest 2026-12-01 - _System Software / Embedded Intern_
+- **Tubi** - 2 role(s), latest 2026-12-03 - _Senior Software Engineer, Cobalt _
+- **Valkai** - 2 role(s), latest 2026-12-09 - _Member of Technical Staff - Generalist_
+- **XPENG Motors** - 2 role(s), 2 intern, latest 2026-12-07 - _Research Scientist Intern - Multiple Teams_
 - **Affitor** - 1 role(s), 1 intern, latest 2026-12-01 - _Affitor_
 - **Airapps** - 1 role(s), latest 2026-11-24 - _Backend Engineer - Typescript_
 - **Amperos** - 1 role(s), latest 2026-11-27 - _Head of AI Deployment_
-- **Anrok** - 1 role(s), latest 2026-12-03 - _Head of Security & AI Enablement_
-- **Ansa Biotechnologies** - 1 role(s), latest 2026-11-18 - _Lab Systems Software Engineer_
 - **Arcadia Science** - 1 role(s), latest 2026-11-24 - _Microscopy Machine Learning Scientist_
-- **Artafinance** - 1 role(s), latest 2026-11-20 - _Senior Platform Engineer_
-- **Atlas** - 1 role(s), latest 2026-11-18 - _Software Engineer _
-- **Biohub** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Research Scientist Intern_
-- **Brainbaselabs** - 1 role(s), latest 2026-11-17 - _Senior Member of Technical Staff_
-- **Brightmachines** - 1 role(s), latest 2026-12-03 - _Staff Software Engineer, Robotics - Smart Robotics_
+- **Astronomer** - 1 role(s), latest 2026-12-10 - _Software Engineer, AI Orchestration (OSS) - Bay Area_
+- **Autonomique** - 1 role(s), 1 intern, latest 2026-12-09 - _Robotics/Physical AI Manipulation Intern_
+- **Bland** - 1 role(s), latest 2026-12-11 - _Internal Platform Engineer_
+- **Brightmachines** - 1 role(s), latest 2026-12-03 - _Principal Robotics Software Engineer_
 - **Capcom** - 1 role(s), 1 intern, latest 2026-12-04 - _Data Science & Business Analytics Intern_
-- **Capella Space** - 1 role(s), latest 2026-11-20 - _Senior Flight Software Engineer_
 - **CARIAD** - 1 role(s), 1 intern, latest 2026-12-03 - _Data Engineer Intern_
-- **Cobot** - 1 role(s), latest 2026-12-04 - _Site Operations Lead, AI Data Collection_
-- **Comfy Org** - 1 role(s), latest 2026-11-19 - _Senior Software Engineer, Frontend_
-- **Creatoriq** - 1 role(s), latest 2026-11-20 - _MLOps / DevOps Engineer – AI Infrastructure_
+- **Clerk** - 1 role(s), latest 2026-12-11 - _Developer Success Engineer_
+- **Constellation** - 1 role(s), latest 2026-12-08 - _Research Scientist, Tasks & Evals_
+- **Consumer social app (stealth name)** - 1 role(s), latest 2026-12-11 - _Consumer social app (stealth name)_
+- **Convex Dev** - 1 role(s), latest 2026-12-09 - _Developer Experience Engineer_
+- **Darwin** - 1 role(s), latest 2026-12-13 - _Technical Staff (Backend)_
+- **DataSF (City & County of San Francisco)** - 1 role(s), latest 2026-12-08 - _DataSF (City & County of San Francisco)_
 - **DensityAI** - 1 role(s), latest 2026-11-24 - _Member of Technical Staff, Software_
+- **Ello** - 1 role(s), latest 2026-12-11 - _Software Engineer (Platform)_
 - **Eve** - 1 role(s), latest 2026-12-03 - _Forward Deployed Engineer_
-- **Forterra** - 1 role(s), 1 intern, latest 2026-11-16 - _Software Engineer Intern_
-- **Gravity** - 1 role(s), latest 2026-11-19 - _Senior Ads ML Engineer_
-- **Greptile** - 1 role(s), latest 2026-11-16 - _Founding Data Scientist_
-- **Hammerhead Ai** - 1 role(s), latest 2026-11-20 - _Data Scientist_
+- **F2 Ai** - 1 role(s), latest 2026-12-10 - _Staff AI Engineer_
+- **Flex** - 1 role(s), latest 2026-12-07 - _Staff Data Scientist, New Verticals _
 - **Higharc** - 1 role(s), latest 2026-12-01 - _Software Engineer Tech Lead, Structural_
 - **Inngest** - 1 role(s), latest 2026-11-30 - _Systems Engineer - Distributed Systems (Golang)_
+- **Interface** - 1 role(s), latest 2026-12-09 - _Forward Deployed Engineer_
 - **Kineticsystems** - 1 role(s), latest 2026-12-05 - _Clinical AI Research Fellowship_
-- **Koahlabs** - 1 role(s), latest 2026-11-18 - _Developer Growth_
-- **Linqapp** - 1 role(s), latest 2026-11-18 - _Forward Deployed Engineer_
+- **Kleinerperkinsfellows** - 1 role(s), latest 2026-12-01 - _2027 Kleiner Perkins Engineering Fellow (Physical AI)_
+- **Krea** - 1 role(s), latest 2026-12-09 - _AI Growth Specialist (BDR)_
+- **Lucidcomputing** - 1 role(s), latest 2026-12-04 - _Platform Engineering Lead_
+- **Machina** - 1 role(s), latest 2026-12-09 - _Machina_
 - **Mintlify** - 1 role(s), latest 2026-12-03 - _Senior Forward Deployed Engineer_
+- **MrBeast** - 1 role(s), latest 2026-12-11 - _Sr. Software Engineer, Data_
+- **Multifactor (YC F25)** - 1 role(s), latest 2026-12-10 - _Multifactor (YC F25)_
+- **Navi AI** - 1 role(s), latest 2026-12-11 - _Navi AI_
 - **Neudata** - 1 role(s), latest 2026-11-27 - _Founding AI GTM Lead_
-- **Newlantern** - 1 role(s), latest 2026-11-16 - _Infrastructure / Platform Engineer_
+- **Ollama** - 1 role(s), latest 2026-12-09 - _Software Engineer, Security_
+- **Orchard** - 1 role(s), latest 2026-12-07 - _Machine Learning Engineer_
 - **Pave** - 1 role(s), latest 2026-12-03 - _Senior Software Engineer, Fullstack, Compensation Planning_
 - **Pensa** - 1 role(s), latest 2026-12-01 - _Pensa_
 - **Perpetual Automata** - 1 role(s), latest 2026-12-01 - _Perpetual Automata_
-- **Petual** - 1 role(s), latest 2026-11-19 - _Software Engineer _
-- **Phylo** - 1 role(s), latest 2026-11-17 - _Member of Technical Staff - Forward Deployed Engineer_
 - **Pump Up** - 1 role(s), latest 2026-12-03 - _Pump Up_
 - **Quanta** - 1 role(s), latest 2026-12-02 - _Software Engineer (Implementation)_
 - **Quiet Computing** - 1 role(s), latest 2026-12-02 - _Quiet Computing_
+- **Rainfallhealth** - 1 role(s), latest 2026-12-11 - _Data Scientist_
+- **Ridgeline** - 1 role(s), latest 2026-12-09 - _Staff Software Engineer, Migrations Engineering_
 - **Robo OI** - 1 role(s), 1 intern, latest 2026-12-02 - _Robo OI_
+- **Sagecare** - 1 role(s), latest 2026-12-07 - _AI Launch Specialist_
 - **Scorecard** - 1 role(s), latest 2026-12-02 - _Scorecard_
 - **Sesame** - 1 role(s), latest 2026-11-24 - _Software Engineer, ML infrastructure_
+- **Skip** - 1 role(s), latest 2026-12-08 - _Firmware Engineer_
 - **Snapmagic** - 1 role(s), latest 2026-11-21 - _Software Lead_
 - **Sphere** - 1 role(s), latest 2026-11-30 - _Senior Full Stack Engineer_
 - **Stackone** - 1 role(s), latest 2026-11-23 - _Founding Forward Deployed Engineer (FDE)_
+- **Surveymonkey** - 1 role(s), latest 2026-12-11 - _Staff Data Scientist_
 - **Syntro** - 1 role(s), latest 2026-12-02 - _Founding Infrastructure Engineer_
-- **Toshiba America Electronic Components** - 1 role(s), 1 intern, latest 2026-11-24 - _Firmware Engineer Intern_
-- **Usekernel** - 1 role(s), latest 2026-11-19 - _Security Software Engineer_
-- **Valeriehealth** - 1 role(s), latest 2026-11-19 - _AI Operations Specialist_
+- **Tools for Humanity** - 1 role(s), latest 2026-12-09 - _Software Engineering Fellow_
+- **Unlearn** - 1 role(s), latest 2026-12-11 - _Senior ML Platform Engineer (Databricks)_
+- **Vapi** - 1 role(s), latest 2026-12-11 - _Machine Learning Engineer _
+- **Vasona / HiringCafe** - 1 role(s), latest 2026-12-09 - _Vasona / HiringCafe_
 - **Vaxcyte** - 1 role(s), latest 2026-12-02 - _Manager, Clinical Programming_
+- **Woven** - 1 role(s), 1 intern, latest 2026-12-08 - _Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion_
 - **Xona Space Systems** - 1 role(s), 1 intern, latest 2026-11-25 - _Software Engineer Intern - Engineering Productivity_
 
-### Seattle (49)
-- **General Motors** - 41 role(s), 41 intern, latest 2026-12-04 - _Software Engineer Intern - Digital Product: Software Engineering_
+### Seattle (46)
+- **Waymo** - 65 role(s), 40 intern, latest 2026-12-10 - _2027 Summer Intern, BS/MS, Machine Learning Engineer_
+- **ByteDance** - 51 role(s), 51 intern, latest 2026-12-08 - _Student Researcher Intern - Seed Model - Seed Responsible AI_
+- **General Motors** - 39 role(s), 39 intern, latest 2026-12-04 - _AI/ML Engineer Intern - Autonomous Vehicle: Simulation_
+- **Pinterest** - 34 role(s), 8 intern, latest 2026-12-08 - _Data Science Manager II, Search Quality & Intelligence_
+- **Crusoe** - 30 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
+- **DocuSign** - 26 role(s), 26 intern, latest 2026-12-12 - _Software Engineer Intern - Self-Service Directory Diagnostics_
+- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
+- **DigitalOcean** - 21 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
+- **Airwallex** - 20 role(s), latest 2026-12-09 - _Staff Data Scientist, Algorithm, Growth_
 - **Nintendo** - 20 role(s), 20 intern, latest 2026-11-23 - _Software Engineer Intern - Platform Security_
-- **Axon** - 19 role(s), 2 intern, latest 2026-12-02 - _CMM Programmer (Onsite)_
-- **Shield AI** - 17 role(s), 16 intern, latest 2026-11-23 - _Data Science Intern_
-- **Writer** - 17 role(s), latest 2026-12-04 - _AI transformation lead (Central)_
-- **Twitch** - 15 role(s), 4 intern, latest 2026-12-04 - _Applied Scientist_
-- **Cohere** - 13 role(s), latest 2026-11-17 - _Member of Technical Staff, Search_
+- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
+- **Baseten** - 16 role(s), latest 2026-12-11 - _Base Labs Research Scientist - RL Environments_
+- **Brex** - 15 role(s), 2 intern, latest 2026-12-11 - _Data Scientist II, Applied ML_
+- **Fluidstack** - 13 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
+- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
 - **LendingTree** - 10 role(s), latest 2026-12-04 - _Data Scientist, Insurance_
-- **Aerovect** - 9 role(s), latest 2026-11-18 - _Staff Software Engineer, Localization_
-- **Docker** - 9 role(s), latest 2026-12-04 - _Senior Software Engineer, AI Gateway_
-- **Echodyne Corp** - 9 role(s), latest 2026-11-23 - _Embedded Software Engineering Manager_
-- **itD Tech** - 9 role(s), latest 2026-12-02 - _Data Analyst V (6347)_
-- **Headway** - 8 role(s), latest 2026-11-16 - _Senior Data Engineer_
-- **Liquid Ai** - 8 role(s), latest 2026-12-06 - _Member of Technical Staff - Applied ML, Audio_
-- **Rivet** - 8 role(s), 1 intern, latest 2026-11-29 - _Senior Software Engineer, SLAM/VIO_
+- **Metropolis** - 10 role(s), latest 2026-12-10 - _Senior Software Engineer, AI Agentic Platform_
+- **Echodyne Corp** - 8 role(s), latest 2026-11-23 - _Embedded Software Engineering Manager_
+- **Jbtm** - 8 role(s), 1 intern, latest 2026-12-08 - _Software/Controls Engineering Intern_
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
-- **Superhuman%20Platform%20Inc** - 8 role(s), latest 2026-12-04 - _Software Engineer, Full-Stack - Growth Platform_
-- **Uipath** - 8 role(s), 3 intern, latest 2026-12-03 - _Senior Applied Scientist _
-- **Hippocratic%20Ai** - 7 role(s), latest 2026-12-02 - _Senior Fullstack Engineer, Reinforced Learning_
-- **Moloco** - 7 role(s), 4 intern, latest 2026-12-01 - _Machine Learning Engineer Intern (2027 Summer U.S.)   _
-- **Shield** - 7 role(s), 7 intern, latest 2026-11-23 - _Embedded Firmware Intern_
+- **Docker** - 7 role(s), latest 2026-12-04 - _Senior Software Engineer, AI Gateway_
+- **Uipath** - 7 role(s), 3 intern, latest 2026-12-03 - _Senior Applied Scientist _
+- **Grow Therapy** - 6 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
+- **Moloco** - 6 role(s), 4 intern, latest 2026-12-01 - _Machine Learning Engineer Intern (2027 Summer U.S.)   _
 - **Ntt Data Aivista** - 6 role(s), latest 2026-11-24 - _Member of Technical Staff - Applied Scientist I                                           _
 - **onX** - 6 role(s), latest 2026-11-24 - _Backend Engineer  III - Identity & Access Management_
-- **Philips** - 6 role(s), 6 intern, latest 2026-11-23 - _AI Engineer Intern - Enterprise AI & Workflow Automation_
+- **Socure** - 6 role(s), latest 2026-12-11 - _Staff Backend Engineer_
+- **ExtraHop** - 5 role(s), latest 2026-12-07 - _Principal Software Engineer_
 - **McKinstry** - 5 role(s), 5 intern, latest 2026-12-05 - _AI Software Development Intern_
+- **Philips** - 5 role(s), 5 intern, latest 2026-11-23 - _AI & Analytics Analyst Intern_
 - **ServiceNow** - 5 role(s), 5 intern, latest 2026-11-20 - _Software Engineer Intern_
 - **Armada** - 4 role(s), latest 2026-12-03 - _Field CTO, AI Factory_
-- **Braintrust** - 4 role(s), latest 2026-11-25 - _Software Engineer, SDK_
-- **Carnival Corporation** - 4 role(s), 4 intern, latest 2026-11-19 - _Data & AI Solutions Intern_
-- **Motive** - 4 role(s), latest 2026-11-19 - _Data Analyst II_
-- **Nexxen** - 4 role(s), latest 2026-12-04 - _Senior Software Engineer - AdTech Bidding Platform / Traffic Shaping Specialist_
-- **Nooks** - 4 role(s), 2 intern, latest 2026-11-24 - _Software Engineer, Intern_
-- **Plenful** - 4 role(s), latest 2026-11-19 - _Senior Full-Stack Engineer_
+- **Braintrust** - 4 role(s), latest 2026-11-25 - _Software Engineer, Billing_
 - **USAFacts** - 4 role(s), 4 intern, latest 2026-12-04 - _AI Product Intern_
-- **Virtahealth** - 3 role(s), latest 2026-11-20 - _Senior Software Engineer - Client Lifecycle_
-- **Amperity** - 2 role(s), 2 intern, latest 2026-11-19 - _Software Development Engineer Intern_
-- **CrowdStrike** - 2 role(s), 2 intern, latest 2026-11-30 - _AI Research Intern - Launch_
+- **Flexport** - 2 role(s), latest 2026-12-04 - _Software Engineer II, Autonomous Freight Technology_
 - **iSpot** - 2 role(s), latest 2026-11-22 - _Principal Research Data Scientist_
-- **Read Ai** - 2 role(s), latest 2026-11-18 - _Software Engineer - Fullstack_
-- **Runetech** - 2 role(s), latest 2026-11-30 - _Front End Engineer_
+- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
+- **Otter** - 2 role(s), latest 2026-12-09 - _Analytics Engineer_
 - **Silkline** - 2 role(s), latest 2026-12-02 - _Silkline_
-- **TerraPower** - 2 role(s), 2 intern, latest 2026-12-04 - _Digital Twin Developer Intern_
-- **Trase Systems** - 2 role(s), latest 2026-11-30 - _Staff DevOps Engineer, Platform Infrastructure_
 - **Applied Physics Laboratory University of Washington** - 1 role(s), latest 2026-12-01 - _Applied Physics Laboratory University of Washington_
 - **ARiA** - 1 role(s), latest 2026-12-03 - _ARiA_
+- **Orchard** - 1 role(s), latest 2026-12-07 - _Machine Learning Engineer_
+- **Rowan** - 1 role(s), latest 2026-12-08 - _Data Engineer, Operations Analytics_
 - **Sesame** - 1 role(s), latest 2026-11-24 - _Software Engineer, ML infrastructure_
-- **Usekernel** - 1 role(s), latest 2026-11-19 - _Security Software Engineer_
-- **UW Medicine IT Services** - 1 role(s), latest 2026-12-03 - _UW Medicine IT Services_
+- **United Imaging** - 1 role(s), 1 intern, latest 2026-12-13 - _AI Engineer Intern_
 - **XENOPS** - 1 role(s), latest 2026-12-03 - _XENOPS_
 
-### New York City (161)
-- **Signalfire** - 48 role(s), latest 2026-11-17 - _Staff Full Stack Software Engineer - VC Backed Startups_
-- **Braze** - 46 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
-- **Mercor** - 31 role(s), 9 intern, latest 2026-12-05 - _Software Engineer, Enterprise Applied AI_
-- **Sierra** - 20 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
-- **Twenty** - 20 role(s), latest 2026-11-19 - _Applied AI Engineer_
-- **Axon** - 19 role(s), 2 intern, latest 2026-12-02 - _CMM Programmer (Onsite)_
-- **C3 AI** - 18 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
-- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
-- **Writer** - 17 role(s), latest 2026-12-04 - _AI transformation lead (Central)_
-- **Addepar** - 16 role(s), 6 intern, latest 2026-12-01 - _AI Engineer - AI Platform_
-- **Thinkingmachines** - 15 role(s), latest 2026-12-04 - _Software Engineer, Sandboxing_
+### New York City (166)
+- **Waymo** - 65 role(s), 40 intern, latest 2026-12-10 - _2027 Summer Intern, BS/MS, Machine Learning Engineer_
+- **ByteDance** - 51 role(s), 51 intern, latest 2026-12-08 - _Student Researcher Intern - Seed Model - Seed Responsible AI_
+- **Braze** - 37 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
+- **Pinterest** - 34 role(s), 8 intern, latest 2026-12-08 - _Data Science Manager II, Search Quality & Intelligence_
+- **Crusoe** - 30 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
+- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Roku** - 22 role(s), 3 intern, latest 2026-12-11 - _AI Engineering Internship Program (Summer 2027)_
+- **The New York Times** - 22 role(s), 17 intern, latest 2026-12-07 - _Lead Front-End Engineer_
+- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
+- **LinkedIn Job Wrapping** - 18 role(s), latest 2026-12-08 - _AI applied Engineer_
+- **Baseten** - 16 role(s), latest 2026-12-11 - _Base Labs Research Scientist - RL Environments_
+- **Brex** - 15 role(s), 2 intern, latest 2026-12-11 - _Data Scientist II, Applied ML_
 - **Veeva** - 15 role(s), latest 2026-11-24 - _Associate Software Engineer - 2027 Start Dates_
-- **Bedrock Robotics** - 14 role(s), 6 intern, latest 2026-12-02 - _Software Engineer, Fleet Platform_
-- **Cohere** - 13 role(s), latest 2026-11-17 - _Member of Technical Staff, Search_
-- **Primeintellect** - 13 role(s), latest 2026-11-30 - _Member of Technical Staff - Sandbox Platform_
-- **Duolingo** - 12 role(s), 8 intern, latest 2026-11-25 - _AI Research Engineer, New PhD Graduate _
-- **Oscar Health** - 12 role(s), 2 intern, latest 2026-11-23 - _Director, Analytics Engineering_
-- **GlobalFoundries** - 11 role(s), 11 intern, latest 2026-11-20 - _Software Engineer Intern_
+- **Addepar** - 14 role(s), 6 intern, latest 2026-12-01 - _AI Engineer - AI Platform_
+- **Thinkingmachines** - 14 role(s), latest 2026-12-04 - _Software Engineer, Data Infrastructure_
+- **Fluidstack** - 13 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
+- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
+- **DRW ** - 12 role(s), 1 intern, latest 2026-12-09 - _AI Inference Platform Engineer_
+- **Primeintellect** - 12 role(s), latest 2026-11-30 - _Member of Technical Staff - Sandbox Platform_
+- **Oscar Health** - 11 role(s), 2 intern, latest 2026-11-23 - _Director, Data Science - Personalization_
 - **Point72 ** - 11 role(s), 8 intern, latest 2026-11-24 - _2027 Summer Internship - MS/PhD Data Scientist, Proprietary Research_
 - **Scale AI** - 11 role(s), 2 intern, latest 2026-12-01 - _Applied AI Engineer_
-- **BETA Technologies** - 10 role(s), latest 2026-11-23 - _AI / ML Engineer, Advanced Concepts_
-- **Vercel** - 10 role(s), latest 2026-11-30 - _Security Software Engineer, Detection & Response_
-- **Aerovect** - 9 role(s), latest 2026-11-18 - _Staff Software Engineer, Localization_
-- **Deepgram** - 9 role(s), latest 2026-12-01 - _Senior Data Scientist, Audio_
-- **Gallatin** - 9 role(s), latest 2026-11-20 - _Machine Learning Operations (MLOps) Engineer_
-- **Legora** - 9 role(s), latest 2026-11-23 - _Software Engineer - Platform Team _
-- **Parallel** - 9 role(s), latest 2026-12-04 - _GTM, AI-Native_
-- **Reflectionai** - 9 role(s), latest 2026-11-16 - _Member of Technical Staff - Safety_
-- **Discord** - 8 role(s), latest 2026-12-01 - _Data Engineer_
-- **Headway** - 8 role(s), latest 2026-11-16 - _Senior Data Engineer_
-- **Hopper** - 8 role(s), latest 2026-11-19 - _Senior Data Scientist- Travel Tech _
-- **Liquid Ai** - 8 role(s), latest 2026-12-06 - _Member of Technical Staff - Applied ML, Audio_
-- **Navan** - 8 role(s), latest 2026-11-25 - _AI Architect_
+- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
+- **Bedrock Robotics** - 10 role(s), 3 intern, latest 2026-12-02 - _Software Engineer, Fleet Platform_
+- **Metropolis** - 10 role(s), latest 2026-12-10 - _Senior Software Engineer, AI Agentic Platform_
+- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+- **C3 AI** - 9 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
+- **Hudson River Trading** - 9 role(s), 4 intern, latest 2026-12-10 - _AI Research Engineer_
+- **BETA Technologies** - 8 role(s), 1 intern, latest 2026-11-23 - _AI / ML Engineer, Advanced Concepts_
+- **Chime Financial, Inc** - 8 role(s), latest 2026-12-09 - _Director, Data Engineering_
+- **Deepgram** - 8 role(s), latest 2026-12-01 - _Research Staff, LLMs_
+- **Gallatin** - 8 role(s), latest 2026-11-20 - _Senior Frontend Engineer _
 - **Netic** - 8 role(s), 3 intern, latest 2026-12-04 - _Software Engineer, Product_
-- **PathAI** - 8 role(s), 1 intern, latest 2026-11-24 - _Senior DevOps Engineer_
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
-- **Superhuman%20Platform%20Inc** - 8 role(s), latest 2026-12-04 - _Software Engineer, Full-Stack - Growth Platform_
+- **Tabs** - 8 role(s), latest 2026-12-08 - _Senior Software Engineer_
 - **Tessera Labs** - 8 role(s), 2 intern, latest 2026-12-03 - _Forward-Deployed Engineer_
-- **Via** - 8 role(s), latest 2026-12-02 - _Director of AI Engineering, Internal Products_
-- **Exiger** - 7 role(s), latest 2026-12-01 - _AI Product Builder _
-- **Profound** - 7 role(s), latest 2026-12-02 - _Member of Technical Staff, Researcher/Economist_
-- **Schonfeld ** - 7 role(s), 4 intern, latest 2026-12-01 - _Senior Data Platform Engineer_
+- **VIA** - 8 role(s), latest 2026-12-02 - _Senior Agentic Software Engineer_
+- **Discord** - 7 role(s), latest 2026-12-01 - _Data Engineer_
+- **Namespace** - 7 role(s), latest 2026-12-11 - _Infrastructure Software Engineer_
+- **PathAI** - 7 role(s), 1 intern, latest 2026-11-24 - _Senior DevOps Engineer_
+- **Tapestry** - 7 role(s), 3 intern, latest 2026-12-02 - _Sr. Manager, Software Engineering - Infrastructure_
 - **Autodesk** - 6 role(s), 5 intern, latest 2026-12-02 - _PhD Researcher Intern - Machine Learning for Construction_
-- **Distributed Spectrum** - 6 role(s), latest 2026-11-18 - _Technical Lead, Backend Systems_
+- **Exiger** - 6 role(s), latest 2026-12-01 - _Forward Deployed Data Engineer_
 - **Fin** - 6 role(s), latest 2026-11-25 - _GTM Data Scientist_
-- **ICONIQ Capital** - 6 role(s), 6 intern, latest 2026-11-16 - _Data & Analytics Intern_
-- **Judi Health** - 6 role(s), 3 intern, latest 2026-11-17 - _AI Solutions Intern_
-- **Lazard** - 6 role(s), 6 intern, latest 2026-12-03 - _Software Engineer Intern - AI & Data Team_
-- **Megazone** - 6 role(s), latest 2026-12-03 - _Full Stack Engineer_
+- **Grow Therapy** - 6 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
+- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
+- **Legora** - 6 role(s), latest 2026-11-23 - _Staff Software Engineer - Platform Org _
 - **Minerva** - 6 role(s), latest 2026-11-24 - _Forward Deployed Engineer_
-- **Nebius** - 6 role(s), 1 intern, latest 2026-12-02 - _Manager, ML Solutions Architecture - Token Factory_
-- **Nourish** - 6 role(s), latest 2026-12-03 - _Analytics Engineering Lead_
-- **Starrcompanies** - 6 role(s), latest 2026-12-02 - _Senior IT Auditor - AI & Technology_
-- **Tapestry** - 6 role(s), 2 intern, latest 2026-12-02 - _Sr. Manager, Software Engineering - Infrastructure_
-- **Akasa** - 5 role(s), latest 2026-12-05 - _Sr. Software Engineer, Backend_
-- **AssemblyAI** - 5 role(s), latest 2026-12-01 - _Applied AI Engineer_
+- **Nebius** - 6 role(s), 1 intern, latest 2026-12-02 - _Principal Manager, ML Solutions Architecture - Token Factory_
+- **Profound** - 6 role(s), latest 2026-11-23 - _Member of Technical Staff, Researcher/Economist_
+- **Socure** - 6 role(s), latest 2026-12-11 - _Staff Backend Engineer_
+- **Attentive** - 5 role(s), latest 2026-12-09 - _Senior Site Reliability Engineer_
 - **Cognition** - 5 role(s), latest 2026-12-04 - _Research Engineer, Safety & Alignment_
-- **Disney** - 5 role(s), 5 intern, latest 2026-12-02 - _Product & Technology Software Engineering Intern_
-- **Kaizenlabs** - 5 role(s), latest 2026-12-02 - _Software Engineer, Cleared (TS/SCI)_
-- **Prove** - 5 role(s), latest 2026-12-04 - _Lead Data Engineer_
+- **Godirect** - 5 role(s), latest 2026-12-08 - _Software Engineering Opportunities_
+- **IMC** - 5 role(s), 1 intern, latest 2026-12-07 - _2027 Launchpad Software Engineer Program_
+- **Nourish** - 5 role(s), latest 2026-12-03 - _Analytics Engineering Manager_
+- **Rain Technologies** - 5 role(s), latest 2026-12-09 - _Senior Backend Engineer_
+- **Sailorhealth** - 5 role(s), latest 2026-12-07 - _Founding Data & Analytics Engineer (NYC)_
 - **Starbridge** - 5 role(s), latest 2026-12-01 - _Senior Security & Infrastructure Engineer_
-- **Braintrust** - 4 role(s), latest 2026-11-25 - _Software Engineer, SDK_
-- **Citizen** - 4 role(s), latest 2026-11-19 - _Senior iOS Engineer_
+- **Taskrabbit** - 5 role(s), latest 2026-12-08 - _Senior Full Stack Engineer - AI Innovation_
+- **Braintrust** - 4 role(s), latest 2026-11-25 - _Software Engineer, Billing_
+- **CME Group** - 4 role(s), 4 intern, latest 2026-12-11 - _Quantitative Data & AI Analytics Intern_
 - **David Ai** - 4 role(s), latest 2026-11-24 - _Research Engineer_
-- **Depthfirst** - 4 role(s), latest 2026-11-19 - _Senior Software Engineer, Corporate Security_
-- **Gorbel** - 4 role(s), 3 intern, latest 2026-12-03 - _ERP Programmer Analyst_
-- **Jane Street** - 4 role(s), latest 2026-11-30 - _Dean of Students, Academy of Math and Programming (AMP)_
+- **Gorbel** - 4 role(s), 3 intern, latest 2026-12-02 - _ERP Programmer Analyst_
+- **Imprint** - 4 role(s), latest 2026-12-11 - _Software BE Engineer - Payments & Messaging_
+- **Maybern** - 4 role(s), latest 2026-12-08 - _Senior Software Engineer _
+- **Megazone** - 4 role(s), latest 2026-12-03 - _Full Stack Engineer_
 - **Netflix** - 4 role(s), 4 intern, latest 2026-12-01 - _Software Engineer Intern_
-- **Nexxen** - 4 role(s), latest 2026-12-04 - _Senior Software Engineer - AdTech Bidding Platform / Traffic Shaping Specialist_
 - **Odewithanthropic** - 4 role(s), latest 2026-12-02 - _Member of Technical Staff (SF)_
-- **Pear Vc** - 4 role(s), latest 2026-11-17 - _AI Implementation Analyst (Construction Management) - Gryps_
-- **Pinecone** - 4 role(s), latest 2026-11-19 - _Staff Developer Advocate _
-- **Plenful** - 4 role(s), latest 2026-11-19 - _Senior Full-Stack Engineer_
-- **Podium Automation** - 4 role(s), 3 intern, latest 2026-12-03 - _Senior Software Engineer_
+- **Placer.ai** - 4 role(s), latest 2026-12-01 - _Senior Backend Engineer - Data_
+- **Poesis** - 4 role(s), latest 2026-12-10 - _Head of AI_
+- **Pointone** - 4 role(s), latest 2026-12-07 - _Software Engineer_
 - **Prior Labs** - 4 role(s), 1 intern, latest 2026-12-02 - _Infrastructure Engineer, GPU Clusters_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Protege** - 4 role(s), latest 2026-11-24 - _Forward Deployed Engineer, Healthcare_
+- **Revin** - 4 role(s), latest 2026-12-07 - _Forward Deployed Engineer_
+- **Schrödinger** - 4 role(s), latest 2026-12-11 - _Materials Science Machine Learning Scientist_
 - **Seven Research** - 4 role(s), 2 intern, latest 2026-12-05 - _Machine Learning Engineer_
-- **Vestwell** - 4 role(s), latest 2026-11-25 - _Associate, Software Engineer_
-- **Agentio** - 3 role(s), latest 2026-12-02 - _Founding Research Engineer, Applied AI_
+- **Slash Financial** - 4 role(s), latest 2026-12-11 - _Software Engineer, Product_
+- **Baba** - 3 role(s), latest 2026-12-07 - _Software Engineer_
 - **Backed by Sequoia Capital, Peregrine is the operational AI p** - 3 role(s), latest 2026-12-01 - _Backed by Sequoia Capital, Peregrine is the operational AI platform powering decision maki_
 - **Blacksmith** - 3 role(s), 3 intern, latest 2026-11-30 - _Software Engineering Intern_
-- **Gamechanger** - 3 role(s), latest 2026-12-04 - _Principal Software Engineer_
-- **Garner Health** - 3 role(s), latest 2026-11-18 - _Senior Staff Site Reliability Engineer_
-- **MEMX** - 3 role(s), 2 intern, latest 2026-11-25 - _Software Engineer, Core Software Engineering (2PM - 10PM)_
-- **Method** - 3 role(s), latest 2026-12-02 - _Forward Deployed Engineer_
+- **Creditgenie** - 3 role(s), latest 2026-12-09 - _Senior Software Engineer, Trust Platform_
+- **Energy Solutions - USA** - 3 role(s), latest 2026-12-09 - _Software Engineer II (Hybrid - US)_
+- **Lovable** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer, Enterprise_
 - **Middesk** - 3 role(s), latest 2026-12-01 - _Middesk_
-- **PDT Partners** - 3 role(s), 1 intern, latest 2026-11-30 - _Applied ML Scientist _
+- **Newtonx** - 3 role(s), latest 2026-12-09 - _Senior DevOps Engineer_
+- **Oklo** - 3 role(s), latest 2026-12-09 - _Software Engineer II_
+- **Podium Automation** - 3 role(s), 2 intern, latest 2026-12-03 - _Senior Software Engineer_
 - **Shepherd (Series B)** - 3 role(s), latest 2026-12-01 - _Shepherd (Series B)_
 - **Simile** - 3 role(s), latest 2026-12-01 - _Data Products - Member of Technical Staff_
+- **Squarespace** - 3 role(s), latest 2026-12-10 - _Senior Manager, Data Science and Machine Learning_
+- **Stuut Ai** - 3 role(s), latest 2026-12-09 - _Member of the Technical Staff — Applied AI, Fullstack_
 - **Substack** - 3 role(s), latest 2026-12-02 - _Full Stack Software Engineer - Payments_
+- **The Clearing House** - 3 role(s), 3 intern, latest 2026-12-11 - _Data & AI Intern_
 - **Titan Msp** - 3 role(s), latest 2026-11-23 - _Member of Technical Staff, Applied AI_
-- **Triple Whale** - 3 role(s), latest 2026-12-04 - _AI Growth Strategist_
-- **Valon** - 3 role(s), latest 2026-11-16 - _Senior Cloud Infrastructure Engineer_
-- **Virtahealth** - 3 role(s), latest 2026-11-20 - _Senior Software Engineer - Client Lifecycle_
+- **Vestwell** - 3 role(s), latest 2026-11-25 - _Senior Software Engineer_
+- **Absci** - 2 role(s), 2 intern, latest 2026-12-08 - _AI Research Intern - Antibody Design_
+- **Achira** - 2 role(s), latest 2026-12-07 - _Machine Learning Research Engineer (MLRE) — Data_
 - **Alexander Group** - 2 role(s), 2 intern, latest 2026-12-03 - _Associate Commercial Data Scientist Intern_
-- **Ambrook** - 2 role(s), latest 2026-11-23 - _Software Engineer, Product_
-- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
 - **Brigit** - 2 role(s), latest 2026-12-04 - _Lead Data Scientist_
+- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
 - **Candidhealth** - 2 role(s), latest 2026-11-28 - _AI/ML Engineer_
-- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
-- **Cloaked** - 2 role(s), latest 2026-11-18 - _Staff Software Engineer (Full Stack & Backend)_
+- **Dashlane** - 2 role(s), latest 2026-12-10 - _Senior Fullstack AI Engineer _
 - **Direct Agents** - 2 role(s), 2 intern, latest 2026-12-01 - _AI Development Intern_
-- **Doppel** - 2 role(s), latest 2026-11-17 - _Software Engineer, Email_
-- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
-- **Gorgias** - 2 role(s), latest 2026-11-24 - _Senior FullStack Engineer_
+- **FalconX** - 2 role(s), latest 2026-12-09 - _Senior Trading Systems DevOps Engineer_
+- **Hatch** - 2 role(s), latest 2026-12-10 - _Forward Deployed Engineer_
+- **iCapital Network** - 2 role(s), 2 intern, latest 2026-12-09 - _AI Intern_
+- **Jane Street** - 2 role(s), latest 2026-11-30 - _LLM Researcher_
+- **Lavendo** - 2 role(s), latest 2026-12-07 - _Solutions Architect, AI Infrastructure (SF/NYC, Hybrid)_
+- **Lazard** - 2 role(s), 2 intern, latest 2026-12-03 - _AI and Data Transformation Intern_
+- **Listenlabs** - 2 role(s), latest 2026-12-10 - _Member of Technical Staff, Application Security_
 - **Lyra Technology Group** - 2 role(s), latest 2026-11-23 - _Forward Deployment AI Engineer_
-- **Moxxi Digital** - 2 role(s), latest 2026-11-20 - _Analytics Engineer_
-- **Numeral** - 2 role(s), latest 2026-11-30 - _Software Engineer, Growth_
-- **Octaura** - 2 role(s), 2 intern, latest 2026-11-16 - _Data Engineer Intern_
+- **Mercury** - 2 role(s), 2 intern, latest 2026-12-08 - _Software Engineer Intern_
 - **Omnea** - 2 role(s), latest 2026-11-20 - _AI Deployment Lead_
-- **Public** - 2 role(s), latest 2026-11-30 - _Sr Analytics Engineer_
+- **Pivotal Health** - 2 role(s), latest 2026-12-08 - _Staff Software Engineer (New Products)_
 - **Rox Data Corp** - 2 role(s), latest 2026-11-25 - _Data Scientist, Growth_
+- **Solveintelligence** - 2 role(s), latest 2026-12-10 - _US Infrastructure Engineer_
 - **The National Football League** - 2 role(s), latest 2026-11-24 - _Principal AI Platform Infrastructure Engineer_
 - **Thornton Tomasetti** - 2 role(s), 2 intern, latest 2026-11-30 - _AI & Computer Vision Intern_
+- **Triple Whale** - 2 role(s), latest 2026-12-04 - _AI Growth Strategist_
+- **Valkai** - 2 role(s), latest 2026-12-09 - _Member of Technical Staff - Generalist_
 - **Warp** - 2 role(s), latest 2026-11-23 - _Staff Software Engineer, Identity & Access_
 - **Adaptive** - 1 role(s), latest 2026-12-01 - _Senior Software Engineer (Platform/Infra, Data)_
-- **Adaptive Innovations** - 1 role(s), latest 2026-11-19 - _Software Engineer, Agents_
-- **Ami** - 1 role(s), latest 2026-12-06 - _Lead Counsel, AI, Data & IP_
+- **Agentio** - 1 role(s), latest 2026-12-02 - _Software Engineer, Infrastructure_
+- **AI Integration Engineer New York, NY or San Francisco Bay Ar** - 1 role(s), latest 2026-12-08 - _AI Integration Engineer New York, NY or San Francisco Bay Area Work arrangement: In office_
 - **Amperos** - 1 role(s), latest 2026-11-27 - _Head of AI Deployment_
-- **Ataraxis Ai** - 1 role(s), latest 2026-11-16 - _Software Engineer_
-- **Atlas** - 1 role(s), latest 2026-11-18 - _Software Engineer _
 - **Bantor** - 1 role(s), latest 2026-12-02 - _Bantor_
-- **Barry's** - 1 role(s), 1 intern, latest 2026-11-19 - _Undergraduate Summer Scholar Intern - Data Analyst_
-- **Biohub** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Research Scientist Intern_
-- **BlackRock** - 1 role(s), 1 intern, latest 2026-12-01 - _CUNY Sophomore Intern - Technology - Data Analytics & Modeling_
 - **BREAKFAST Studio** - 1 role(s), latest 2026-12-01 - _BREAKFAST Studio_
-- **CAIS** - 1 role(s), latest 2026-11-19 - _Applied AI Engineer_
+- **Charlie Health** - 1 role(s), latest 2026-12-11 - _Staff Software Engineer (Client)_
 - **Clark** - 1 role(s), latest 2026-11-23 - _Senior Forward Deployed Engineer_
 - **Colgate-Palmolive** - 1 role(s), 1 intern, latest 2026-11-27 - _Data Analyst & Visualization Intern_
 - **Consumer Reports** - 1 role(s), latest 2026-11-25 - _Sr. Director, AI & Digital Rights_
-- **Creatoriq** - 1 role(s), latest 2026-11-20 - _MLOps / DevOps Engineer – AI Infrastructure_
+- **Coralai** - 1 role(s), latest 2026-12-07 - _Forward Deployed Engineer_
 - **DeepIntent** - 1 role(s), latest 2026-11-26 - _Applied AI Engineer_
 - **Eagle** - 1 role(s), latest 2026-12-01 - _Eagle_
-- **Emerson Collective** - 1 role(s), 1 intern, latest 2026-11-19 - _Technology Intern, CRM AI Enablement_
 - **Flaglerhealth** - 1 role(s), latest 2026-12-02 - _Data Engineer Backend_
-- **Forbes** - 1 role(s), latest 2026-11-19 - _Director, Programming, ForbesLive_
+- **Flex** - 1 role(s), latest 2026-12-07 - _Staff Data Scientist, New Verticals _
+- **Forus** - 1 role(s), latest 2026-12-10 - _Research Engineer_
 - **Glide** - 1 role(s), latest 2026-11-23 - _Senior Software Engineer - Fullstack_
-- **Hanover Park** - 1 role(s), latest 2026-11-19 - _Forward Deployed Engineer_
 - **Higharc** - 1 role(s), latest 2026-12-01 - _Software Engineer Tech Lead, Structural_
-- **Horizonmedia** - 1 role(s), latest 2026-12-01 - _Director, Business Intelligence Product Developer_
-- **KBRA** - 1 role(s), latest 2026-11-18 - _Senior Director of AI (NY)_
-- **Koahlabs** - 1 role(s), latest 2026-11-18 - _Developer Growth_
-- **Linqapp** - 1 role(s), latest 2026-11-18 - _Forward Deployed Engineer_
-- **Mammoth Brands** - 1 role(s), latest 2026-11-18 - _Senior Software Engineer, DTC_
+- **Lemonade** - 1 role(s), latest 2026-12-09 - _Sr. Data Scientist_
+- **Modernfi** - 1 role(s), latest 2026-12-11 - _Forward Deployed Engineer_
 - **Moonshot** - 1 role(s), latest 2026-12-03 - _Full-Stack Engineer (Mobile)_
+- **Movers+Shakers** - 1 role(s), latest 2026-12-10 - _Account Director (B2B + Ai Technology)_
+- **Moxxi Digital** - 1 role(s), latest 2026-11-20 - _Engineering Leader, Machine Learning & Ad Platform_
+- **N8N** - 1 role(s), latest 2026-12-09 - _Forward Deployed Engineer - US East Coast_
+- **Pilot Fiber** - 1 role(s), latest 2026-12-07 - _Platform Engineer_
 - **Provectus** - 1 role(s), latest 2026-12-01 - _Provectus_
 - **Prowork** - 1 role(s), 1 intern, latest 2026-12-01 - _Prowork_
+- **Public** - 1 role(s), latest 2026-11-30 - _Sr Data Scientist_
 - **Raylu Ai** - 1 role(s), latest 2026-12-01 - _AI Strategist_
 - **Rent the Runway** - 1 role(s), latest 2026-11-24 - _Senior Data Scientist_
-- **River** - 1 role(s), latest 2026-11-17 - _Staff Platform Engineer_
-- **S&P Global** - 1 role(s), 1 intern, latest 2026-11-18 - _Machine Learning Engineer Intern_
+- **Ridgeline** - 1 role(s), latest 2026-12-09 - _Staff Software Engineer, Migrations Engineering_
 - **Sage** - 1 role(s), latest 2026-12-03 - _Staff Software Engineer - Detect _
 - **Sesame** - 1 role(s), latest 2026-11-24 - _Software Engineer, ML infrastructure_
 - **Simons Foundation** - 1 role(s), 1 intern, latest 2026-12-01 - _Software Engineer Intern_
+- **Simonsfoundation** - 1 role(s), 1 intern, latest 2026-12-02 - _Software Engineer Intern_
 - **Spotify** - 1 role(s), 1 intern, latest 2026-12-04 - _Research Scientist Intern - Personalization_
-- **System** - 1 role(s), latest 2026-11-18 - _Senior Research Engineer, AI Evaluation_
+- **The Vita Coco Company** - 1 role(s), latest 2026-12-12 - _Director, Data Engineering & Integrations_
 - **Upside** - 1 role(s), latest 2026-11-25 - _Analytics Engineer, Data Platform_
-- **Usekernel** - 1 role(s), latest 2026-11-19 - _Security Software Engineer_
 - **VanEck** - 1 role(s), 1 intern, latest 2026-11-20 - _Business Intelligence Intern_
+- **Vapi** - 1 role(s), latest 2026-12-11 - _Machine Learning Engineer _
+- **Vocca** - 1 role(s), latest 2026-12-11 - _Founding AI Deployment Strategist - US Market - $100-150K OTE + Equity_
 - **Wiz, Inc.** - 1 role(s), latest 2026-12-02 - _Global Leader, Customer Engineering, Google Cloud Security_
 - **WorkWhile** - 1 role(s), latest 2026-12-02 - _WorkWhile_
 
-### Chicago (38)
-- **Braze** - 46 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
-- **C3 AI** - 18 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
-- **Writer** - 17 role(s), latest 2026-12-04 - _AI transformation lead (Central)_
-- **Chamberlain** - 11 role(s), latest 2026-11-18 - _Lead Data Scientist_
-- **Constellation Brands** - 11 role(s), 11 intern, latest 2026-11-20 - _AI Enablement Intern_
-- **Camping World** - 10 role(s), 10 intern, latest 2026-11-24 - _Software Engineer Intern_
+### Chicago (45)
+- **Braze** - 37 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
+- **DocuSign** - 26 role(s), 26 intern, latest 2026-12-12 - _Software Engineer Intern - Self-Service Directory Diagnostics_
+- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Roku** - 22 role(s), 3 intern, latest 2026-12-11 - _AI Engineering Internship Program (Summer 2027)_
+- **DRW ** - 12 role(s), 1 intern, latest 2026-12-09 - _AI Inference Platform Engineer_
+- **Metropolis** - 10 role(s), latest 2026-12-10 - _Senior Software Engineer, AI Agentic Platform_
 - **Motorola** - 10 role(s), 10 intern, latest 2026-11-24 - _CPE Software End-to-End Triage Intern - Summer 2027_
+- **C3 AI** - 9 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
+- **Fictiv** - 9 role(s), latest 2026-12-09 - _AI Ops Engineer_
+- **Hudson River Trading** - 9 role(s), 4 intern, latest 2026-12-10 - _AI Research Engineer_
+- **Chime Financial, Inc** - 8 role(s), latest 2026-12-09 - _Director, Data Engineering_
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
 - **Uber Freight** - 8 role(s), 2 intern, latest 2026-12-01 - _Senior Software Engineer (Backend)_
-- **Box** - 7 role(s), latest 2026-12-04 - _Senior Incident Commander, Cloud Ops_
-- **84.51° ** - 6 role(s), latest 2026-12-04 - _Lead AI/ML Engineer (P4363)_
+- **G2** - 7 role(s), 2 intern, latest 2026-12-07 - _Software Engineering Director, Agentic Evaluations_
+- **Box** - 6 role(s), latest 2026-12-04 - _Senior Incident Commander, Cloud Ops_
 - **Fin** - 6 role(s), latest 2026-11-25 - _GTM Data Scientist_
+- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
+- **Attain** - 5 role(s), latest 2026-12-09 - _Director of Site Reliability Engineering, Consumer_
+- **IMC** - 5 role(s), 1 intern, latest 2026-12-07 - _2027 Launchpad Software Engineer Program_
+- **Adyen** - 4 role(s), latest 2026-12-08 - _Machine Learning Engineering Manager, Credit & Underwriting_
 - **ARCO Companies** - 4 role(s), latest 2026-12-04 - _AI Solutions Analyst _
 - **Calamos Investments** - 4 role(s), 4 intern, latest 2026-11-21 - _Data Engineer Intern_
-- **HUB International** - 4 role(s), 4 intern, latest 2026-11-18 - _AI Engineer Intern_
-- **Opengov** - 4 role(s), 1 intern, latest 2026-12-01 - _Sr Software Engineer - Full Stack_
-- **Plenful** - 4 role(s), latest 2026-11-19 - _Senior Full-Stack Engineer_
+- **CME Group** - 4 role(s), 4 intern, latest 2026-12-11 - _Quantitative Data & AI Analytics Intern_
+- **Ecolab** - 4 role(s), 1 intern, latest 2026-12-08 - _Sr Embedded Software Engineer_
 - **Publicis Groupe** - 4 role(s), 4 intern, latest 2026-12-02 - _PhD Data Science Intern_
 - **W.W. Grainger** - 4 role(s), 4 intern, latest 2026-12-01 - _Applied Machine Learning Intern - Applied Machine Learning_
+- **Energy Solutions - USA** - 3 role(s), latest 2026-12-09 - _Software Engineer II (Hybrid - US)_
 - **Gelber Group** - 3 role(s), latest 2026-12-02 - _Associate Software Engineer / Software Engineer - Trading Applications Team_
 - **Mesirow** - 3 role(s), 3 intern, latest 2026-11-21 - _Software Developer Intern - IT_
 - **Strata Decision Technology** - 3 role(s), latest 2026-12-04 - _Agentic AI Developer_
 - **STV** - 3 role(s), 3 intern, latest 2026-12-07 - _Data Engineer Intern_
-- **TransUnion** - 3 role(s), 3 intern, latest 2026-11-20 - _Data Science and Analytics Intern_
 - **Bank of Montreal** - 2 role(s), 2 intern, latest 2026-11-30 - _Software Engineer Co-op Intern_
 - **CIBC** - 2 role(s), 2 intern, latest 2026-11-30 - _Software Engineer Intern_
-- **FeverUp** - 2 role(s), latest 2026-11-17 - _AI Search Innovation Lead - Madrid based_
-- **NinjaHoldings** - 2 role(s), 2 intern, latest 2026-11-19 - _Data Science Intern_
 - **SemiAnalysis** - 2 role(s), 2 intern, latest 2026-12-06 - _Data Engineer Intern_
 - **Silkline** - 2 role(s), latest 2026-12-02 - _Silkline_
 - **Synteq** - 2 role(s), latest 2026-12-01 - _Synteq_
 - **yeet** - 2 role(s), latest 2026-12-02 - _yeet_
 - **ARCO/Murray National Construction** - 1 role(s), latest 2026-12-04 - _Forward Deployed AI Engineer_
+- **Authenticx** - 1 role(s), latest 2026-12-08 - _Forward Deployed Engineer_
+- **Bmo** - 1 role(s), latest 2026-12-08 - _Senior Application Security Engineer for AI Security Testing_
+- **Dubclub** - 1 role(s), latest 2026-12-07 - _Senior Software Engineer (Full-Stack)_
 - **FourKites** - 1 role(s), latest 2026-11-23 - _Cloud Alliances Manager_
 - **Honeycomb Insurance** - 1 role(s), latest 2026-11-25 - _DevOps Engineer_
-- **Project44** - 1 role(s), latest 2026-11-23 - _Senior Forward Deployed Engineer_
-- **Unframe** - 1 role(s), latest 2026-12-01 - _AI Product Strategist (in Residence)_
 - **Upside** - 1 role(s), latest 2026-11-25 - _Analytics Engineer, Data Platform_
 
-### Texas (89)
-- **Braze** - 46 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
-- **General Motors** - 41 role(s), 41 intern, latest 2026-12-04 - _Software Engineer Intern - Digital Product: Software Engineering_
-- **Micron Technology** - 32 role(s), 32 intern, latest 2026-11-29 - _AI Engineer Intern - SMAI TD AI Engineering Team_
-- **Cisco** - 21 role(s), 21 intern, latest 2026-11-30 - _Software Engineer Intern, Embedded Systems II_
-- **C3 AI** - 18 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
-- **Shield AI** - 17 role(s), 16 intern, latest 2026-11-23 - _Data Science Intern_
-- **Writer** - 17 role(s), latest 2026-12-04 - _AI transformation lead (Central)_
-- **AMD** - 15 role(s), 15 intern, latest 2026-11-24 - _AI Model Optimization & Software Engineer Intern/Co-op_
-- **Applied Materials** - 14 role(s), 14 intern, latest 2026-11-28 - _Software Engineer Intern_
-- **GM financial** - 13 role(s), 13 intern, latest 2026-11-17 - _Data Science Intern_
-- **Graphcore** - 13 role(s), 4 intern, latest 2026-12-02 - _AI Platform Architect_
-- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
+### Texas (77)
+- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
+- **Braze** - 37 role(s), 2 intern, latest 2026-12-01 - _AI Architect_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Samsung** - 23 role(s), 23 intern, latest 2026-12-08 - _Power-Thermal Simulation Software Engineer Intern_
+- **Roku** - 22 role(s), 3 intern, latest 2026-12-11 - _AI Engineering Internship Program (Summer 2027)_
+- **DigitalOcean** - 21 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
+- **John Deere** - 15 role(s), 13 intern, latest 2026-12-10 - _Software Engineer Part-Time Student_
+- **Fluidstack** - 13 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
+- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
 - **Barkbus** - 12 role(s), latest 2026-11-30 - _Mobile Dog Groomer _
 - **Jabil** - 12 role(s), 12 intern, latest 2026-12-03 - _Data Engineer Intern_
-- **GlobalFoundries** - 11 role(s), 11 intern, latest 2026-11-20 - _Software Engineer Intern_
+- **Apptronik** - 11 role(s), latest 2026-12-10 - _Research Engineer - Dexterous Sim-to-Real_
 - **OpenSesame** - 11 role(s), 9 intern, latest 2026-12-02 - _AI Automation Engineer_
-- **Anavationllc** - 10 role(s), latest 2026-11-23 - _AI Cloud Engineer_
+- **Texas Instruments** - 11 role(s), 11 intern, latest 2026-12-10 - _Software Engineer Intern_
 - **Signet Jewelers** - 10 role(s), 10 intern, latest 2026-11-30 - _Data Analytics Intern_
-- **Bot Auto** - 9 role(s), 1 intern, latest 2026-11-21 - _Onboard Infrastructure Engineer_
-- **Gallatin** - 9 role(s), latest 2026-11-20 - _Machine Learning Operations (MLOps) Engineer_
-- **Parallel** - 9 role(s), latest 2026-12-04 - _GTM, AI-Native_
+- **Trendmicro** - 10 role(s), latest 2026-12-09 - _Staff Software Engineer_
+- **Samsung Research America Internship** - 9 role(s), 9 intern, latest 2026-12-10 - _2027 Spring/Summer Intern, Computer Vision_
 - **Saronic** - 9 role(s), latest 2026-12-01 - _Full Stack Engineer_
-- **Cadence Design Systems** - 8 role(s), 8 intern, latest 2026-11-23 - _Software Engineering Intern_
-- **Hopper** - 8 role(s), latest 2026-11-19 - _Senior Data Scientist- Travel Tech _
+- **AMD** - 8 role(s), 8 intern, latest 2026-11-24 - _Applied Artificial Intelligence Engineering Intern - Hardware AI_
+- **Cotality** - 8 role(s), latest 2026-12-04 - _Sr. Professional, Business Intelligence Engineer_
+- **Gallatin** - 8 role(s), latest 2026-11-20 - _Senior Frontend Engineer _
+- **Insperity** - 8 role(s), 3 intern, latest 2026-12-08 - _Software Engineer w/AI Enabled Experience_
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
 - **Uber Freight** - 8 role(s), 2 intern, latest 2026-12-01 - _Senior Software Engineer (Backend)_
-- **Vertiv** - 8 role(s), 8 intern, latest 2026-12-03 - _Data Analytics Intern_
-- **Webai** - 8 role(s), latest 2026-11-24 - _Senior DevOps Engineer_
+- **Emerson Electric** - 7 role(s), 7 intern, latest 2026-12-09 - _Software Engineer Intern - Process Systems and Solutions_
 - **ManTech** - 7 role(s), 7 intern, latest 2026-11-26 - _AI Workflow Intern_
-- **Schonfeld ** - 7 role(s), 4 intern, latest 2026-12-01 - _Senior Data Platform Engineer_
-- **Shield** - 7 role(s), 7 intern, latest 2026-11-23 - _Embedded Firmware Intern_
+- **Webai** - 7 role(s), latest 2026-11-24 - _CRDT Software Engineer - Product_
+- **Bot Auto** - 6 role(s), latest 2026-11-21 - _Onboard Infrastructure Engineer_
+- **Cadence Design Systems** - 6 role(s), 6 intern, latest 2026-11-23 - _AI / Agentic AI / GenAI Intern - IT_
 - **Constellation Energy** - 6 role(s), 6 intern, latest 2026-12-07 - _Quantitative Analytics & Data Science Intern_
-- **Exowatt** - 6 role(s), 5 intern, latest 2026-11-23 - _Robotics & Physical AI Spring Intern (Miami)_
-- **Five9** - 6 role(s), latest 2026-12-02 - _Manager, AI & Automation Solutions_
-- **Lincoln Property Company** - 6 role(s), latest 2026-12-04 - _AI Solutions ANalyst_
-- **Megazone** - 6 role(s), latest 2026-12-03 - _Full Stack Engineer_
 - **onX** - 6 role(s), latest 2026-11-24 - _Backend Engineer  III - Identity & Access Management_
-- **Torc Robotics** - 6 role(s), latest 2026-11-19 - _Autonomy Software Integration Engineer II_
-- **Cirrus Logic** - 5 role(s), 5 intern, latest 2026-11-18 - _Embedded Firmware Engineer Intern_
-- **Noda Ai** - 5 role(s), latest 2026-11-17 - _AI/ML Engineer_
+- **Self Financial** - 6 role(s), latest 2026-12-08 - _Associate Software Engineer_
 - **Oceaneering** - 5 role(s), 5 intern, latest 2026-12-01 - _3D Subsea Simulator Software Intern_
 - **SambaNova** - 5 role(s), 5 intern, latest 2026-11-25 - _AI Performance Engineer Intern_
-- **Avride** - 4 role(s), latest 2026-11-20 - _Labeling Backend Software Engineer_
-- **Birdseye Security Solutions** - 4 role(s), 4 intern, latest 2026-11-17 - _AI Systems Intern_
-- **Cognite - AI for Industry** - 4 role(s), latest 2026-12-04 - _Director, Go-To-Market Systems & AI_
+- **Upbound** - 5 role(s), latest 2026-12-07 - _Senior Software Engineer - Enablement_
+- **Base Power** - 4 role(s), 3 intern, latest 2026-12-09 - _Quantitative Developer Intern_
 - **FUTO** - 4 role(s), 2 intern, latest 2026-12-01 - _Software Engineer Intern_
-- **Michaels Stores** - 4 role(s), 4 intern, latest 2026-11-16 - _Digital Software Engineer Intern_
+- **Hntb** - 4 role(s), 2 intern, latest 2026-12-09 - _Digital Solutions Technologist, Team Lead - Software Engineering_
+- **Megazone** - 4 role(s), latest 2026-12-03 - _Full Stack Engineer_
+- **Persona AI** - 4 role(s), 4 intern, latest 2026-12-09 - _Humanoid Robotics Software Intern_
+- **Placer.ai** - 4 role(s), latest 2026-12-01 - _Senior Backend Engineer - Data_
 - **Publicis Groupe** - 4 role(s), 4 intern, latest 2026-12-02 - _PhD Data Science Intern_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
 - **SambaNova Systems** - 4 role(s), 4 intern, latest 2026-11-25 - _Machine Learning Engineer Intern_
 - **Terrafirma Inc** - 4 role(s), latest 2026-11-30 - _Mission Control Software Engineer_
-- **Vestwell** - 4 role(s), latest 2026-11-25 - _Associate, Software Engineer_
-- **Aristocrat** - 3 role(s), latest 2026-12-02 - _AI/ML Engineer_
-- **Aviatrix** - 3 role(s), latest 2026-11-25 - _Staff Cloud Network Engineer_
 - **CesiumAstro** - 3 role(s), 3 intern, latest 2026-11-23 - _Embedded Software Engineer Intern_
-- **Ericsson** - 3 role(s), 3 intern, latest 2026-11-14 - _AI and Automation Engineer Intern_
-- **Method** - 3 role(s), latest 2026-12-02 - _Forward Deployed Engineer_
-- **Renesas Electronics** - 3 role(s), 3 intern, latest 2026-11-20 - _Software Engineer Intern_
-- **2K** - 2 role(s), latest 2026-11-18 - _Senior AI Tools Engineer_
-- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
-- **Bread Financial** - 2 role(s), 2 intern, latest 2026-11-16 - _Software Engineer Intern_
+- **National Life** - 3 role(s), 3 intern, latest 2026-12-08 - _Data Science Intern_
+- **Vestwell** - 3 role(s), latest 2026-11-25 - _Senior Software Engineer_
+- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
 - **Contoro** - 2 role(s), 2 intern, latest 2026-11-23 - _Robotics Software Engineer Intern, Autonomy [Automation]_
-- **CrowdStrike** - 2 role(s), 2 intern, latest 2026-11-30 - _AI Research Intern - Launch_
-- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
 - **EP Wealth Advisors** - 2 role(s), 2 intern, latest 2026-11-20 - _Data AI Engineer Intern_
-- **Halcyon** - 2 role(s), latest 2026-11-21 - _Senior Backend Cloud Engineer_
 - **Invitation Homes** - 2 role(s), 2 intern, latest 2026-12-04 - _Software Engineer Intern_
-- **Michaels** - 2 role(s), 2 intern, latest 2026-11-17 - _Intern - Software Engineering_
+- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
+- **National Life Insurance Company** - 2 role(s), 1 intern, latest 2026-12-08 - _Data Science Intern – Summer 2027_
+- **Pelico** - 2 role(s), latest 2026-12-07 - _DevOps Engineer_
+- **PRO-spectus** - 2 role(s), latest 2026-12-10 - _MuleSoft Developer - Healthcare - Hybrid, Addison, TX_
 - **Synteq** - 2 role(s), latest 2026-12-01 - _Synteq_
 - **Teza Technologies** - 2 role(s), latest 2026-11-24 - _Trading Platform Developer_
+- **The American Housing Corporation** - 2 role(s), 2 intern, latest 2026-12-08 - _Software Engineering Intern_
 - **Vibrantz Technologies** - 2 role(s), 2 intern, latest 2026-12-02 - _Applied AI & Automation Intern_
-- **WhiteWater Midstream** - 2 role(s), latest 2026-12-03 - _AI Developer_
-- **Allied Consultants** - 1 role(s), 1 intern, latest 2026-11-19 - _AI/ML Engineer Intern_
-- **Arva Intelligence** - 1 role(s), latest 2026-11-19 - _Junior DevOps Engineer_
+- **Austin Sensing Company** - 1 role(s), 1 intern, latest 2026-12-07 - _Software Test Engineer Intern_
+- **Bestow** - 1 role(s), latest 2026-12-09 - _Senior Software Engineer II_
 - **Calpion/Plutus Health** - 1 role(s), 1 intern, latest 2026-12-02 - _AI Engineering Intern, Python & Agentic AI_
 - **Contoro Robotics** - 1 role(s), 1 intern, latest 2026-11-23 - _Robotics Software Engineer Intern, Autonomy & Automation_
-- **Four Hands** - 1 role(s), latest 2026-11-20 - _Product Developer, Dining_
+- **Enovis** - 1 role(s), latest 2026-11-23 - _CNC Programmer / Machinist – Titanium Medical Devices_
+- **Gartner** - 1 role(s), latest 2026-11-28 - _Sr Director Analyst - Physical AI Safety & Security_
 - **Higharc** - 1 role(s), latest 2026-12-01 - _Software Engineer Tech Lead, Structural_
-- **Integra FEC** - 1 role(s), latest 2026-11-18 - _Junior Data Scientist_
+- **Hive Autonomy** - 1 role(s), latest 2026-12-01 - _Senior / Staff Machine Learning Engineer (AI Platform Lead)_
+- **inKind** - 1 role(s), latest 2026-12-09 - _Senior Growth Marketer, AI & Automation _
 - **Koddi** - 1 role(s), latest 2026-11-23 - _Associate Platform Engineer_
 - **MAP** - 1 role(s), latest 2026-12-02 - _Senior AI Engineer_
 - **Marksman Security LLC** - 1 role(s), latest 2026-12-03 - _Lobby / Mobile Security Officer_
 - **NOV** - 1 role(s), 1 intern, latest 2026-11-20 - _Forward Deployed Engineer Intern_
-- **OpenTeams** - 1 role(s), latest 2026-11-18 - _Forward Deployed Engineer, AI/ML Infrastructure_
-- **Plains All American Pipeline** - 1 role(s), 1 intern, latest 2026-11-20 - _Operations Management System Intern - Digital & AI Innovation_
+- **Olix** - 1 role(s), latest 2026-12-11 - _Infrastructure Engineer_
 - **Root Managed Services** - 1 role(s), latest 2026-12-03 - _Root Managed Services_
-- **Semperis** - 1 role(s), latest 2026-11-25 - _DevOps Engineering Team Lead_
-- **SoFi Tech Solutions** - 1 role(s), latest 2026-11-16 - _Software Technical Analyst_
 - **Upside** - 1 role(s), latest 2026-11-25 - _Analytics Engineer, Data Platform_
+- **US Conec, Ltd.** - 1 role(s), latest 2026-12-10 - _Software Developer_
+- **WhiteWater Midstream** - 1 role(s), latest 2026-12-03 - _AI Developer_
 
-### Boston (58)
-- **State Street** - 31 role(s), 31 intern, latest 2026-11-25 - _Agentic AI Engineer Intern_
-- **Klaviyo** - 23 role(s), 6 intern, latest 2026-12-04 - _Engineering Manager, Amplify Engineering & AI Agents_
-- **Axon** - 19 role(s), 2 intern, latest 2026-12-02 - _CMM Programmer (Onsite)_
-- **Formlabs** - 15 role(s), 4 intern, latest 2026-11-19 - _Embedded Software Engineer - Entry Level_
-- **Toyota Research Institute** - 15 role(s), 15 intern, latest 2026-12-01 - _Human-Centered AI Research Intern - Causal Reasoning Models_
+### Boston (64)
+- **Boston Scientific** - 35 role(s), 35 intern, latest 2026-12-08 - _Data Science Engineering Intern_
+- **Lila Sciences** - 26 role(s), 4 intern, latest 2026-12-09 - _Associate Director/Director, Frontier and AI Product Counsel_
+- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Roku** - 22 role(s), 3 intern, latest 2026-12-11 - _AI Engineering Internship Program (Summer 2027)_
+- **DigitalOcean** - 21 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
+- **American Family Insurance Group** - 20 role(s), 20 intern, latest 2026-12-11 - _Generative AI Intern_
+- **Tri** - 16 role(s), 11 intern, latest 2026-12-11 - _Accelerated Science Intern, Machine Learning/Agentic AI_
 - **Veeva** - 15 role(s), latest 2026-11-24 - _Associate Software Engineer - 2027 Start Dates_
-- **Graphcore** - 13 role(s), 4 intern, latest 2026-12-02 - _AI Platform Architect_
-- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
-- **Simspace Corporation** - 13 role(s), latest 2026-12-03 - _Hybrid Infrastructure Engineer_
-- **Whoop** - 13 role(s), 1 intern, latest 2026-12-02 - _Senior Android Engineer, Connectivity _
-- **QuEra Computing, Inc.** - 12 role(s), 4 intern, latest 2026-12-02 - _Control Systems & Site Reliability Engineering Co-op_
-- **Apple** - 11 role(s), 11 intern, latest 2026-12-01 - _SoC Machine Learning Software Engineer Intern_
-- **Ptc** - 10 role(s), 10 intern, latest 2026-11-20 - _Onshape Software Engineer Intern (Summer 2027)_
-- **Aerovect** - 9 role(s), latest 2026-11-18 - _Staff Software Engineer, Localization_
-- **Cadence Design Systems** - 8 role(s), 8 intern, latest 2026-11-23 - _Software Engineering Intern_
-- **Hopper** - 8 role(s), latest 2026-11-19 - _Senior Data Scientist- Travel Tech _
-- **Liquid Ai** - 8 role(s), latest 2026-12-06 - _Member of Technical Staff - Applied ML, Audio_
-- **PathAI** - 8 role(s), 1 intern, latest 2026-11-24 - _Senior DevOps Engineer_
+- **Toyota Research Institute** - 14 role(s), 14 intern, latest 2026-12-01 - _Robotics Intern - World Foundation Models_
+- **QuEra Computing, Inc.** - 11 role(s), 4 intern, latest 2026-12-02 - _Control Systems & Site Reliability Engineering Co-op_
+- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
+- **Coderabbit** - 8 role(s), 4 intern, latest 2026-12-07 - _Software Engineer - Enterprise Engineering_
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
-- **Vrtx** - 7 role(s), 1 intern, latest 2026-12-07 - _Summer 2027 Intern, Statistical Programming_
+- **VIA** - 8 role(s), latest 2026-12-02 - _Senior Agentic Software Engineer_
+- **Bristol Myers Squibb** - 7 role(s), 7 intern, latest 2026-12-11 - _Deep Learning & Foundation Models for Drug Discovery Intern_
+- **Mark43** - 7 role(s), latest 2026-12-10 - _Senior Front-End Engineer - CAD_
+- **PathAI** - 7 role(s), 1 intern, latest 2026-11-24 - _Senior DevOps Engineer_
 - **Autodesk** - 6 role(s), 5 intern, latest 2026-12-02 - _PhD Researcher Intern - Machine Learning for Construction_
-- **HubSpot** - 6 role(s), latest 2026-12-02 - _Principal Machine Learning Engineer_
+- **Cadence Design Systems** - 6 role(s), 6 intern, latest 2026-11-23 - _AI / Agentic AI / GenAI Intern - IT_
 - **Kayak** - 6 role(s), latest 2026-12-02 - _Senior JAVA Software Engineer, Ads_
-- **Lightmatter** - 6 role(s), 5 intern, latest 2026-11-25 - _Data & AI Platform, Intern - Summer 2027_
-- **Recorded Future** - 5 role(s), latest 2026-12-03 - _Product Support Solutions Developer_
+- **Cloudzero** - 5 role(s), latest 2026-12-07 - _Staff / Principal Software Engineer_
+- **Johnson Controls** - 5 role(s), 5 intern, latest 2026-12-10 - _Software Engineer Co-op_
+- **Lightmatter** - 5 role(s), 5 intern, latest 2026-11-25 - _Data & AI Platform, Intern - Summer 2027_
+- **Man Group** - 5 role(s), latest 2026-11-24 - _Senior Full-Stack Engineer_
 - **Vertex Pharmaceuticals** - 5 role(s), 5 intern, latest 2026-12-07 - _Data Analytics Intern - OSD Process Data Analytics_
-- **DraftKings** - 4 role(s), 4 intern, latest 2026-11-20 - _Data Engineer Intern_
-- **Man Group** - 4 role(s), latest 2026-11-24 - _Senior Full-Stack Engineer_
-- **Newton Research** - 4 role(s), latest 2026-12-04 - _Data Scientist_
-- **Opengov** - 4 role(s), 1 intern, latest 2026-12-01 - _Sr Software Engineer - Full Stack_
+- **AstraZeneca** - 4 role(s), 4 intern, latest 2026-12-10 - _Manufacturing Digital and AI Intern_
+- **Psi** - 4 role(s), latest 2026-12-07 - _Member of Technical Staff, AI Research_
 - **Publicis Groupe** - 4 role(s), 4 intern, latest 2026-12-02 - _PhD Data Science Intern_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Topsort** - 4 role(s), latest 2026-12-11 - _Senior AI Engineer_
 - **Veeva Systems** - 4 role(s), 4 intern, latest 2026-11-25 - _Software Engineer Intern_
+- **Basecamp Research** - 3 role(s), latest 2026-12-10 - _Software Engineer, Science Platform_
 - **Civilgrid** - 3 role(s), latest 2026-11-25 - _Senior Software Engineer_
-- **InterSystems** - 3 role(s), 1 intern, latest 2026-12-03 - _Principal AI Systems Developer_
-- **Tulip Interfaces** - 3 role(s), latest 2026-12-01 - _Cloud Security Engineer_
+- **Energy Solutions - USA** - 3 role(s), latest 2026-12-09 - _Software Engineer II (Hybrid - US)_
+- **Lovable** - 3 role(s), latest 2026-12-07 - _Staff Software Engineer, Enterprise_
+- **Opengov** - 3 role(s), 1 intern, latest 2026-12-01 - _Sr Software Engineer - Full Stack_
 - **Allego** - 2 role(s), latest 2026-11-20 - _Cloud Developer _
 - **Analysis Group** - 2 role(s), 2 intern, latest 2026-12-03 - _Senior Data Science Intern_
-- **AVEVA** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Developer Intern_
-- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
-- **Checkly** - 2 role(s), latest 2026-12-01 - _Support Engineer (DevTools & AI Reliability, remote)_
-- **mthree Recruiting Portal** - 2 role(s), latest 2026-11-17 - _Java Developer_
+- **General Medicine** - 2 role(s), latest 2026-12-07 - _Full-stack Engineer (Boston)_
+- **GRVTY** - 2 role(s), 2 intern, latest 2026-12-07 - _AI Scientist Intern_
+- **InterSystems** - 2 role(s), latest 2026-12-03 - _Principal AI Systems Developer_
+- **Mass General Brigham** - 2 role(s), 1 intern, latest 2026-12-09 - _Postdoctoral Fellow in Artificial Intelligence/Machine Learning for Maternal and Periopera_
+- **Neuralconcept** - 2 role(s), latest 2026-12-07 - _Senior CAE and AI Expert_
+- **Newton Research** - 2 role(s), latest 2026-12-04 - _QA Engineer-AI Native Quality_
+- **Pelico** - 2 role(s), latest 2026-12-07 - _DevOps Engineer_
 - **Reframesystems** - 2 role(s), latest 2026-12-04 - _Full Stack Software Engineer - Platform Software_
+- **Sanofi** - 2 role(s), 2 intern, latest 2026-11-25 - _Data Science & Digital Transformation Co-op_
 - **Stantec** - 2 role(s), 2 intern, latest 2026-11-23 - _Data Scientist Intern - Water_
-- **Vestmark, Inc.** - 2 role(s), 1 intern, latest 2026-11-17 - _Senior Software Engineer _
+- **Tulip Interfaces** - 2 role(s), latest 2026-12-01 - _Senior Software Engineering Manager_
 - **AcuityMD** - 1 role(s), latest 2026-12-04 - _Senior Software Engineer, Applications_
 - **Bantor** - 1 role(s), latest 2026-12-02 - _Bantor_
 - **Blitzy** - 1 role(s), latest 2026-12-01 - _Senior DevOps Engineer_
@@ -2497,696 +2323,716 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Cbai** - 1 role(s), latest 2026-12-02 - _Research Manager, AI Safety_
 - **Cyvl** - 1 role(s), latest 2026-12-03 - _Senior Software Engineer_
 - **Forward%20Financing** - 1 role(s), latest 2026-11-25 - _Senior Software Engineer, Security_
-- **Manifold Bio** - 1 role(s), latest 2026-11-18 - _Senior Software Engineer, Lab Applications_
+- **Hiverge** - 1 role(s), latest 2026-12-09 - _Security and Infrastructure Engineer_
+- **Immuta** - 1 role(s), latest 2026-12-11 - _Sr. Data Analytics Engineer_
+- **Iterative Health** - 1 role(s), latest 2026-12-09 - _Staff Software Engineer_
+- **Mimecast** - 1 role(s), latest 2026-12-11 - _Director of Data Engineering_
 - **Northeastern University** - 1 role(s), 1 intern, latest 2026-12-03 - _Data Analyst Intern_
-- **Raptor Maps** - 1 role(s), 1 intern, latest 2026-11-17 - _Software Engineer Intern_
-- **S&P Global** - 1 role(s), 1 intern, latest 2026-11-18 - _Machine Learning Engineer Intern_
 - **Tutor Intelligence** - 1 role(s), latest 2026-12-03 - _Tutor Intelligence_
 - **Veracode** - 1 role(s), latest 2026-12-01 - _AI Security Engineer_
 
-### Los Angeles (30)
-- **Twitch** - 15 role(s), 4 intern, latest 2026-12-04 - _Applied Scientist_
-- **Rivian and Volkswagen Group Technologies** - 12 role(s), 12 intern, latest 2026-12-03 - _Embedded Systems Software Engineering Intern - January - August 2027_
+### Los Angeles (37)
+- **Pinterest** - 34 role(s), 8 intern, latest 2026-12-08 - _Data Science Manager II, Search Quality & Intelligence_
+- **Rivian** - 26 role(s), 26 intern, latest 2026-12-10 - _Engineering Intern Co-op - Machine Learning Hardware_
+- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Roku** - 22 role(s), 3 intern, latest 2026-12-11 - _AI Engineering Internship Program (Summer 2027)_
+- **The Aerospace Corporation** - 22 role(s), 22 intern, latest 2026-12-08 - _Software Systems Engineer Intern - Acquisition_
+- **Rivian and Volkswagen Group Technologies** - 17 role(s), 17 intern, latest 2026-12-03 - _Embedded Systems Software Engineering Intern - January - August 2027_
+- **Northwoodspace** - 13 role(s), latest 2026-12-11 - _Senior Software Engineer (Prism)_
 - **First Resonance** - 10 role(s), 3 intern, latest 2026-12-03 - _Forward Deployed Software Engineer (San Francisco)_
-- **Gallatin** - 9 role(s), latest 2026-11-20 - _Machine Learning Operations (MLOps) Engineer_
-- **Rivet** - 8 role(s), 1 intern, latest 2026-11-29 - _Senior Software Engineer, SLAM/VIO_
+- **Metropolis** - 10 role(s), latest 2026-12-10 - _Senior Software Engineer, AI Agentic Platform_
+- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+- **Gallatin** - 8 role(s), latest 2026-11-20 - _Senior Frontend Engineer _
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
 - **HeyGen** - 6 role(s), 2 intern, latest 2026-11-25 - _Agent Infrastructure Engineer_
-- **Megazone** - 6 role(s), latest 2026-12-03 - _Full Stack Engineer_
-- **AXS** - 5 role(s), latest 2026-11-18 - _Lead Software Engineer - Fullstack _
-- **Disney** - 5 role(s), 5 intern, latest 2026-12-02 - _Product & Technology Software Engineering Intern_
-- **Western Digital** - 5 role(s), 5 intern, latest 2026-11-18 - _Recording Electronics Data Analytics & Optimization Co-op_
+- **Quantum Space** - 5 role(s), latest 2026-12-08 - _Flight Software Engineer I_
+- **Space Kinetic** - 5 role(s), 2 intern, latest 2026-12-11 - _Software Developer – Manufacturing Automation & Process Optimization_
+- **Vast** - 5 role(s), latest 2026-12-11 - _Avionics Test Software Engineer_
+- **AstraZeneca** - 4 role(s), 4 intern, latest 2026-12-10 - _Manufacturing Digital and AI Intern_
 - **Inversion** - 4 role(s), 2 intern, latest 2026-12-02 - _Avionics Embedded Software Engineer - Summer Internship 2027_
-- **Pear Vc** - 4 role(s), latest 2026-11-17 - _AI Implementation Analyst (Construction Management) - Gryps_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Megazone** - 4 role(s), latest 2026-12-03 - _Full Stack Engineer_
 - **Reyes Coca-Cola** - 4 role(s), 4 intern, latest 2026-12-03 - _Data Science Intern_
-- **Serverobotics** - 4 role(s), latest 2026-12-05 - _Sr. Site Reliability Engineer_
 - **Cocodelivery** - 3 role(s), 1 intern, latest 2026-12-01 - _ML Engineer Internship_
+- **Parallel Systems** - 3 role(s), 2 intern, latest 2026-12-11 - _Senior Machine Learning/Computer Vision Engineer_
+- **Serverobotics** - 3 role(s), latest 2026-12-05 - _Sr. Site Reliability Engineer_
+- **Thrive Market** - 3 role(s), latest 2026-12-07 - _Principal Software Engineer, Web_
 - **Activision Blizzard** - 2 role(s), 2 intern, latest 2026-11-30 - _Data Platform Engineering Intern_
-- **AEG Worldwide** - 2 role(s), latest 2026-11-18 - _Data Analyst_
-- **Blizzard Entertainment** - 2 role(s), 2 intern, latest 2026-11-16 - _Applied Science Intern - PhD_
+- **Arbor Energy** - 2 role(s), latest 2026-12-10 - _Sr. CNC Machinist / Programmer _
+- **Memorang** - 2 role(s), latest 2026-12-07 - _Memorang_
+- **Pivotal Health** - 2 role(s), latest 2026-12-08 - _Staff Software Engineer (New Products)_
+- **Rangeview Inc.** - 2 role(s), latest 2026-12-08 - _Senior Facilities Infrastructure Engineer_
 - **Reyes Beverage Group** - 2 role(s), 2 intern, latest 2026-12-04 - _Data Science Intern_
 - **Reyes Coca-Cola Bottling** - 2 role(s), 2 intern, latest 2026-12-04 - _Data Science Intern_
-- **Bridge to Enter Advanced Mathematics (BEAM)** - 1 role(s), latest 2026-11-18 - _Saturday Enrichment Faculty - Programming (Part Time - BEAM Gateway)_
-- **Creatoriq** - 1 role(s), latest 2026-11-20 - _MLOps / DevOps Engineer – AI Infrastructure_
-- **Gilead** - 1 role(s), latest 2026-12-02 - _Process Engineer III- Data Analytics_
+- **Skyryse** - 2 role(s), latest 2026-12-08 - _App Developer_
 - **Golden Pet Brands** - 1 role(s), latest 2026-12-01 - _Senior Software Engineer_
-- **Revelyst** - 1 role(s), 1 intern, latest 2026-11-18 - _IT AI Process Innovation Intern - Business Intelligence_
-- **Ruggable** - 1 role(s), latest 2026-11-18 - _ Director of Data Engineering_
 - **Tilt Rips** - 1 role(s), latest 2026-12-04 - _Tilt Rips_
+- **Vastai** - 1 role(s), latest 2026-12-11 - _QA Engineer (Software)_
 - **Zoo -- https://zoo.dev/ -- Los Angeles (hybrid) or US remote** - 1 role(s), latest 2026-12-03 - _Zoo -- https://zoo.dev/ -- Los Angeles (hybrid) or US remote, all roles_
 
-### San Diego (13)
-- **Cisco** - 21 role(s), 21 intern, latest 2026-11-30 - _Software Engineer Intern, Embedded Systems II_
-- **Shield AI** - 17 role(s), 16 intern, latest 2026-11-23 - _Data Science Intern_
+### San Diego (17)
+- **ByteDance** - 51 role(s), 51 intern, latest 2026-12-08 - _Student Researcher Intern - Seed Model - Seed Responsible AI_
+- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
+- **AeroVironment** - 18 role(s), 18 intern, latest 2026-12-10 - _Software Engineer Intern_
+- **Reliable Robotics** - 16 role(s), 5 intern, latest 2026-12-08 - _Simulation Software Engineer_
+- **Innovative Defense Technologies** - 13 role(s), 13 intern, latest 2026-12-08 - _Software Systems Engineer Intern_
 - **Barkbus** - 12 role(s), latest 2026-11-30 - _Mobile Dog Groomer _
+- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
 - **Saronic** - 9 role(s), latest 2026-12-01 - _Full Stack Engineer_
-- **Shield** - 7 role(s), 7 intern, latest 2026-11-23 - _Embedded Firmware Intern_
-- **Vrtx** - 7 role(s), 1 intern, latest 2026-12-07 - _Summer 2027 Intern, Statistical Programming_
 - **Constellation Energy** - 6 role(s), 6 intern, latest 2026-12-07 - _Quantitative Analytics & Data Science Intern_
-- **Philips** - 6 role(s), 6 intern, latest 2026-11-23 - _AI Engineer Intern - Enterprise AI & Workflow Automation_
+- **GoFundMe** - 6 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern, Masters or PHD Summer 2027_
 - **ServiceNow** - 5 role(s), 5 intern, latest 2026-11-20 - _Software Engineer Intern_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Schrödinger** - 4 role(s), latest 2026-12-11 - _Materials Science Machine Learning Scientist_
+- **Iambic Therapeutics** - 3 role(s), latest 2026-12-12 - _ Research Scientist II/Senior, Discovery Machine Learning_
 - **TrellisWare Technologies** - 3 role(s), latest 2026-12-01 - _MAC Software Engineer, Narrowband Waveforms_
 - **Noctua Technology** - 2 role(s), latest 2026-12-04 - _DevOps Engineer_
 - **Stantec** - 2 role(s), 2 intern, latest 2026-11-23 - _Data Scientist Intern - Water_
+- **Columbiasportswearcompany** - 1 role(s), latest 2026-11-25 - _Product Developer_
 
-### Washington DC (63)
-- **Sierra** - 20 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
-- **Twenty** - 20 role(s), latest 2026-11-19 - _Applied AI Engineer_
-- **Axon** - 19 role(s), 2 intern, latest 2026-12-02 - _CMM Programmer (Onsite)_
-- **C3 AI** - 18 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
-- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
-- **Shield AI** - 17 role(s), 16 intern, latest 2026-11-23 - _Data Science Intern_
-- **True Anomaly** - 15 role(s), latest 2026-11-25 - _Assembly, Integration & Test (AI&T) Lead_
-- **Redhorsecorp** - 13 role(s), latest 2026-12-04 - _AI Engineer_
+### Washington DC (50)
+- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
+- **Leidos** - 40 role(s), 40 intern, latest 2026-12-12 - _Software Developer Intern_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **The Aerospace Corporation** - 22 role(s), 22 intern, latest 2026-12-08 - _Software Systems Engineer Intern - Acquisition_
+- **Innovative Defense Technologies** - 13 role(s), 13 intern, latest 2026-12-08 - _Software Systems Engineer Intern_
+- **Northwoodspace** - 13 role(s), latest 2026-12-11 - _Senior Software Engineer (Prism)_
 - **Blue Sky Innovators** - 12 role(s), latest 2026-12-01 - _AI Engineering Advisor_
-- **Trm Labs** - 12 role(s), latest 2026-12-02 - _Senior Software Engineer, Data Infrastructure (RDBMS) _
-- **Two Six Technologies** - 11 role(s), 2 intern, latest 2026-11-24 - _Lead DevOps Engineer_
-- **Anavationllc** - 10 role(s), latest 2026-11-23 - _AI Cloud Engineer_
+- **DLH ** - 12 role(s), 2 intern, latest 2026-12-11 - _AI Process Automation Engineer - Security (Job 1534)_
+- **M9 Solutions** - 12 role(s), latest 2026-12-11 - _Cloud Developer_
 - **First Resonance** - 10 role(s), 3 intern, latest 2026-12-03 - _Forward Deployed Software Engineer (San Francisco)_
-- **North Point Technology** - 10 role(s), latest 2026-12-04 - _Cloud Engineer - AWS GovCloud / Systems Administration (Top Secret Clearance Required)_
-- **Gallatin** - 9 role(s), latest 2026-11-20 - _Machine Learning Operations (MLOps) Engineer_
-- **Reflectionai** - 9 role(s), latest 2026-11-16 - _Member of Technical Staff - Safety_
-- **Hopper** - 8 role(s), latest 2026-11-19 - _Senior Data Scientist- Travel Tech _
-- **Rivet** - 8 role(s), 1 intern, latest 2026-11-29 - _Senior Software Engineer, SLAM/VIO_
-- **Webai** - 8 role(s), latest 2026-11-24 - _Senior DevOps Engineer_
-- **Atalanta** - 7 role(s), 7 intern, latest 2026-11-18 - _Software Engineer Intern_
-- **Exiger** - 7 role(s), latest 2026-12-01 - _AI Product Builder _
+- **C3 AI** - 9 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
+- **i360technologies, Inc.** - 9 role(s), latest 2026-12-09 - _OIC Interface Developer_
+- **North Point Technology** - 9 role(s), latest 2026-12-04 - _Cloud Engineer - AWS GovCloud / Systems Administration (Top Secret Clearance Required)_
+- **Systems Planning and Analysis** - 9 role(s), 9 intern, latest 2026-12-09 - _Data Engineer Intern_
+- **Anavationllc** - 8 role(s), latest 2026-11-23 - _AI Cloud Engineer_
+- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
+- **Gallatin** - 8 role(s), latest 2026-11-20 - _Senior Frontend Engineer _
+- **VIA** - 8 role(s), latest 2026-12-02 - _Senior Agentic Software Engineer_
 - **ManTech** - 7 role(s), 7 intern, latest 2026-11-26 - _AI Workflow Intern_
 - **MITRE** - 7 role(s), 7 intern, latest 2026-11-23 - _AI Engineering Intern_
-- **Oddball** - 7 role(s), latest 2026-11-22 - _Data Engineer_
-- **CoVar** - 6 role(s), 2 intern, latest 2026-12-01 - _General Manager, AI Test & Evaluation Products_
+- **Webai** - 7 role(s), latest 2026-11-24 - _CRDT Software Engineer - Product_
+- **Exiger** - 6 role(s), latest 2026-12-01 - _Forward Deployed Data Engineer_
+- **IDEMIA** - 6 role(s), 6 intern, latest 2026-12-10 - _Software Engineer Intern_
 - **Kudu Dynamics** - 6 role(s), 6 intern, latest 2026-12-01 - _Software Engineering & AI Intern_
-- **TribalScale** - 6 role(s), latest 2026-11-20 - _AI Engineer - Agent Infrastructure & AI Workflow_
-- **Bcbsa** - 5 role(s), latest 2026-12-05 - _Lead Data Scientist_
-- **Kaizenlabs** - 5 role(s), latest 2026-12-02 - _Software Engineer, Cleared (TS/SCI)_
+- **Spear Ai** - 6 role(s), latest 2026-12-11 - _Meridian: Forward Deployed Infrastructure Engineer (Senior / Suitland, MD / Hybrid) [TS/SC_
+- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
 - **Noblis** - 5 role(s), 5 intern, latest 2026-11-25 - _Data Science and Innovation Intern_
-- **Recorded Future** - 5 role(s), latest 2026-12-03 - _Product Support Solutions Developer_
-- **Sedaro** - 5 role(s), 5 intern, latest 2026-11-17 - _Compiler Intern - Simulator_
-- **Attain Partners** - 4 role(s), 2 intern, latest 2026-11-17 - _Migration & Integration Developer (Higher Education / Advancement)_
 - **ConnectPrep** - 4 role(s), 4 intern, latest 2026-11-25 - _Data Analyst Intern_
-- **Sallie Mae** - 4 role(s), 4 intern, latest 2026-11-18 - _Data Science and Engineering Intern_
-- **Scout Space** - 4 role(s), 4 intern, latest 2026-11-19 - _Computer Vision Engineer Intern - AI/ML_
-- **Virtru** - 4 role(s), latest 2026-11-18 - _Forward Deployed Engineer - Security Clearance Required_
-- **Ardent** - 3 role(s), latest 2026-11-19 - _Geospatial Application Developer_
-- **BTI360 Website** - 3 role(s), latest 2026-11-30 - _Data Scientist - Polygraph Required _
-- **DEFCON AI** - 3 role(s), latest 2026-11-20 - _ML Engineer, Retrieval & Grounded Generation _
-- **Element84** - 3 role(s), latest 2026-11-19 - _Full Stack Software Engineer_
-- **Method** - 3 role(s), latest 2026-12-02 - _Forward Deployed Engineer_
+- **CoVar** - 4 role(s), latest 2026-12-01 - _General Manager, AI Test & Evaluation Products_
+- **Dark Wolf Solutions** - 4 role(s), latest 2026-12-10 - _Cloud Operations Support Specialist (Tier 2)_
+- **IDEMIA North America** - 4 role(s), 4 intern, latest 2026-12-07 - _Cloud Software Engineering Intern_
+- **Verisign** - 4 role(s), latest 2026-12-09 - _Site Reliability Engineer - AI Platform_
+- **Second Front Systems** - 3 role(s), latest 2026-12-10 - _Senior Forward Deployed Engineer_
 - **Stellar Science** - 3 role(s), 3 intern, latest 2026-12-02 - _Scientific Software Developer Co-op_
-- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
-- **Bloomberg Industry Group** - 2 role(s), 2 intern, latest 2026-12-02 - _Engineer Intern - AI Enablement_
-- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
-- **CrowdStrike** - 2 role(s), 2 intern, latest 2026-11-30 - _AI Research Intern - Launch_
-- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
+- **Conductorai** - 2 role(s), latest 2026-12-10 - _Forward Deployed Software Engineer_
 - **Intelligence Security Laboratories** - 2 role(s), latest 2026-11-24 - _Infrastructure Engineer_
-- **Quartermaster** - 2 role(s), latest 2026-11-20 - _Applied Machine Learning Engineer_
+- **M.C. Dean** - 2 role(s), 2 intern, latest 2026-12-09 - _Software Engineer Intern_
+- **Politico** - 2 role(s), latest 2026-12-08 - _Senior Newsroom Developer_
 - **Rhombus Power, Inc.** - 2 role(s), latest 2026-11-20 - _Data Engineer, Palo Alto_
-- **Runetech** - 2 role(s), latest 2026-11-30 - _Front End Engineer_
 - **Solution Street** - 2 role(s), latest 2026-12-03 - _Solution Street_
-- **The Copper River Family of Companies** - 2 role(s), latest 2026-11-20 - _Power Platform Developer/Engineer_
-- **Trase Systems** - 2 role(s), latest 2026-11-30 - _Staff DevOps Engineer, Platform Infrastructure_
+- **United Educators** - 2 role(s), 2 intern, latest 2026-12-10 - _Data Scientist Intern_
+- **3E** - 1 role(s), latest 2026-12-11 - _Director, AI Product Assurance_
 - **BCM One** - 1 role(s), 1 intern, latest 2026-11-30 - _AI Automation Intern_
 - **Center for Strategic and International Studies, Inc.** - 1 role(s), latest 2026-12-01 - _Director of AI, iDeas Lab_
 - **Comstock** - 1 role(s), latest 2026-12-03 - _Mobile Patrol Officer Mon-Wed, 9AM–1PM; Thurs-Fri, 4PM–8PM_
-- **Forterra** - 1 role(s), 1 intern, latest 2026-11-16 - _Software Engineer Intern_
+- **DEFCON AI** - 1 role(s), latest 2026-11-20 - _Technical Director, Cloud Platform and DevSecOps_
 - **Geospatial Consulting Group International (geocgi)** - 1 role(s), latest 2026-12-01 - _Data Scientist/Engineer - Integration (Hybrid)_
 - **Ibility** - 1 role(s), latest 2026-12-03 - _Web Developer (Cold Fusion)_
 - **Strider Technologies** - 1 role(s), latest 2026-11-20 - _Principal Data Engineer _
 - **Upside** - 1 role(s), latest 2026-11-25 - _Analytics Engineer, Data Platform_
 
-### Denver / Boulder (22)
-- **Garmin** - 23 role(s), 23 intern, latest 2026-12-02 - _Software Engineer Intern_
-- **True Anomaly** - 15 role(s), latest 2026-11-25 - _Assembly, Integration & Test (AI&T) Lead_
+### Denver / Boulder (25)
+- **Crusoe** - 30 role(s), 4 intern, latest 2026-12-11 - _Staff Software Engineer, Developer Experience_
+- **The Trade Desk** - 26 role(s), latest 2026-12-08 - _ Applied Scientist II, Deep Learning Forecasting_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **DigitalOcean** - 21 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
+- **Garmin** - 21 role(s), 21 intern, latest 2026-12-02 - _Software Engineering Intern_
+- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
 - **Barkbus** - 12 role(s), latest 2026-11-30 - _Mobile Dog Groomer _
-- **Astreya** - 11 role(s), 4 intern, latest 2026-12-05 - _AI Infrastructure DC Design Engineer IV_
 - **First Resonance** - 10 role(s), 3 intern, latest 2026-12-03 - _Forward Deployed Software Engineer (San Francisco)_
 - **LendingTree** - 10 role(s), latest 2026-12-04 - _Data Scientist, Insurance_
-- **North Point Technology** - 10 role(s), latest 2026-12-04 - _Cloud Engineer - AWS GovCloud / Systems Administration (Top Secret Clearance Required)_
+- **North Point Technology** - 9 role(s), latest 2026-12-04 - _Cloud Engineer - AWS GovCloud / Systems Administration (Top Secret Clearance Required)_
 - **Scribdinc** - 8 role(s), latest 2026-11-23 - _Software Engineer II (Fullstack), Growth Platform_
-- **Judi Health** - 6 role(s), 3 intern, latest 2026-11-17 - _AI Solutions Intern_
 - **onX** - 6 role(s), latest 2026-11-24 - _Backend Engineer  III - Identity & Access Management_
-- **Sierra Space** - 4 role(s), 4 intern, latest 2026-11-20 - _Flight Software Engineer Intern_
-- **Xcimer** - 3 role(s), latest 2026-11-20 - _Control Systems Engineer II - Applied Science_
-- **Ambrook** - 2 role(s), latest 2026-11-23 - _Software Engineer, Product_
+- **Ibotta** - 5 role(s), 3 intern, latest 2026-12-08 - _Manager, Data Science_
+- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
+- **Zinnia** - 3 role(s), latest 2026-12-08 - _Data Engineer III _
+- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
 - **Candidhealth** - 2 role(s), latest 2026-11-28 - _AI/ML Engineer_
 - **Nasdaq** - 2 role(s), 2 intern, latest 2026-11-24 - _Data Engineer Intern_
 - **Plume** - 2 role(s), latest 2026-12-04 - _Senior Wireless Firmware Engineer_
 - **Stantec** - 2 role(s), 2 intern, latest 2026-11-23 - _Data Scientist Intern - Water_
 - **University Corporation for Atmospheric Research** - 2 role(s), 2 intern, latest 2026-11-30 - _Data Science Student Assistant 3 Intern_
-- **Angi** - 1 role(s), latest 2026-12-03 - _Senior Salesforce Developer_
-- **Capella Space** - 1 role(s), latest 2026-11-20 - _Senior Flight Software Engineer_
-- **Lux Aeterna** - 1 role(s), 1 intern, latest 2026-12-04 - _Software Engineering Intern, Ground & Operations_
+- **AMP: AI-Powered Sortation for Waste and Recycling** - 1 role(s), latest 2026-12-10 - _Software Engineer - Cloud_
+- **Crocs and HEYDUDE** - 1 role(s), 1 intern, latest 2026-12-11 - _Business Intelligence Intern_
+- **Rowan** - 1 role(s), latest 2026-12-08 - _Data Engineer, Operations Analytics_
 - **Simplesense** - 1 role(s), latest 2026-12-04 - _Staff Infrastructure Engineer_
 
-### Atlanta (26)
-- **Sierra** - 20 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
-- **Axon** - 19 role(s), 2 intern, latest 2026-12-02 - _CMM Programmer (Onsite)_
-- **C3 AI** - 18 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
+### Atlanta (29)
+- **Rivian** - 26 role(s), 26 intern, latest 2026-12-10 - _Engineering Intern Co-op - Machine Learning Hardware_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Bose** - 22 role(s), 22 intern, latest 2026-12-11 - _Data Science Co-op - NLP & GenAI_
+- **DigitalOcean** - 21 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
 - **Barkbus** - 12 role(s), latest 2026-11-30 - _Mobile Dog Groomer _
-- **Honeywell** - 11 role(s), 11 intern, latest 2026-12-04 - _Software Engineer Co-op_
-- **OneTrust** - 11 role(s), latest 2026-12-03 - _AI Systems Engineer_
-- **Aerovect** - 9 role(s), latest 2026-11-18 - _Staff Software Engineer, Localization_
-- **PrizePicks** - 7 role(s), 7 intern, latest 2026-12-02 - _Software Engineering Intern - Summer 2027_
+- **DLH ** - 12 role(s), 2 intern, latest 2026-12-11 - _AI Process Automation Engineer - Security (Job 1534)_
+- **C3 AI** - 9 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
+- **OneTrust** - 8 role(s), latest 2026-12-03 - _Manager, Cloud Ops_
 - **RaceTrac** - 6 role(s), 6 intern, latest 2026-12-01 - _Software Developer Intern_
-- **Starrcompanies** - 6 role(s), latest 2026-12-02 - _Senior IT Auditor - AI & Technology_
+- **Godirect** - 5 role(s), latest 2026-12-08 - _Software Engineering Opportunities_
+- **Nebo** - 5 role(s), 5 intern, latest 2026-12-07 - _Full Stack Engineer Intern_
+- **PrizePicks** - 5 role(s), 5 intern, latest 2026-12-02 - _Data Engineering Intern_
 - **Chick-fil-A** - 4 role(s), 4 intern, latest 2026-12-04 - _Digital Transformation and Technology Software Engineer Intern - Summer 2027_
-- **Falcomm** - 4 role(s), 4 intern, latest 2026-11-17 - _AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration_
+- **Hntb** - 4 role(s), 2 intern, latest 2026-12-09 - _Digital Solutions Technologist, Team Lead - Software Engineering_
 - **Publicis Groupe** - 4 role(s), 4 intern, latest 2026-12-02 - _PhD Data Science Intern_
 - **NCR Voyix** - 3 role(s), 2 intern, latest 2026-12-07 - _Software Engineer Fellow_
+- **Zinnia** - 3 role(s), latest 2026-12-08 - _Data Engineer III _
 - **ArtCraft** - 2 role(s), latest 2026-12-03 - _ArtCraft_
 - **Bennett Thrasher** - 2 role(s), 2 intern, latest 2026-11-20 - _IT AI & Automation Intern_
-- **Checkly** - 2 role(s), latest 2026-12-01 - _Support Engineer (DevTools & AI Reliability, remote)_
-- **HexArmor** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Engineer Intern_
-- **Invesco** - 2 role(s), latest 2026-11-28 - _Senior Software Engineer - Agentic AI and Frontend Applications_
+- **CallRail** - 2 role(s), latest 2026-12-11 - _Principal Security Platform Engineer_
 - **Jones Lang LaSalle** - 2 role(s), 2 intern, latest 2026-12-04 - _AI Intern_
-- **mthree Recruiting Portal** - 2 role(s), latest 2026-11-17 - _Java Developer_
-- **Signify** - 2 role(s), 2 intern, latest 2026-11-17 - _Firmware Development Engineer Intern_
+- **Koch Industries** - 2 role(s), 2 intern, latest 2026-12-11 - _Data Science Intern_
 - **Sonatype** - 2 role(s), 2 intern, latest 2026-12-03 - _Software Engineer Intern_
 - **BCM One** - 1 role(s), 1 intern, latest 2026-11-30 - _AI Automation Intern_
+- **Deposco** - 1 role(s), latest 2026-12-09 - _Senior AI Architect - Supply Chain Intelligence_
+- **Finastra** - 1 role(s), latest 2026-12-08 - _Associate AI Engineer_
 - **Fullstory** - 1 role(s), latest 2026-12-01 - _Data Engineer_
 - **RELEX Solutions** - 1 role(s), latest 2026-12-04 - _AI GTM Engineer, Salesforce_
+- **TransCore** - 1 role(s), 1 intern, latest 2026-12-08 - _TransCore_
 
-### Raleigh-Durham (24)
-- **Cisco** - 21 role(s), 21 intern, latest 2026-11-30 - _Software Engineer Intern, Embedded Systems II_
+### Raleigh-Durham (17)
+- **Toshiba Global Commerce Solutions - External** - 22 role(s), latest 2026-12-10 - _Front-End (UI) Platform Engineer-Retail Point of Sale Systems_
+- **Bandwidth** - 21 role(s), 13 intern, latest 2026-12-11 - _Data Platform Engineer Intern - Summer 2027_
+- **John Deere** - 15 role(s), 13 intern, latest 2026-12-10 - _Software Engineer Part-Time Student_
 - **Veeva** - 15 role(s), latest 2026-11-24 - _Associate Software Engineer - 2027 Start Dates_
-- **BETA Technologies** - 10 role(s), latest 2026-11-23 - _AI / ML Engineer, Advanced Concepts_
-- **SAS** - 8 role(s), 8 intern, latest 2026-11-16 - _Software Development and Testing Intern_
-- **CoVar** - 6 role(s), 2 intern, latest 2026-12-01 - _General Manager, AI Test & Evaluation Products_
-- **NetApp** - 5 role(s), 5 intern, latest 2026-11-14 - _Software Engineer Intern_
+- **Maintainx** - 13 role(s), latest 2026-12-09 - _Full-Stack Developer - IAM_
+- **BETA Technologies** - 8 role(s), 1 intern, latest 2026-11-23 - _AI / ML Engineer, Advanced Concepts_
+- **LabCorp** - 6 role(s), 6 intern, latest 2026-11-22 - _Agentic AI Developer Co-op_
+- **CoVar** - 4 role(s), latest 2026-12-01 - _General Manager, AI Test & Evaluation Products_
 - **Odewithanthropic** - 4 role(s), latest 2026-12-02 - _Member of Technical Staff (SF)_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
-- **Sierra Space** - 4 role(s), 4 intern, latest 2026-11-20 - _Flight Software Engineer Intern_
-- **Pendo** - 3 role(s), latest 2026-11-18 - _Software Engineer, Full Stack_
-- **Revvity** - 3 role(s), 3 intern, latest 2026-11-26 - _Software Engineer Intern - In Vivo Imaging_
-- **Syngenta Group** - 3 role(s), 3 intern, latest 2026-11-18 - _Data Scientist Intern_
-- **Triple Whale** - 3 role(s), latest 2026-12-04 - _AI Growth Strategist_
+- **State of North Carolina** - 4 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern_
 - **Advance Auto Parts** - 2 role(s), 2 intern, latest 2026-11-21 - _Data Science Intern_
-- **Advanceauto** - 2 role(s), latest 2026-12-04 - _Principal Software Developer-Supply Chain Systems_
-- **bioMérieux** - 2 role(s), 2 intern, latest 2026-11-16 - _Data Science Co-op_
-- **Checkly** - 2 role(s), latest 2026-12-01 - _Support Engineer (DevTools & AI Reliability, remote)_
 - **Enviva** - 2 role(s), latest 2026-12-02 - _Full Stack Microsoft Developer_
 - **Genworth** - 2 role(s), 2 intern, latest 2026-12-01 - _Data Analytics Intern_
 - **North Carolina's Electric Cooperatives** - 2 role(s), 2 intern, latest 2026-12-05 - _Data Analyst Intern_
-- **Prometheus Group** - 2 role(s), 2 intern, latest 2026-11-17 - _Web Development Intern_
-- **Forterra** - 1 role(s), 1 intern, latest 2026-11-16 - _Software Engineer Intern_
+- **Veradigm** - 2 role(s), 2 intern, latest 2026-12-11 - _Software Development Intern_
 - **Higharc** - 1 role(s), latest 2026-12-01 - _Software Engineer Tech Lead, Structural_
 - **PublicInput** - 1 role(s), latest 2026-12-01 - _Software Engineer II_
 
-### Pittsburgh (9)
-- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
-- **Duolingo** - 12 role(s), 8 intern, latest 2026-11-25 - _AI Research Engineer, New PhD Graduate _
-- **Agility Robotics** - 11 role(s), latest 2026-12-01 - _AI Research Engineer III_
-- **Carnegie Mellon University** - 9 role(s), 9 intern, latest 2026-11-16 - _Full-Stack Software Development Intern_
+### Pittsburgh (6)
+- **Atoms** - 18 role(s), 18 intern, latest 2026-12-11 - _Machine Learning Engineer Intern_
+- **Robert Bosch Venture Capital** - 10 role(s), 10 intern, latest 2026-12-07 - _Software Engineering Co-op_
 - **Latitude AI** - 7 role(s), latest 2026-12-02 - _Operations Data Analyst II (Contractor)_
-- **Fnbcorp** - 3 role(s), latest 2026-11-18 - _Manager of Data Science - Pittsburgh, PA_
-- **enGen** - 1 role(s), 1 intern, latest 2026-11-20 - _Data Engineer & Analyst Undergraduate Intern_
+- **Bosch Home Comfort** - 5 role(s), 5 intern, latest 2026-12-10 - _Multi-modal Sensing AI Research Intern_
+- **Creditgenie** - 3 role(s), latest 2026-12-09 - _Senior Software Engineer, Trust Platform_
 - **Keel Infrastructure** - 1 role(s), latest 2026-12-02 - _Head of AI Training & Enablement_
-- **Sheetz** - 1 role(s), 1 intern, latest 2026-11-18 - _Business Intelligence Analytics Intern_
 
-### Salt Lake City (5)
+### Salt Lake City (8)
+- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
 - **Motorola** - 10 role(s), 10 intern, latest 2026-11-24 - _CPE Software End-to-End Triage Intern - Summer 2027_
-- **Podium** - 7 role(s), 2 intern, latest 2026-12-03 - _AI Product Support Specialist - Enterprise_
 - **onX** - 6 role(s), latest 2026-11-24 - _Backend Engineer  III - Identity & Access Management_
-- **Smule** - 6 role(s), 6 intern, latest 2026-11-20 - _Applied Research Scientist Intern_
-- **Bread Financial** - 2 role(s), 2 intern, latest 2026-11-16 - _Software Engineer Intern_
+- **Podium** - 6 role(s), 2 intern, latest 2026-12-03 - _AI Product Support Specialist - Enterprise_
+- **Upbound** - 5 role(s), latest 2026-12-07 - _Senior Software Engineer - Enablement_
+- **Weave** - 2 role(s), latest 2026-12-10 - _Sr. Platform Engineer - Data Infrastructure_
+- **Western Governors University** - 1 role(s), 1 intern, latest 2026-12-11 - _Software Product Intern_
+- **WGU** - 1 role(s), 1 intern, latest 2026-12-11 - _Software Product Intern_
 
-### Portland (2)
-- **Garmin** - 23 role(s), 23 intern, latest 2026-12-02 - _Software Engineer Intern_
+### Portland (8)
+- **Garmin** - 21 role(s), 21 intern, latest 2026-12-02 - _Software Engineering Intern_
+- **Trimble** - 17 role(s), 17 intern, latest 2026-12-08 - _AI Developer Intern_
 - **onX** - 6 role(s), latest 2026-11-24 - _Backend Engineer  III - Identity & Access Management_
+- **Mksinst** - 4 role(s), latest 2026-12-02 - _Software Test Engineer_
+- **Schrödinger** - 4 role(s), latest 2026-12-11 - _Materials Science Machine Learning Scientist_
+- **Energy Solutions - USA** - 3 role(s), latest 2026-12-09 - _Software Engineer II (Hybrid - US)_
+- **Panthalassa ** - 3 role(s), latest 2026-12-08 - _Senior HPC Platform Engineer_
+- **Surveymonkey** - 1 role(s), latest 2026-12-11 - _Staff Data Scientist_
 
-### Phoenix (13)
-- **Axon** - 19 role(s), 2 intern, latest 2026-12-02 - _CMM Programmer (Onsite)_
+### Phoenix (11)
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Fluidstack** - 13 role(s), latest 2026-12-07 - _Software Engineer, Energy Management_
 - **Barkbus** - 12 role(s), latest 2026-11-30 - _Mobile Dog Groomer _
-- **itD Tech** - 9 role(s), latest 2026-12-02 - _Data Analyst V (6347)_
-- **Cirrus Logic** - 5 role(s), 5 intern, latest 2026-11-18 - _Embedded Firmware Engineer Intern_
-- **Cognite - AI for Industry** - 4 role(s), latest 2026-12-04 - _Director, Go-To-Market Systems & AI_
-- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
+- **Uhaul** - 5 role(s), 5 intern, latest 2026-12-08 - _Data Analyst Intern_
 - **Shamrock Foods Company** - 4 role(s), 4 intern, latest 2026-12-02 - _Data Analytics Engineer Intern_
-- **Vestwell** - 4 role(s), latest 2026-11-25 - _Associate, Software Engineer_
+- **Vestwell** - 3 role(s), latest 2026-11-25 - _Senior Software Engineer_
+- **Gd Ais** - 2 role(s), 2 intern, latest 2026-12-09 - _Network Developer Intern_
 - **Sundt** - 2 role(s), 2 intern, latest 2026-12-01 - _Data Engineering Intern_
-- **Gcu** - 1 role(s), latest 2026-12-02 - _K12 Educational Development - Data Analytics Student Worker (NFWS)_
 - **Grand Canyon Education** - 1 role(s), 1 intern, latest 2026-12-01 - _K12 Educational Development Intern - Data Analytics Student Worker_
-- **Travelhrportal** - 1 role(s), latest 2026-11-20 - _Senior Engineer - AWS Cloud Applications_
-- **Uplinq** - 1 role(s), 1 intern, latest 2026-11-19 - _Software Engineer Intern - ASU_
+- **Iridium** - 1 role(s), 1 intern, latest 2026-12-09 - _Data Engineering Intern_
 
-### Minneapolis (6)
+### Minneapolis (10)
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **AeroVironment** - 18 role(s), 18 intern, latest 2026-12-10 - _Software Engineer Intern_
 - **onX** - 6 role(s), latest 2026-11-24 - _Backend Engineer  III - Identity & Access Management_
-- **Graco** - 5 role(s), 1 intern, latest 2026-12-04 - _Embedded Software Engineer_
-- **Tactile Medical** - 5 role(s), 5 intern, latest 2026-12-04 - _Digital Firmware Engineer Intern_
-- **Inspire Medical Systems Inc.** - 2 role(s), latest 2026-12-02 - _Digital Product Owner - Mobile_
-- **Piper Sandler** - 2 role(s), 2 intern, latest 2026-11-19 - _Data Engineering Intern_
+- **Tactile Medical** - 6 role(s), 6 intern, latest 2026-12-04 - _Digital Firmware Engineer Intern_
+- **Ecolab** - 4 role(s), 1 intern, latest 2026-12-08 - _Sr Embedded Software Engineer_
+- **Allianz** - 3 role(s), 3 intern, latest 2026-12-11 - _Graduate Data Science Intern_
+- **Allegiantair** - 2 role(s), latest 2026-12-08 - _Business Intelligence Developer_
+- **Barr** - 1 role(s), latest 2026-12-09 - _Business Intelligence Engineer – Senior Level (Hybrid)_
 - **Colorfuel** - 1 role(s), 1 intern, latest 2026-12-04 - _Software Developer Intern_
+- **Pipersandler** - 1 role(s), latest 2026-11-25 - _DevOps Engineer_
 
-### Philadelphia (3)
+### Philadelphia (5)
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
 - **Veeva** - 15 role(s), latest 2026-11-24 - _Associate Software Engineer - 2027 Start Dates_
-- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
-- **Checkly** - 2 role(s), latest 2026-12-01 - _Support Engineer (DevTools & AI Reliability, remote)_
+- **ParetoHealth** - 5 role(s), 2 intern, latest 2026-12-11 - _Lead Data Scientist_
+- **Creditgenie** - 3 role(s), latest 2026-12-09 - _Senior Software Engineer, Trust Platform_
+- **Philadelphia Gas Works** - 2 role(s), 2 intern, latest 2026-12-11 - _Data Science Intern - Engineering Services_
 
-### Miami (11)
-- **Modmed** - 11 role(s), 1 intern, latest 2026-12-01 - _Software Engineering Intern_
-- **Hopper** - 8 role(s), latest 2026-11-19 - _Senior Data Scientist- Travel Tech _
-- **Vertiv** - 8 role(s), 8 intern, latest 2026-12-03 - _Data Analytics Intern_
-- **Schonfeld ** - 7 role(s), 4 intern, latest 2026-12-01 - _Senior Data Platform Engineer_
-- **Exowatt** - 6 role(s), 5 intern, latest 2026-11-23 - _Robotics & Physical AI Spring Intern (Miami)_
-- **TribalScale** - 6 role(s), latest 2026-11-20 - _AI Engineer - Agent Infrastructure & AI Workflow_
-- **Carnival Corporation** - 4 role(s), 4 intern, latest 2026-11-19 - _Data & AI Solutions Intern_
-- **G2I** - 3 role(s), latest 2026-11-22 - _Staff Software Engineer (AI Evals)_
+### Miami (7)
+- **Socure** - 6 role(s), latest 2026-12-11 - _Staff Backend Engineer_
 - **Harvard Companies** - 3 role(s), 3 intern, latest 2026-11-25 - _AI Engineer Intern_
+- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
+- **Pelico** - 2 role(s), latest 2026-12-07 - _DevOps Engineer_
+- **Alternative Funding Group (AFG)** - 1 role(s), latest 2026-12-10 - _Alternative Funding Group (AFG)_
 - **Leny** - 1 role(s), latest 2026-12-02 - _Leny_
 - **Opendoor** - 1 role(s), latest 2026-12-03 - _Opendoor_
 
-### Detroit / Ann Arbor (6)
-- **Zipline ** - 21 role(s), 4 intern, latest 2026-11-28 - _AI Tooling Software Engineer - Data Platform, Autonomy_
-- **Deepgram** - 9 role(s), latest 2026-12-01 - _Senior Data Scientist, Audio_
+### Detroit / Ann Arbor (7)
+- **Wayve** - 38 role(s), 2 intern, latest 2026-12-12 - _Staff / Senior Machine Learning Engineer, Reinforcement Learning_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Zipline ** - 20 role(s), 4 intern, latest 2026-11-28 - _AI Tooling Software Engineer - Data Platform, Autonomy_
+- **Deepgram** - 8 role(s), latest 2026-12-01 - _Research Staff, LLMs_
 - **Latitude AI** - 7 role(s), latest 2026-12-02 - _Operations Data Analyst II (Contractor)_
-- **Torc Robotics** - 6 role(s), latest 2026-11-19 - _Autonomy Software Integration Engineer II_
-- **Blue Cross Blue Shield of Michigan** - 4 role(s), 4 intern, latest 2026-11-19 - _Data Analytics Intern - HEDIS_
 - **Ally Financial** - 2 role(s), 2 intern, latest 2026-12-07 - _Technology Intern - Software Engineering_
+- **StockX** - 2 role(s), latest 2026-12-09 - _Senior Software Engineer, iOS - Discovery, Research & Catalog_
 
-### Columbus (9)
+### Columbus (7)
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
 - **Veeva** - 15 role(s), latest 2026-11-24 - _Associate Software Engineer - 2027 Start Dates_
+- **OCLC** - 11 role(s), 11 intern, latest 2026-12-09 - _Software Engineer Intern_
 - **First Resonance** - 10 role(s), 3 intern, latest 2026-12-03 - _Forward Deployed Software Engineer (San Francisco)_
-- **CAS** - 6 role(s), 6 intern, latest 2026-11-20 - _Business Data Analytics Intern - AI/ML Focus_
-- **Park National Bank** - 3 role(s), 3 intern, latest 2026-11-20 - _Data Engineering/Data Science Intern_
-- **Bread Financial** - 2 role(s), 2 intern, latest 2026-11-16 - _Software Engineer Intern_
 - **Abercrombie** - 1 role(s), latest 2026-12-02 - _Mobile Equipment Technician_
-- **River** - 1 role(s), latest 2026-11-17 - _Staff Platform Engineer_
+- **Immuta** - 1 role(s), latest 2026-12-11 - _Sr. Data Analytics Engineer_
 - **Roto** - 1 role(s), 1 intern, latest 2026-11-25 - _Creative Developer Intern_
-- **Worthington Enterprises** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Intern_
 
-### Nashville (6)
-- **Philips** - 6 role(s), 6 intern, latest 2026-11-23 - _AI Engineer Intern - Enterprise AI & Workflow Automation_
+### Nashville (8)
+- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Metropolis** - 10 role(s), latest 2026-12-10 - _Senior Software Engineer, AI Agentic Platform_
+- **Philips** - 5 role(s), 5 intern, latest 2026-11-23 - _AI & Analytics Analyst Intern_
 - **Lifeway** - 3 role(s), 3 intern, latest 2026-11-23 - _Summer Internship - Business Intelligence_
-- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
-- **Pillsburylaw** - 2 role(s), latest 2026-11-20 - _AI Solutions Specialist_
-- **ECM Tek** - 1 role(s), 1 intern, latest 2026-11-17 - _Developer Intern - Python Development_
+- **Built Technologies** - 2 role(s), latest 2026-12-07 - _Innovation Software Engineer 1_
+- **Checkr** - 2 role(s), latest 2026-12-02 - _Senior AI Growth Lead_
 - **Waste Management** - 1 role(s), 1 intern, latest 2026-12-01 - _Data Science Intern_
 
-### Other US (621)
-- **Signalfire** - 48 role(s), latest 2026-11-17 - _Staff Full Stack Software Engineer - VC Backed Startups_
-- **General Motors** - 41 role(s), 41 intern, latest 2026-12-04 - _Software Engineer Intern - Digital Product: Software Engineering_
-- **Micron Technology** - 32 role(s), 32 intern, latest 2026-11-29 - _AI Engineer Intern - SMAI TD AI Engineering Team_
-- **State Street** - 31 role(s), 31 intern, latest 2026-11-25 - _Agentic AI Engineer Intern_
-- **Garmin** - 23 role(s), 23 intern, latest 2026-12-02 - _Software Engineer Intern_
-- **Cisco** - 21 role(s), 21 intern, latest 2026-11-30 - _Software Engineer Intern, Embedded Systems II_
-- **Twenty** - 20 role(s), latest 2026-11-19 - _Applied AI Engineer_
-- **Axon** - 19 role(s), 2 intern, latest 2026-12-02 - _CMM Programmer (Onsite)_
-- **C3 AI** - 18 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
-- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
-- **Addepar** - 16 role(s), 6 intern, latest 2026-12-01 - _AI Engineer - AI Platform_
-- **Illinois Tool Works** - 16 role(s), 16 intern, latest 2026-11-23 - _Software Engineer Intern_
-- **Marvell** - 16 role(s), 16 intern, latest 2026-11-25 - _SRAM Software Engineer Intern_
-- **Upstart** - 16 role(s), 2 intern, latest 2026-12-03 - _Applied Scientist_
-- **AMD** - 15 role(s), 15 intern, latest 2026-11-24 - _AI Model Optimization & Software Engineer Intern/Co-op_
-- **Formlabs** - 15 role(s), 4 intern, latest 2026-11-19 - _Embedded Software Engineer - Entry Level_
+### Other US (650)
+- **Waymo** - 65 role(s), 40 intern, latest 2026-12-10 - _2027 Summer Intern, BS/MS, Machine Learning Engineer_
+- **L3Harris Technologies** - 42 role(s), 42 intern, latest 2026-12-08 - _Software Engineer Intern_
+- **Leidos** - 40 role(s), 40 intern, latest 2026-12-12 - _Software Developer Intern_
+- **General Motors** - 39 role(s), 39 intern, latest 2026-12-04 - _AI/ML Engineer Intern - Autonomous Vehicle: Simulation_
+- **Boston Scientific** - 35 role(s), 35 intern, latest 2026-12-08 - _Data Science Engineering Intern_
+- **Pinterest** - 34 role(s), 8 intern, latest 2026-12-08 - _Data Science Manager II, Search Quality & Intelligence_
+- **Rivian** - 26 role(s), 26 intern, latest 2026-12-10 - _Engineering Intern Co-op - Machine Learning Hardware_
+- **Clickhouse** - 23 role(s), latest 2026-12-10 - _Langfuse - Senior Backend Engineer (Remote)_
+- **Bose** - 22 role(s), 22 intern, latest 2026-12-11 - _Data Science Co-op - NLP & GenAI_
+- **Hewlett Packard Enterprise** - 22 role(s), 22 intern, latest 2026-12-10 - _Cloud Developer Intern_
+- **The Aerospace Corporation** - 22 role(s), 22 intern, latest 2026-12-08 - _Software Systems Engineer Intern - Acquisition_
+- **Toshiba Global Commerce Solutions - External** - 22 role(s), latest 2026-12-10 - _Front-End (UI) Platform Engineer-Retail Point of Sale Systems_
+- **DigitalOcean** - 21 role(s), latest 2026-12-11 - _Associate Cloud Support Engineer_
+- **Garmin** - 21 role(s), 21 intern, latest 2026-12-02 - _Software Engineering Intern_
+- **Airwallex** - 20 role(s), latest 2026-12-09 - _Staff Data Scientist, Algorithm, Growth_
+- **American Family Insurance Group** - 20 role(s), 20 intern, latest 2026-12-11 - _Generative AI Intern_
+- **Zipline ** - 20 role(s), 4 intern, latest 2026-11-28 - _AI Tooling Software Engineer - Data Platform, Autonomy_
+- **AeroVironment** - 18 role(s), 18 intern, latest 2026-12-10 - _Software Engineer Intern_
+- **LinkedIn Job Wrapping** - 18 role(s), latest 2026-12-08 - _AI applied Engineer_
+- **Zebra Technologies** - 18 role(s), 18 intern, latest 2026-12-11 - _Intern - AI_
+- **Rivian and Volkswagen Group Technologies** - 17 role(s), 17 intern, latest 2026-12-03 - _Embedded Systems Software Engineering Intern - January - August 2027_
+- **Trimble** - 17 role(s), 17 intern, latest 2026-12-08 - _AI Developer Intern_
+- **BILL** - 16 role(s), latest 2026-12-12 - _Senior Data & AI Automation Analyst_
+- **John Deere** - 15 role(s), 13 intern, latest 2026-12-10 - _Software Engineer Part-Time Student_
 - **Rockwell Automation** - 15 role(s), 15 intern, latest 2026-11-21 - _AI Software Engineering Co-op - 6 months - 8 months_
 - **Veeva** - 15 role(s), latest 2026-11-24 - _Associate Software Engineer - 2027 Start Dates_
-- **Applied Materials** - 14 role(s), 14 intern, latest 2026-11-28 - _Software Engineer Intern_
-- **Centene** - 14 role(s), 14 intern, latest 2026-12-01 - _AI Enablement Intern_
-- **Cohere** - 13 role(s), latest 2026-11-17 - _Member of Technical Staff, Search_
-- **GM financial** - 13 role(s), 13 intern, latest 2026-11-17 - _Data Science Intern_
-- **Intuitive** - 13 role(s), 8 intern, latest 2026-12-04 - _Software Engineer_
-- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
+- **Addepar** - 14 role(s), 6 intern, latest 2026-12-01 - _AI Engineer - AI Platform_
+- **Innovative Defense Technologies** - 13 role(s), 13 intern, latest 2026-12-08 - _Software Systems Engineer Intern_
+- **Johns Hopkins Applied Physics Laboratory** - 13 role(s), 13 intern, latest 2026-12-12 - _Space Exploration Software Engineer Intern - Embedded Applications_
 - **Parsons** - 13 role(s), 13 intern, latest 2026-12-04 - _Software Engineer Co-op_
-- **Redhorsecorp** - 13 role(s), latest 2026-12-04 - _AI Engineer_
-- **Simspace Corporation** - 13 role(s), latest 2026-12-03 - _Hybrid Infrastructure Engineer_
 - **Supabase** - 13 role(s), latest 2026-12-01 - _Storage Platform Engineer_
+- **Upstart** - 13 role(s), 1 intern, latest 2026-12-03 - _Applied Scientist_
 - **Barkbus** - 12 role(s), latest 2026-11-30 - _Mobile Dog Groomer _
+- **CareSource** - 12 role(s), 12 intern, latest 2026-11-30 - _AI Intern_
+- **DLH ** - 12 role(s), 2 intern, latest 2026-12-11 - _AI Process Automation Engineer - Security (Job 1534)_
+- **Illinois Tool Works** - 12 role(s), 12 intern, latest 2026-11-23 - _Software Engineer Intern_
 - **Jabil** - 12 role(s), 12 intern, latest 2026-12-03 - _Data Engineer Intern_
-- **Rivian and Volkswagen Group Technologies** - 12 role(s), 12 intern, latest 2026-12-03 - _Embedded Systems Software Engineering Intern - January - August 2027_
-- **Trm Labs** - 12 role(s), latest 2026-12-02 - _Senior Software Engineer, Data Infrastructure (RDBMS) _
-- **Agility Robotics** - 11 role(s), latest 2026-12-01 - _AI Research Engineer III_
-- **Apple** - 11 role(s), 11 intern, latest 2026-12-01 - _SoC Machine Learning Software Engineer Intern_
-- **Astreya** - 11 role(s), 4 intern, latest 2026-12-05 - _AI Infrastructure DC Design Engineer IV_
-- **Chamberlain** - 11 role(s), latest 2026-11-18 - _Lead Data Scientist_
-- **Constellation Brands** - 11 role(s), 11 intern, latest 2026-11-20 - _AI Enablement Intern_
-- **Honeywell** - 11 role(s), 11 intern, latest 2026-12-04 - _Software Engineer Co-op_
+- **M9 Solutions** - 12 role(s), latest 2026-12-11 - _Cloud Developer_
+- **Relativity Space** - 12 role(s), latest 2026-12-10 - _Infrastructure Engineer I_
+- **Armadin** - 11 role(s), 3 intern, latest 2026-12-10 - _Senior Red Team Operator, AI/LLM_
+- **Neros Technologies** - 11 role(s), 2 intern, latest 2026-12-07 - _Embedded Software Engineer III, Cameras_
 - **OpenSesame** - 11 role(s), 9 intern, latest 2026-12-02 - _AI Automation Engineer_
+- **Rescale** - 11 role(s), 9 intern, latest 2026-12-11 - _Software Engineer, Money Team_
+- **Samsung Semiconductor** - 11 role(s), 11 intern, latest 2026-12-08 - _Systems Software Engineering Intern_
 - **Scale AI** - 11 role(s), 2 intern, latest 2026-12-01 - _Applied AI Engineer_
+- **Sentilink** - 11 role(s), latest 2026-12-11 - _Senior Software Engineer, Product Security_
 - **Swarmaero** - 11 role(s), latest 2026-11-30 - _Software Engineer, Real-Time Generalist_
-- **Two Six Technologies** - 11 role(s), 2 intern, latest 2026-11-24 - _Lead DevOps Engineer_
-- **Anavationllc** - 10 role(s), latest 2026-11-23 - _AI Cloud Engineer_
-- **BETA Technologies** - 10 role(s), latest 2026-11-23 - _AI / ML Engineer, Advanced Concepts_
+- **Texas Instruments** - 11 role(s), 11 intern, latest 2026-12-10 - _Software Engineer Intern_
+- **ViaSat** - 11 role(s), 10 intern, latest 2026-12-11 - _Software Engineer Intern_
+- **Entrust** - 10 role(s), 6 intern, latest 2026-12-08 - _Senior Front End Engineer, Biometrics_
 - **First Resonance** - 10 role(s), 3 intern, latest 2026-12-03 - _Forward Deployed Software Engineer (San Francisco)_
-- **Higgsfieldai** - 10 role(s), latest 2026-11-27 - _Backend Software Engineer, Trust & Safety (Anti-Fraud)_
+- **Hercules** - 10 role(s), latest 2026-12-11 - _Staff Software Engineer, Product_
 - **LendingTree** - 10 role(s), latest 2026-12-04 - _Data Scientist, Insurance_
 - **Mayo Clinic** - 10 role(s), 8 intern, latest 2026-12-02 - _Artificial Intelligence and Informatics/Data Science Intern_
 - **Motorola** - 10 role(s), 10 intern, latest 2026-11-24 - _CPE Software End-to-End Triage Intern - Summer 2027_
-- **North Point Technology** - 10 role(s), latest 2026-12-04 - _Cloud Engineer - AWS GovCloud / Systems Administration (Top Secret Clearance Required)_
+- **Robert Bosch Venture Capital** - 10 role(s), 10 intern, latest 2026-12-07 - _Software Engineering Co-op_
 - **Signet Jewelers** - 10 role(s), 10 intern, latest 2026-11-30 - _Data Analytics Intern_
 - **Space Dynamics Laboratory** - 10 role(s), 10 intern, latest 2026-12-03 - _Software Engineer Intern - Software, AI, & Machine Learning_
-- **Tranetechnologies** - 10 role(s), latest 2026-11-22 - _Software Engineer_
-- **Vercel** - 10 role(s), latest 2026-11-30 - _Security Software Engineer, Detection & Response_
-- **Aerovect** - 9 role(s), latest 2026-11-18 - _Staff Software Engineer, Localization_
-- **Dataminr** - 9 role(s), latest 2026-12-05 - _Senior Research Scientist_
-- **Deepgram** - 9 role(s), latest 2026-12-01 - _Senior Data Scientist, Audio_
+- **Tripledot Studios** - 10 role(s), latest 2026-12-11 - _AI Game Creator (Art)_
+- **ŌURA** - 10 role(s), latest 2026-12-11 - _AI Productivity Senior Data Analyst_
+- **C3 AI** - 9 role(s), latest 2026-12-02 - _Associate Site Reliability Engineer/Site Reliability Engineer_
 - **Divergent** - 9 role(s), 4 intern, latest 2026-12-03 - _ CAE Principal Software Architect (Design)_
-- **Docker** - 9 role(s), latest 2026-12-04 - _Senior Software Engineer, AI Gateway_
 - **E2B** - 9 role(s), latest 2026-12-03 - _Software Engineer, Infrastructure_
-- **Echodyne Corp** - 9 role(s), latest 2026-11-23 - _Embedded Software Engineering Manager_
-- **Generalmotors** - 9 role(s), 9 intern, latest 2026-12-05 - _2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Ma_
-- **itD Tech** - 9 role(s), latest 2026-12-02 - _Data Analyst V (6347)_
-- **Legora** - 9 role(s), latest 2026-11-23 - _Software Engineer - Platform Team _
-- **Matx** - 9 role(s), latest 2026-11-23 - _Software Engineer - Kernels_
+- **Espace** - 9 role(s), latest 2026-12-08 - _Core Software Engineer_
+- **Fictiv** - 9 role(s), latest 2026-12-09 - _AI Ops Engineer_
+- **Higgsfieldai** - 9 role(s), latest 2026-11-27 - _Backend Software Engineer, Trust & Safety (Anti-Fraud)_
+- **i360technologies, Inc.** - 9 role(s), latest 2026-12-09 - _OIC Interface Developer_
+- **North Point Technology** - 9 role(s), latest 2026-12-04 - _Cloud Engineer - AWS GovCloud / Systems Administration (Top Secret Clearance Required)_
 - **Openloophealth** - 9 role(s), latest 2026-11-24 - _Director of AI Experience Design_
-- **Reflectionai** - 9 role(s), latest 2026-11-16 - _Member of Technical Staff - Safety_
-- **Schweitzer Engineering Laboratories** - 9 role(s), 9 intern, latest 2026-11-16 - _Software Engineer Intern_
-- **Anyone Ai** - 8 role(s), latest 2026-12-01 - _Senior Platform Engineer, Human Data_
-- **Arlo** - 8 role(s), latest 2026-11-21 - _Senior Developer - AI Developer Tools_
-- **Cadence Design Systems** - 8 role(s), 8 intern, latest 2026-11-23 - _Software Engineering Intern_
-- **Chainguard** - 8 role(s), latest 2026-12-03 - _Developer Outreach Lead - Bay Area_
+- **Samsung Research America Internship** - 9 role(s), 9 intern, latest 2026-12-10 - _2027 Spring/Summer Intern, Computer Vision_
+- **SixGen, Inc.** - 9 role(s), latest 2026-12-10 - _AI/ML Engineer-TS/SCI  & CI POLY_
+- **Systems Planning and Analysis** - 9 role(s), 9 intern, latest 2026-12-09 - _Data Engineer Intern_
+- **AMD** - 8 role(s), 8 intern, latest 2026-11-24 - _Applied Artificial Intelligence Engineering Intern - Hardware AI_
+- **Anavationllc** - 8 role(s), latest 2026-11-23 - _AI Cloud Engineer_
+- **Astera** - 8 role(s), latest 2026-12-11 - _Full-Stack Robotics & AI Engineer_
+- **BETA Technologies** - 8 role(s), 1 intern, latest 2026-11-23 - _AI / ML Engineer, Advanced Concepts_
+- **Code Metal** - 8 role(s), latest 2026-12-11 - _Forward Deployed Engineer, Modeling & Simulation_
 - **CoStar Group** - 8 role(s), 8 intern, latest 2026-12-04 - _Embedded Software Engineer Intern_
-- **Danaher** - 8 role(s), 8 intern, latest 2026-11-25 - _IT Data Analyst Intern_
-- **Great American Insurance Company** - 8 role(s), 8 intern, latest 2026-11-18 - _Catastrophe Modeling & Data Analytics Intern_
-- **GuidePoint Security** - 8 role(s), 3 intern, latest 2026-11-30 - _AI Security Engineer - North Central region (Remote in the U.S.)_
-- **Headway** - 8 role(s), latest 2026-11-16 - _Senior Data Engineer_
-- **Hopper** - 8 role(s), latest 2026-11-19 - _Senior Data Scientist- Travel Tech _
-- **National Interstate Insurance** - 8 role(s), 8 intern, latest 2026-11-18 - _Data Engineering Intern_
-- **Rackner** - 8 role(s), latest 2026-11-24 - _AI Engineer — Federal Health IT_
-- **Rivet** - 8 role(s), 1 intern, latest 2026-11-29 - _Senior Software Engineer, SLAM/VIO_
-- **SAS** - 8 role(s), 8 intern, latest 2026-11-16 - _Software Development and Testing Intern_
+- **Cotality** - 8 role(s), latest 2026-12-04 - _Sr. Professional, Business Intelligence Engineer_
+- **Deepgram** - 8 role(s), latest 2026-12-01 - _Research Staff, LLMs_
+- **Insperity** - 8 role(s), 3 intern, latest 2026-12-08 - _Software Engineer w/AI Enabled Experience_
+- **Jbtm** - 8 role(s), 1 intern, latest 2026-12-08 - _Software/Controls Engineering Intern_
+- **Shi** - 8 role(s), latest 2026-12-07 - _Software Engineer - Integration Center_
 - **Tessera Labs** - 8 role(s), 2 intern, latest 2026-12-03 - _Forward-Deployed Engineer_
-- **Uipath** - 8 role(s), 3 intern, latest 2026-12-03 - _Senior Applied Scientist _
-- **Vertiv** - 8 role(s), 8 intern, latest 2026-12-03 - _Data Analytics Intern_
-- **Via** - 8 role(s), latest 2026-12-02 - _Director of AI Engineering, Internal Products_
-- **Aptura** - 7 role(s), latest 2026-12-01 - _Radiologist - Chest CT Annotation - AI Project (USA)_
-- **Hippocratic%20Ai** - 7 role(s), latest 2026-12-02 - _Senior Fullstack Engineer, Reinforced Learning_
+- **VIA** - 8 role(s), latest 2026-12-02 - _Senior Agentic Software Engineer_
+- **Bristol Myers Squibb** - 7 role(s), 7 intern, latest 2026-12-11 - _Deep Learning & Foundation Models for Drug Discovery Intern_
+- **Chainguard** - 7 role(s), latest 2026-12-03 - _Developer Outreach Lead - Bay Area_
+- **Coder** - 7 role(s), latest 2026-12-07 - _Senior Software Engineer (Agentic Engineering, US)_
+- **Cowboyspace** - 7 role(s), 1 intern, latest 2026-12-09 - _Software Engineer_
+- **Danaher** - 7 role(s), 7 intern, latest 2026-11-25 - _Software Engineer Intern_
+- **Dataminr** - 7 role(s), latest 2026-12-04 - _Senior Research Scientist_
+- **Docker** - 7 role(s), latest 2026-12-04 - _Senior Software Engineer, AI Gateway_
+- **FormFactor** - 7 role(s), 7 intern, latest 2026-12-11 - _Electrical Design Automation Intern - AI & EDA Automation_
+- **G2** - 7 role(s), 2 intern, latest 2026-12-07 - _Software Engineering Director, Agentic Evaluations_
 - **ManTech** - 7 role(s), 7 intern, latest 2026-11-26 - _AI Workflow Intern_
+- **Mark43** - 7 role(s), latest 2026-12-10 - _Senior Front-End Engineer - CAD_
+- **Matx** - 7 role(s), latest 2026-11-23 - _Software Engineer - Kernels_
 - **MITRE** - 7 role(s), 7 intern, latest 2026-11-23 - _AI Engineering Intern_
 - **Nextgenfed** - 7 role(s), latest 2026-11-30 - _AI Instructor - Tier I_
-- **Oddball** - 7 role(s), latest 2026-11-22 - _Data Engineer_
-- **Radai** - 7 role(s), latest 2026-12-02 - _Senior Data Engineer_
-- **Sandboxaq** - 7 role(s), latest 2026-11-16 - _Senior Research Scientist, Magnets_
-- **Vultr** - 7 role(s), latest 2026-11-23 - _Linux Systems Administrator (3rd Shift)_
+- **Scanhealthplan** - 7 role(s), latest 2026-12-12 - _Senior Staff Software Engineer_
+- **Tapestry** - 7 role(s), 3 intern, latest 2026-12-02 - _Sr. Manager, Software Engineering - Infrastructure_
+- **Ursa Major** - 7 role(s), 4 intern, latest 2026-12-10 - _Director, Enterprise Systems & Software_
 - **Wurl** - 7 role(s), 4 intern, latest 2026-11-24 - _Data Engineering Intern (Remote)_
-- **1X** - 6 role(s), latest 2026-12-02 - _Senior DevOps Engineer _
-- **3Cloud** - 6 role(s), latest 2026-12-04 - _Architect - AI_
-- **Adjoe** - 6 role(s), 1 intern, latest 2026-11-23 - _Tech Director - Mobile (f/m/d)_
-- **Alteryx** - 6 role(s), latest 2026-11-20 - _Senior Software Engineer - Orchestration & Job Execution_
-- **Altice USA** - 6 role(s), 6 intern, latest 2026-11-16 - _Software Development Intern_
-- **Anduril** - 6 role(s), 6 intern, latest 2026-11-17 - _Firmware Engineer Intern_
+- **Adjoe** - 6 role(s), 1 intern, latest 2026-11-23 - _Senior iOS Developer (f/m/d)_
+- **Aptura** - 6 role(s), latest 2026-12-01 - _Private Equity AI Research Contributor_
 - **Arkansas Blue Cross** - 6 role(s), 6 intern, latest 2026-12-04 - _Federal Employee Program Developer Intern_
-- **Camunda** - 6 role(s), latest 2026-11-17 - _Full Stack Data Engineer_
+- **Betsson Group** - 6 role(s), latest 2026-12-11 - _Backend .NET Software Engineer - Campaigns & Rewards_
+- **Brigade Health** - 6 role(s), latest 2026-12-11 - _Geriatric Primary Care NP/PA (Mobile Practice)_
+- **Cadence Design Systems** - 6 role(s), 6 intern, latest 2026-11-23 - _AI / Agentic AI / GenAI Intern - IT_
 - **Constellation Energy** - 6 role(s), 6 intern, latest 2026-12-07 - _Quantitative Analytics & Data Science Intern_
 - **Crane Co.** - 6 role(s), 6 intern, latest 2026-12-07 - _Data Analytics Intern - IT programs_
-- **EQT Corporation** - 6 role(s), 3 intern, latest 2026-11-18 - _AI Engineer I/II/III_
-- **Five9** - 6 role(s), latest 2026-12-02 - _Manager, AI & Automation Solutions_
-- **Formenergy** - 6 role(s), latest 2026-12-03 - _Senior Data Analytics Engineer, Factory Software_
+- **Genesys** - 6 role(s), latest 2026-12-10 - _Sr. Engineer, Platform Engineering (Enterprise Applications)_
+- **GoFundMe** - 6 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern, Masters or PHD Summer 2027_
+- **Grow Therapy** - 6 role(s), 2 intern, latest 2026-12-11 - _Senior Data Analyst, Coverage & Payments_
 - **Grupo QuintoAndar** - 6 role(s), latest 2026-12-03 - _Grupo QuintoAndar_
-- **Honeywell Aerospace** - 6 role(s), 6 intern, latest 2026-11-20 - _AI Software Engineer Intern_
-- **HubSpot** - 6 role(s), latest 2026-12-02 - _Principal Machine Learning Engineer_
+- **Harness ** - 6 role(s), latest 2026-12-10 - _Cloud GTM Lead _
+- **Henryschein** - 6 role(s), latest 2026-12-03 - _Manager, Application Management, Global EPM Cloud Systems COE_
+- **Hyundai Motor Company** - 6 role(s), 6 intern, latest 2026-12-10 - _ADAS Software Engineer Intern_
+- **IDEMIA** - 6 role(s), 6 intern, latest 2026-12-10 - _Software Engineer Intern_
 - **Kayak** - 6 role(s), latest 2026-12-02 - _Senior JAVA Software Engineer, Ads_
 - **Kudu Dynamics** - 6 role(s), 6 intern, latest 2026-12-01 - _Software Engineering & AI Intern_
-- **Lincoln Property Company** - 6 role(s), latest 2026-12-04 - _AI Solutions ANalyst_
-- **Megazone** - 6 role(s), latest 2026-12-03 - _Full Stack Engineer_
+- **LabCorp** - 6 role(s), 6 intern, latest 2026-11-22 - _Agentic AI Developer Co-op_
+- **Legora** - 6 role(s), latest 2026-11-23 - _Staff Software Engineer - Platform Org _
 - **National Laboratory of the Rockies** - 6 role(s), 6 intern, latest 2026-11-23 - _Postdoctoral Researcher – Vision Machine Learning Intern_
-- **Nebius** - 6 role(s), 1 intern, latest 2026-12-02 - _Manager, ML Solutions Architecture - Token Factory_
-- **Northbeam** - 6 role(s), latest 2026-11-20 - _Data Scientist_
+- **Nebius** - 6 role(s), 1 intern, latest 2026-12-02 - _Principal Manager, ML Solutions Architecture - Token Factory_
 - **onX** - 6 role(s), latest 2026-11-24 - _Backend Engineer  III - Identity & Access Management_
-- **Openrouter** - 6 role(s), latest 2026-12-01 - _Software Engineer, Developer Products_
 - **Patronus AI, Inc.** - 6 role(s), latest 2026-11-21 - _Expert: Interactive Coding, Core Banking (Contract, Remote)_
-- **Philips** - 6 role(s), 6 intern, latest 2026-11-23 - _AI Engineer Intern - Enterprise AI & Workflow Automation_
+- **Rackner** - 6 role(s), latest 2026-11-24 - _AI Engineer — Federal Health IT_
+- **Radai** - 6 role(s), latest 2026-12-02 - _Senior Data Engineer_
+- **RF-SMART** - 6 role(s), 3 intern, latest 2026-12-08 - _AI Engineering Lead_
+- **Rsm** - 6 role(s), latest 2026-12-08 - _Infrastructure DevOps Senior Engineer 1_
+- **Seagate Technology** - 6 role(s), 6 intern, latest 2026-12-11 - _Software and Data Analytics Development Intern, AFM_
 - **Southern Farm Bureau Life Insurance** - 6 role(s), 6 intern, latest 2026-11-20 - _Data Analytics Intern_
-- **Starrcompanies** - 6 role(s), latest 2026-12-02 - _Senior IT Auditor - AI & Technology_
-- **Tapestry** - 6 role(s), 2 intern, latest 2026-12-02 - _Sr. Manager, Software Engineering - Infrastructure_
+- **Spear Ai** - 6 role(s), latest 2026-12-11 - _Meridian: Forward Deployed Infrastructure Engineer (Senior / Suitland, MD / Hybrid) [TS/SC_
 - **Tensorwave** - 6 role(s), 2 intern, latest 2026-12-04 - _Full Stack Engineer_
 - **The Toro Company** - 6 role(s), 6 intern, latest 2026-11-24 - _Ecommerce Data Analytics Intern_
-- **Torc Robotics** - 6 role(s), latest 2026-11-19 - _Autonomy Software Integration Engineer II_
-- **TribalScale** - 6 role(s), latest 2026-11-20 - _AI Engineer - Agent Infrastructure & AI Workflow_
-- **W.R. Berkley** - 6 role(s), 6 intern, latest 2026-12-02 - _Data Engineer Intern_
+- **Vultr** - 6 role(s), latest 2026-11-23 - _Linux Systems Administrator (3rd Shift)_
+- **6Sense** - 5 role(s), latest 2026-12-10 - _Sr. AI Engineer_
 - **Advanced Energy** - 5 role(s), 5 intern, latest 2026-12-04 - _Firmware Engineer Intern - Undergraduate_
-- **Akasa** - 5 role(s), latest 2026-12-05 - _Sr. Software Engineer, Backend_
-- **Anyscale** - 5 role(s), latest 2026-11-26 - _ Staff Software Engineer, Platform Infrastructure (Foundations)_
-- **Bcbsa** - 5 role(s), latest 2026-12-05 - _Lead Data Scientist_
+- **Alliedsolutions** - 5 role(s), latest 2026-12-11 - _Senior Data Engineer_
+- **Asana** - 5 role(s), 1 intern, latest 2026-12-10 - _Senior Staff Engineer, AI_
+- **Attain** - 5 role(s), latest 2026-12-09 - _Director of Site Reliability Engineering, Consumer_
+- **Bosch Home Comfort** - 5 role(s), 5 intern, latest 2026-12-10 - _Multi-modal Sensing AI Research Intern_
+- **C5MI Insight** - 5 role(s), latest 2026-12-09 - _Data & Analytics Architect_
 - **Clover Health** - 5 role(s), latest 2026-11-23 - _DRG Inpatient Coding Validator_
 - **Cognition** - 5 role(s), latest 2026-12-04 - _Research Engineer, Safety & Alignment_
-- **Crestwood Behavioral Health, Inc.** - 5 role(s), latest 2026-11-30 - _Mobile Crisis LVN_
-- **Disney** - 5 role(s), 5 intern, latest 2026-12-02 - _Product & Technology Software Engineering Intern_
+- **Dodmg** - 5 role(s), 1 intern, latest 2026-12-10 - _FPGA/ Firmware Engineering Manager_
 - **Ethos Life** - 5 role(s), latest 2026-11-23 - _Salesforce Developer_
-- **Graco** - 5 role(s), 1 intern, latest 2026-12-04 - _Embedded Software Engineer_
+- **Excellus BCBS** - 5 role(s), 5 intern, latest 2026-12-10 - _Software Engineering Intern_
+- **Godirect** - 5 role(s), latest 2026-12-08 - _Software Engineering Opportunities_
+- **Halter** - 5 role(s), latest 2026-12-09 - _Lead Machine Learning Engineer_
 - **Inductive Automation Llc** - 5 role(s), latest 2026-12-01 - _Senior Cloud Engineer I (IT, Remote)_
+- **Johnson Controls** - 5 role(s), 5 intern, latest 2026-12-10 - _Software Engineer Co-op_
 - **Kairos Power** - 5 role(s), latest 2026-12-02 - _Firmware Development Engineer_
-- **Lumentum** - 5 role(s), 3 intern, latest 2026-11-17 - _Internship - Data Science & Analytics_
+- **Legend Biotech US** - 5 role(s), 3 intern, latest 2026-12-10 - _Data Science, Omics Intern_
+- **LeoLabs, Inc.** - 5 role(s), latest 2026-12-08 - _Embedded Software Engineer-PIPELINE_
+- **Livekit** - 5 role(s), latest 2026-12-10 - _Senior Infrastructure Engineer_
+- **Loft Federal** - 5 role(s), latest 2026-12-10 - _Cloud Infrastructure Engineer_
 - **Lyceum** - 5 role(s), latest 2026-11-30 - _Member of Technical Staff, Inference_
-- **Moog** - 5 role(s), 5 intern, latest 2026-12-02 - _Software Engineer Intern_
-- **National Information Solutions Cooperative (NISC)** - 5 role(s), latest 2026-12-02 - _Senior C#/.NET Developer_
-- **Nelnet** - 5 role(s), 5 intern, latest 2026-11-20 - _IT Software Engineer Intern_
-- **NetApp** - 5 role(s), 5 intern, latest 2026-11-14 - _Software Engineer Intern_
+- **Man Group** - 5 role(s), latest 2026-11-24 - _Senior Full-Stack Engineer_
 - **Noblis** - 5 role(s), 5 intern, latest 2026-11-25 - _Data Science and Innovation Intern_
 - **Oceaneering** - 5 role(s), 5 intern, latest 2026-12-01 - _3D Subsea Simulator Software Intern_
-- **Prove** - 5 role(s), latest 2026-12-04 - _Lead Data Engineer_
-- **Skyworks** - 5 role(s), 5 intern, latest 2026-11-24 - _Software Engineer Intern - Software R&D_
+- **Openrouter** - 5 role(s), latest 2026-12-01 - _Software Engineer, Developer Products_
+- **ParetoHealth** - 5 role(s), 2 intern, latest 2026-12-11 - _Lead Data Scientist_
+- **Pathward, N.A. ** - 5 role(s), latest 2026-12-08 - _BI Software Engineer II (Req 1336)_
+- **Philips** - 5 role(s), 5 intern, latest 2026-11-23 - _AI & Analytics Analyst Intern_
+- **QTS** - 5 role(s), 5 intern, latest 2026-12-09 - _People Services Data Analytics Intern_
+- **Quantum Space** - 5 role(s), latest 2026-12-08 - _Flight Software Engineer I_
+- **Rain Technologies** - 5 role(s), latest 2026-12-09 - _Senior Backend Engineer_
+- **Sailorhealth** - 5 role(s), latest 2026-12-07 - _Founding Data & Analytics Engineer (NYC)_
+- **Shure** - 5 role(s), 5 intern, latest 2026-12-07 - _Embedded Software Intern_
 - **Starbridge** - 5 role(s), latest 2026-12-01 - _Senior Security & Infrastructure Engineer_
-- **Tilthq** - 5 role(s), latest 2026-11-17 - _Senior Data Scientist, Methodologies_
+- **Stifel** - 5 role(s), 5 intern, latest 2026-12-09 - _Data Analyst Intern_
 - **Total Quality Logistics** - 5 role(s), 5 intern, latest 2026-11-25 - _Software Development Intern_
+- **Upbound** - 5 role(s), latest 2026-12-07 - _Senior Software Engineer - Enablement_
+- **Vast** - 5 role(s), latest 2026-12-11 - _Avionics Test Software Engineer_
 - **Vetcove** - 5 role(s), latest 2026-12-01 - _Staff Developer Experience Engineer_
 - **West Bend Insurance** - 5 role(s), 5 intern, latest 2026-12-01 - _IT Data Engineer Intern_
-- **Western Digital** - 5 role(s), 5 intern, latest 2026-11-18 - _Recording Electronics Data Analytics & Optimization Co-op_
 - **Wex** - 5 role(s), 5 intern, latest 2026-11-30 - _Software Engineer Intern - Enterprise Data & Systems - Salesforce & Snowflake_
 - **Wikimedia Foundation** - 5 role(s), 2 intern, latest 2026-12-02 - _Senior Site Reliability Engineer_
-- **Alpaca ** - 4 role(s), latest 2026-11-19 - _AI Security Engineer_
+- **Acxiomllc** - 4 role(s), latest 2026-11-24 - _AI Workflow Enablement - Sr Manager_
+- **Archer** - 4 role(s), latest 2026-12-12 - _Senior AI Research Engineer_
 - **ARCO Companies** - 4 role(s), latest 2026-12-04 - _AI Solutions Analyst _
 - **Armada** - 4 role(s), latest 2026-12-03 - _Field CTO, AI Factory_
-- **Attain Partners** - 4 role(s), 2 intern, latest 2026-11-17 - _Migration & Integration Developer (Higher Education / Advancement)_
+- **AstraZeneca** - 4 role(s), 4 intern, latest 2026-12-10 - _Manufacturing Digital and AI Intern_
 - **BeyondTrust** - 4 role(s), latest 2026-12-03 - _Cloud Network Engineer_
 - **Carrier Global** - 4 role(s), 4 intern, latest 2026-11-25 - _Software Engineer Intern_
 - **Cell Signaling Technology** - 4 role(s), latest 2026-12-01 - _AI Engineer _
 - **Charge Robotics** - 4 role(s), latest 2026-12-02 - _Senior Robotics Software Engineer_
 - **Chick-fil-A** - 4 role(s), 4 intern, latest 2026-12-04 - _Digital Transformation and Technology Software Engineer Intern - Summer 2027_
+- **Coalition, Inc.** - 4 role(s), latest 2026-12-10 - _Embedded AI Builder_
 - **ConnectPrep** - 4 role(s), 4 intern, latest 2026-11-25 - _Data Analyst Intern_
 - **Counterpart Health** - 4 role(s), latest 2026-11-23 - _Manager, Coding and Billing Practice Performance_
-- **Dave** - 4 role(s), latest 2026-12-01 - _Lead Machine Learning Scientist_
-- **Directsupply** - 4 role(s), 1 intern, latest 2026-11-26 - _AI Engineer_
-- **Fieldguide** - 4 role(s), latest 2026-11-24 - _Business process, SOX Manager/Senior Manager and AI Specialist - Contractor_
-- **Figure Lending** - 4 role(s), latest 2026-12-02 - _Senior Applied Scientist, Property Analytics_
-- **Gorbel** - 4 role(s), 3 intern, latest 2026-12-03 - _ERP Programmer Analyst_
+- **Dark Wolf Solutions** - 4 role(s), latest 2026-12-10 - _Cloud Operations Support Specialist (Tier 2)_
+- **Ecolab** - 4 role(s), 1 intern, latest 2026-12-08 - _Sr Embedded Software Engineer_
+- **Ensemblehp** - 4 role(s), latest 2026-12-09 - _Engineer, Software_
+- **Figure Lending** - 4 role(s), latest 2026-12-02 - _Principal AI Engineer_
+- **Firefly Aerospace** - 4 role(s), 4 intern, latest 2026-12-07 - _Software Engineering Intern_
+- **Formenergy** - 4 role(s), latest 2026-12-03 - _Senior Data Analytics Engineer, Factory Software_
+- **Gainsight** - 4 role(s), latest 2026-12-03 - _Staff AI Security Architect_
+- **Gorbel** - 4 role(s), 3 intern, latest 2026-12-02 - _ERP Programmer Analyst_
 - **Goteleport** - 4 role(s), latest 2026-11-25 - _Staff Backend Engineer - Infrastructure Access - US_
+- **IDEMIA North America** - 4 role(s), 4 intern, latest 2026-12-07 - _Cloud Software Engineering Intern_
+- **Imagineart** - 4 role(s), latest 2026-12-09 - _Senior Backend Engineer_
+- **Imprint** - 4 role(s), latest 2026-12-11 - _Software BE Engineer - Payments & Messaging_
 - **Intermountain Healthcare** - 4 role(s), 4 intern, latest 2026-11-30 - _AI/ML Engineer Intern_
-- **Keycard Labs** - 4 role(s), latest 2026-11-18 - _Software Engineer, SDK_
 - **Kiewit** - 4 role(s), 4 intern, latest 2026-11-25 - _Machine Learning Intern, Kiewit Data Services_
-- **Kpler** - 4 role(s), latest 2026-11-27 - _Data Engineer (Natural Gas)_
-- **Langan Engineering & Environmental Services** - 4 role(s), latest 2026-11-18 - _Data Scientist - SAC_
-- **Man Group** - 4 role(s), latest 2026-11-24 - _Senior Full-Stack Engineer_
-- **Motive** - 4 role(s), latest 2026-11-19 - _Data Analyst II_
-- **Mudflap** - 4 role(s), latest 2026-12-03 - _Senior Data Scientist, Product _
+- **Launch Potato** - 4 role(s), latest 2026-12-10 - _Senior Engineer, Backend_
+- **Megazone** - 4 role(s), latest 2026-12-03 - _Full Stack Engineer_
+- **Mksinst** - 4 role(s), latest 2026-12-02 - _Software Test Engineer_
+- **National Information Solutions Cooperative (NISC)** - 4 role(s), latest 2026-12-02 - _Senior C#/.NET Developer_
+- **Nava PBC** - 4 role(s), latest 2026-12-08 - _Senior Infrastructure Manager (Cloud Hosting)_
 - **Netskope** - 4 role(s), latest 2026-12-01 - _Cloud Systems Engineer_
-- **OpenEye** - 4 role(s), latest 2026-11-19 - _Department Administrator, Software Engineering_
-- **Palmetto Clean Technology** - 4 role(s), latest 2026-11-18 - _Director, Data & AI _
+- **Northbeam** - 4 role(s), latest 2026-11-20 - _Data Scientist_
+- **Owner** - 4 role(s), latest 2026-12-10 - _Senior/Staff Software Engineer, Guest Lifecycle & Loyalty_
 - **Parallelwireless** - 4 role(s), latest 2026-11-24 - _Senior AI-Driven 4G PHY Software Engineer_
-- **Pinecone** - 4 role(s), latest 2026-11-19 - _Staff Developer Advocate _
-- **Plantingspace** - 4 role(s), latest 2026-12-01 - _Backend Software Engineering _
-- **Posthog** - 4 role(s), latest 2026-12-01 - _Site Reliability Engineer (US - Pacific/mountain time)_
+- **Placer.ai** - 4 role(s), latest 2026-12-01 - _Senior Backend Engineer - Data_
+- **Protege** - 4 role(s), latest 2026-11-24 - _Forward Deployed Engineer, Healthcare_
+- **Quora** - 4 role(s), latest 2026-12-08 - _Senior Software Engineer - Infrastructure Security (Remote)_
 - **Render** - 4 role(s), latest 2026-11-25 - _Software Engineer, Network Infrastructure_
 - **Reolink** - 4 role(s), latest 2026-12-03 - _Algorithms & LLM Specialist_
 - **Reyes Coca-Cola** - 4 role(s), 4 intern, latest 2026-12-03 - _Data Science Intern_
-- **Runpod** - 4 role(s), latest 2026-11-30 - _Senior Full Stack Security Engineer (Application & Product)_
-- **Sallie Mae** - 4 role(s), 4 intern, latest 2026-11-18 - _Data Science and Engineering Intern_
-- **Sash** - 4 role(s), latest 2026-11-20 - _Research Engineer / Research Scientist, Zero-Knowledge Verification_
+- **SentinelOne** - 4 role(s), latest 2026-12-11 - _Principal AI Architect_
+- **Solace** - 4 role(s), latest 2026-12-10 - _Senior Full Stack Engineer_
 - **Solidigm** - 4 role(s), 4 intern, latest 2026-12-03 - _AI Software Engineer Intern_
+- **Southwest Power Pool** - 4 role(s), 4 intern, latest 2026-12-10 - _Operations Developer Intern_
+- **StackAdapt** - 4 role(s), latest 2026-12-10 - _Senior Software Engineer, Bidding_
+- **State of North Carolina** - 4 role(s), 4 intern, latest 2026-12-10 - _Data Science Intern_
 - **State of Wisconsin Investment Board** - 4 role(s), 4 intern, latest 2026-12-01 - _Data Analytics Engineering Intern_
-- **Stevens Capital Management LP** - 4 role(s), 1 intern, latest 2026-12-04 - _C++ Market Data Feeds Developer_
-- **Telnyx** - 4 role(s), latest 2026-11-20 - _Developer Advocate, Edge & IoT_
 - **Truckstop** - 4 role(s), latest 2026-11-30 - _Salesforce Developer_
-- **Trustpilot ** - 4 role(s), latest 2026-12-01 - _Data Analyst - Trust_
-- **Valar Atomics** - 4 role(s), latest 2026-11-18 - _AI Security Engineer (AppSec, Cloud & On-Premises) _
-- **Virtru** - 4 role(s), latest 2026-11-18 - _Forward Deployed Engineer - Security Clearance Required_
 - **W.W. Grainger** - 4 role(s), 4 intern, latest 2026-12-01 - _Applied Machine Learning Intern - Applied Machine Learning_
-- **AEVEX** - 3 role(s), latest 2026-11-30 - _Software Engineer 3_
+- **Allianz** - 3 role(s), 3 intern, latest 2026-12-11 - _Graduate Data Science Intern_
+- **Amainc** - 3 role(s), latest 2026-12-08 - _Materials Research Engineer_
 - **Amber** - 3 role(s), latest 2026-11-30 - _DevOps Engineer (F/M/*)_
-- **Applied Research Associates** - 3 role(s), 3 intern, latest 2026-11-21 - _Software Engineer Intern_
-- **Ardent** - 3 role(s), latest 2026-11-19 - _Geospatial Application Developer_
-- **Aristocrat** - 3 role(s), latest 2026-12-02 - _AI/ML Engineer_
-- **Augmodo** - 3 role(s), latest 2026-11-29 - _Software Engineer, Data Intelligence_
-- **Backblaze External Website** - 3 role(s), latest 2026-11-19 - _AI Specialist & Executive Program Lead_
+- **Amgen** - 3 role(s), 3 intern, latest 2026-12-07 - _Graduate Intern Computational Biology (Summer 2027)_
+- **Anyscale** - 3 role(s), latest 2026-11-26 - _Forward Deployed Engineer - AI/ML Platforms_
+- **ApexIT** - 3 role(s), latest 2026-12-08 - _Oracle Cloud CX Architect - DCS & Service_
+- **Aptima** - 3 role(s), 3 intern, latest 2026-12-09 - _AI Engineer Intern_
+- **Axcelis** - 3 role(s), 3 intern, latest 2026-12-08 - _Data Scientist Co-op_
 - **Calico Labs** - 3 role(s), 3 intern, latest 2026-12-02 - _Machine Learning for Molecule Design Intern_
 - **Capital Blue Cross** - 3 role(s), 3 intern, latest 2026-12-06 - _Data Science, Analytics & AI Intern_
+- **Cardinalhealth** - 3 role(s), latest 2026-12-07 - _AI Productivity Solutions Engineer_
 - **CesiumAstro** - 3 role(s), 3 intern, latest 2026-11-23 - _Embedded Software Engineer Intern_
-- **Clickup** - 3 role(s), latest 2026-11-20 - _Manager, Software Engineering - Developer Experience_
 - **Clubhouse** - 3 role(s), latest 2026-12-04 - _🎉 Backend Engineer, Engagement_
-- **CoLab Software** - 3 role(s), latest 2026-11-19 - _Senior Cloud Architect _
 - **Daikin Comfort** - 3 role(s), 3 intern, latest 2026-11-21 - _Data Analyst Intern_
 - **Dairyland Power Cooperative** - 3 role(s), 3 intern, latest 2026-11-30 - _Software Engineer Intern_
-- **DEFCON AI** - 3 role(s), latest 2026-11-20 - _ML Engineer, Retrieval & Grounded Generation _
+- **DataCamp** - 3 role(s), latest 2026-12-07 - _Curriculum Manager - Software Engineering_
+- **Dave** - 3 role(s), latest 2026-12-01 - _Lead Machine Learning Scientist_
 - **DEPT®** - 3 role(s), latest 2026-12-01 - _DevOps Engineer_
 - **Digital Control** - 3 role(s), 3 intern, latest 2026-11-26 - _Software Engineer Intern_
 - **DuckDuckGo - we are looking for candidates that are excited** - 3 role(s), latest 2026-12-01 - _DuckDuckGo - we are looking for candidates that are excited to join us on a mission to rai_
-- **Dxctechnology** - 3 role(s), 3 intern, latest 2026-12-05 - _Business Intelligence (BI) Intern - 2027_
-- **Extend** - 3 role(s), latest 2026-11-19 - _Senior AI Software Engineer, AI Enablement_
-- **Flox** - 3 role(s), latest 2026-11-17 - _Member of Technical Staff, Infrastructure & Operations_
-- **G2I** - 3 role(s), latest 2026-11-22 - _Staff Software Engineer (AI Evals)_
-- **Garner Health** - 3 role(s), latest 2026-11-18 - _Senior Staff Site Reliability Engineer_
-- **Greatamerica** - 3 role(s), latest 2026-12-02 - _Principal Platform Engineer_
-- **Honeycomb.io** - 3 role(s), latest 2026-11-30 - _Forward Deployed Engineer _
+- **Energy Solutions - USA** - 3 role(s), latest 2026-12-09 - _Software Engineer II (Hybrid - US)_
+- **Fieldguide** - 3 role(s), latest 2026-11-24 - _Business process, SOX Manager/Senior Manager and AI Specialist - Contractor_
 - **Honor** - 3 role(s), latest 2026-12-03 - _Senior Staff Platform Engineer - Infra + DevOps_
+- **Idaho National Laboratory** - 3 role(s), 3 intern, latest 2026-12-10 - _Software Engineering Intern, Java/API Development for Neutronics Code_
 - **Iovance Biotherapeutics** - 3 role(s), latest 2026-11-24 - _AI Strategist, Clinical & R&D_
 - **Jewelers Mutual Group** - 3 role(s), 3 intern, latest 2026-11-20 - _Data Science Intern_
-- **Lean TECHniques** - 3 role(s), 3 intern, latest 2026-11-17 - _Software Engineer Intern_
+- **Legend Biotech** - 3 role(s), 3 intern, latest 2026-12-10 - _Data Science, Omics Intern_
 - **Lifeway** - 3 role(s), 3 intern, latest 2026-11-23 - _Summer Internship - Business Intelligence_
 - **Lilt Production** - 3 role(s), latest 2026-12-03 - _Technical Reviewer (AI/ML & Cybersecurity) – Website Localization_
+- **Lowes Foods Grocery Stores** - 3 role(s), 3 intern, latest 2026-12-09 - _Data Analytics Intern - Merchandising - Trend Development_
 - **MariaDB plc** - 3 role(s), latest 2026-11-24 - _Principal Software Engineer - Developer Tools_
-- **Marias Technology** - 3 role(s), 3 intern, latest 2026-11-20 - _Software Developer Intern_
-- **MEMX** - 3 role(s), 2 intern, latest 2026-11-25 - _Software Engineer, Core Software Engineering (2PM - 10PM)_
-- **Mitratech** - 3 role(s), latest 2026-12-04 - _Senior Director, AI Platform_
+- **Mill** - 3 role(s), 2 intern, latest 2026-12-09 - _Computer Vision Intern, Fall/Winter 2026_
 - **Mom's Meals** - 3 role(s), 3 intern, latest 2026-11-20 - _Data Analytics Intern_
 - **Morgan & Morgan, P.A.** - 3 role(s), latest 2026-11-20 - _Case Developer _
+- **Mozilla** - 3 role(s), latest 2026-12-10 - _Senior Machine Learning Engineer_
+- **Mudflap** - 3 role(s), latest 2026-12-03 - _Senior Data Scientist, Product _
 - **NCR Voyix** - 3 role(s), 2 intern, latest 2026-12-07 - _Software Engineer Fellow_
-- **Nimble Gravity** - 3 role(s), latest 2026-12-01 - _Director Data & AI_
-- **Ohalo** - 3 role(s), latest 2026-11-27 - _Seed Production Research Scientist (Conditioning & Seed Enhancement)_
+- **Newtonx** - 3 role(s), latest 2026-12-09 - _Senior DevOps Engineer_
+- **Nimble Gravity** - 3 role(s), latest 2026-12-01 - _Director, Data & AI_
+- **nLIGHT** - 3 role(s), 3 intern, latest 2026-12-10 - _Software Engineer Intern_
 - **OpenRent** - 3 role(s), latest 2026-12-02 - _OpenRent_
-- **Optimum (Altice USA)** - 3 role(s), 3 intern, latest 2026-11-16 - _DevOps Toolchain Intern_
-- **P 1%20Ai** - 3 role(s), latest 2026-12-04 - _Forward Deployed Engineer_
-- **Pacific Fusion** - 3 role(s), 3 intern, latest 2026-11-16 - _Summer 2027 HPC/DevOps Engineering Intern_
-- **Park National Bank** - 3 role(s), 3 intern, latest 2026-11-20 - _Data Engineering/Data Science Intern_
+- **Parallel Systems** - 3 role(s), 2 intern, latest 2026-12-11 - _Senior Machine Learning/Computer Vision Engineer_
+- **PatientPoint** - 3 role(s), 2 intern, latest 2026-12-08 - _Engineering Manager, Android & Device Platforms_
+- **Patrianna** - 3 role(s), latest 2026-11-26 - _CRM & Economy Manager, Mobile Gaming_
+- **Paxos** - 3 role(s), latest 2026-12-11 - _Senior Software Engineer, Identity & Experience_
+- **PlantingSpace** - 3 role(s), latest 2026-12-01 - _PlantingSpace_
 - **Playlab** - 3 role(s), latest 2026-11-28 - _Staff Applied AI Engineer_
-- **Protege** - 3 role(s), latest 2026-11-24 - _Forward Deployed Engineer, Healthcare_
+- **Propio Language Services** - 3 role(s), 3 intern, latest 2026-12-09 - _Software Engineer Intern_
 - **Radar Labs** - 3 role(s), latest 2026-12-01 - _Radar Labs_
-- **Revvity** - 3 role(s), 3 intern, latest 2026-11-26 - _Software Engineer Intern - In Vivo Imaging_
 - **Ruby Labs** - 3 role(s), latest 2026-12-04 - _Senior Data Analyst_
+- **Runpod** - 3 role(s), latest 2026-11-30 - _Senior Full Stack Security Engineer (Application & Product)_
 - **Sidekick Labs** - 3 role(s), latest 2026-12-01 - _Sidekick Labs_
-- **SRI International** - 3 role(s), 3 intern, latest 2026-11-17 - _Embedded Software Engineering Co-op_
+- **Spscommerce** - 3 role(s), latest 2026-12-11 - _Senior Software Engineer_
+- **Squarespace** - 3 role(s), latest 2026-12-10 - _Senior Manager, Data Science and Machine Learning_
 - **Stellar Science** - 3 role(s), 3 intern, latest 2026-12-02 - _Scientific Software Developer Co-op_
 - **Sumble** - 3 role(s), latest 2026-12-01 - _Sumble_
-- **Swib** - 3 role(s), 1 intern, latest 2026-12-02 - _Data Scientist Intern_
-- **Syngenta Group** - 3 role(s), 3 intern, latest 2026-11-18 - _Data Scientist Intern_
-- **Thrivent** - 3 role(s), 3 intern, latest 2026-11-30 - _Associate Software Engineer Intern_
-- **UASI** - 3 role(s), latest 2026-11-19 - _Coding and Client Manager_
-- **Universe** - 3 role(s), latest 2026-11-23 - _Junior AI Motion Designer _
-- **Valon** - 3 role(s), latest 2026-11-16 - _Senior Cloud Infrastructure Engineer_
-- **Virtahealth** - 3 role(s), latest 2026-11-20 - _Senior Software Engineer - Client Lifecycle_
+- **Teradyne** - 3 role(s), 3 intern, latest 2026-12-09 - _Software Engineering Intern_
+- **TextNow, Inc.** - 3 role(s), latest 2026-12-11 - _Data Scientist_
+- **Textron** - 3 role(s), 3 intern, latest 2026-12-07 - _Industrial Software Engineer Intern_
+- **Topstep** - 3 role(s), latest 2026-12-08 - _Junior Software Development Engineer in Test (SDET)_
+- **TraceLink, Inc** - 3 role(s), latest 2026-12-07 - _Applied Research Scientist, AI Agents_
+- **Universal Health Services** - 3 role(s), 3 intern, latest 2026-12-10 - _Software Engineer Intern_
+- **VT Industries** - 3 role(s), 3 intern, latest 2026-12-11 - _Software Development Intern_
 - **ZOLL Medical** - 3 role(s), 3 intern, latest 2026-11-24 - _Software Engineer Intern_
-- **8th Light** - 2 role(s), latest 2026-12-03 - _Lead Software Engineer (Remote)_
 - **Acuity Insurance** - 2 role(s), 2 intern, latest 2026-11-21 - _Data Analytics Intern - Data Science_
-- **AffirmedRx, PBC** - 2 role(s), latest 2026-11-19 - _Data Scientist _
+- **Adapty Io** - 2 role(s), latest 2026-12-10 - _Developer Advocate (France)_
 - **AFL** - 2 role(s), 2 intern, latest 2026-11-20 - _Business Intelligence Co-op_
+- **ALBERT** - 2 role(s), latest 2026-12-10 - _ALBERT_
+- **Allegiantair** - 2 role(s), latest 2026-12-08 - _Business Intelligence Developer_
+- **Allen Integrated Solutions** - 2 role(s), latest 2026-12-07 - _Software Developer II - #958_
 - **AlphaSense** - 2 role(s), latest 2026-12-01 - _Head of People AI & Automation_
-- **Apex** - 2 role(s), 2 intern, latest 2026-11-25 - _Flight Software Engineer Intern_
+- **Amentum** - 2 role(s), 2 intern, latest 2026-12-10 - _Immersive Imagery Software/Hardware Lab Development Intern_
 - **Aptima Inc. (All Jobs)** - 2 role(s), 2 intern, latest 2026-11-25 - _Software Engineer Intern_
-- **Arc Boat Company** - 2 role(s), 1 intern, latest 2026-12-01 - _Cloud Developer Security Operations Engineer_
 - **ArtCraft** - 2 role(s), latest 2026-12-03 - _ArtCraft_
 - **ARX Robotics GmbH** - 2 role(s), latest 2026-11-25 - _Junior ⁠Software Service Engineer   _
-- **Ascertain** - 2 role(s), latest 2026-11-17 - _Forward Deployed Engineer_
-- **Aspentech** - 2 role(s), 1 intern, latest 2026-11-19 - _Sr Software Quality Engineer (Exp w/ AI in Quality)_
-- **Aura** - 2 role(s), latest 2026-11-18 - _Lead Software Engineer, Applied AI_
+- **Ascension** - 2 role(s), 2 intern, latest 2026-12-10 - _Data Science Intern_
+- **Aspire Health and Community Services** - 2 role(s), latest 2026-12-10 - _Mobile Crisis Clinician_
+- **Augmodo** - 2 role(s), latest 2026-11-29 - _Computer Vision Engineer – Edge & Pipeline_
+- **Bayesian Health** - 2 role(s), 2 intern, latest 2026-12-09 - _Data Science Intern_
 - **Best Egg** - 2 role(s), 2 intern, latest 2026-11-25 - _Software Engineer Intern_
 - **BEUMER Group** - 2 role(s), 2 intern, latest 2026-11-24 - _AI Development Intern_
-- **Bexar** - 2 role(s), latest 2026-11-21 - _MAC Senior Research Data Analyst_
-- **bioMérieux** - 2 role(s), 2 intern, latest 2026-11-16 - _Data Science Co-op_
-- **Bissell** - 2 role(s), 2 intern, latest 2026-11-17 - _AI & Automation Intern_
 - **Breeze Airways** - 2 role(s), 2 intern, latest 2026-12-01 - _Data Science Intern_
 - **By Light Professional IT Services** - 2 role(s), 2 intern, latest 2026-12-01 - _AI Intern_
-- **Canonical** - 2 role(s), latest 2026-11-18 - _Engineering Manager - Developer Tools (Starcraft)_
-- **Carrot** - 2 role(s), latest 2026-12-02 - _Software Engineer_
-- **Checkly** - 2 role(s), latest 2026-12-01 - _Support Engineer (DevTools & AI Reliability, remote)_
-- **Chorus Innovations** - 2 role(s), latest 2026-11-19 - _Senior Data Engineer_
-- **Circle** - 2 role(s), latest 2026-11-26 - _Manager, Software Engineering, Platform Engineering_
-- **Codat** - 2 role(s), latest 2026-11-16 - _Senior AI Engineer_
+- **Canals** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer - Chile_
+- **Citjpl** - 2 role(s), latest 2026-12-01 - _Enterprise Applications Software Engineer III - Alfresco Administrator_
+- **ClearEdge** - 2 role(s), 2 intern, latest 2026-12-10 - _Software Engineer Intern - Artificial Intelligence/Machine Learning_
+- **CodePath** - 2 role(s), latest 2026-11-23 - _Senior Data Engineer_
 - **Coherent Solutions** - 2 role(s), latest 2026-11-24 - _Data Engineer (Automotive & Energy)_
-- **Collegeboard** - 2 role(s), latest 2026-11-26 - _Senior Software Engineer_
-- **Compassion International** - 2 role(s), 2 intern, latest 2026-11-19 - _Summer Intern - Data and Software Engineering_
-- **Compunetix** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Engineer Co-op_
+- **Comfrt** - 2 role(s), latest 2026-12-08 - _Mobile App Manager_
+- **Conductorai** - 2 role(s), latest 2026-12-10 - _Forward Deployed Software Engineer_
 - **Cooper Standard** - 2 role(s), 2 intern, latest 2026-12-07 - _AI & Digital Tools Intern - Fluids Product Development_
 - **CornerStone Partners** - 2 role(s), 2 intern, latest 2026-11-23 - _AI and Automation Intern_
-- **CPI Security** - 2 role(s), latest 2026-11-16 - _Full Stack Software Engineer_
-- **Cresta** - 2 role(s), latest 2026-11-18 - _Applied Data Scientist _
-- **Cubic** - 2 role(s), latest 2026-12-05 - _Software Engineer_
+- **DataGrail** - 2 role(s), latest 2026-12-02 - _Senior Software Engineer_
+- **Dataiku** - 2 role(s), latest 2026-12-10 - _Senior Data Scientist_
 - **Daycos** - 2 role(s), 2 intern, latest 2026-12-01 - _Software Engineer Intern_
+- **Dfwairport** - 2 role(s), 1 intern, latest 2026-12-07 - _Senior Full-Stack Engineer_
 - **Don't Use This Code: https://dutc.io** - 2 role(s), latest 2026-12-01 - _Don't Use This Code: https://dutc.io_
 - **Dropzone AI** - 2 role(s), latest 2026-11-25 - _Principal Software Engineer - Core_
-- **Edited** - 2 role(s), latest 2026-11-24 - _Platform SRE_
-- **Endra** - 2 role(s), latest 2026-11-28 - _Software Engineer - Frontend_
+- **Empirical Security** - 2 role(s), latest 2026-12-12 - _Forward Deployed Data Scientist_
+- **EnergyHub** - 2 role(s), latest 2026-12-10 - _Director, AI Enablement_
 - **Enveritas (YC S18, non-profit)** - 2 role(s), latest 2026-12-04 - _Enveritas (YC S18, non-profit)_
 - **Enviva** - 2 role(s), latest 2026-12-02 - _Full Stack Microsoft Developer_
-- **Epirus** - 2 role(s), latest 2026-11-17 - _Principal  Embedded Software Engineer_
-- **FeverUp** - 2 role(s), latest 2026-11-17 - _AI Search Innovation Lead - Madrid based_
+- **Epianeuro** - 2 role(s), latest 2026-12-10 - _Senior Data Scientist_
+- **Fico** - 2 role(s), latest 2026-12-10 - _Senior Research Engineer – Applied AI - Formal Verification (Reasoning & Verification)_
 - **Finni Health** - 2 role(s), latest 2026-11-30 - _Senior Full-Stack Software Developer_
-- **First Bank & Trust** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Development Intern_
 - **First PREMIER Bank** - 2 role(s), 2 intern, latest 2026-12-02 - _Software Development Intern_
-- **Fticonsulting** - 2 role(s), latest 2026-11-20 - _Senior Director_
-- **Gainsight** - 2 role(s), latest 2026-11-20 - _Staff AI Security Architect_
-- **Galaxy** - 2 role(s), 1 intern, latest 2026-11-18 - _2027 Site Reliability Engineer Intern-Afton, Texas_
 - **Garmin International** - 2 role(s), 2 intern, latest 2026-12-02 - _IT DevOps Administrator Intern_
 - **GCI** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Developer Intern_
 - **GE Appliances** - 2 role(s), 2 intern, latest 2026-12-03 - _Software Engineering Co-op_
-- **GEI Consultants** - 2 role(s), 2 intern, latest 2026-11-17 - _Web Developer Intern_
-- **Generac** - 2 role(s), latest 2026-12-05 - _Staff Software Development Engineer_
 - **Genworth** - 2 role(s), 2 intern, latest 2026-12-01 - _Data Analytics Intern_
-- **Gorgias** - 2 role(s), latest 2026-11-24 - _Senior FullStack Engineer_
+- **Geoprobe Systems** - 2 role(s), 2 intern, latest 2026-12-08 - _Software Development Intern_
+- **Glia** - 2 role(s), latest 2026-12-11 - _Senior Software Engineer, Sudo_
 - **GovStar** - 2 role(s), latest 2026-12-04 - _GovStar_
+- **Greatamerica** - 2 role(s), latest 2026-12-01 - _Platform Engineer II_
 - **GTI Energy** - 2 role(s), 2 intern, latest 2026-11-20 - _Data Science Intern_
-- **Halcyon** - 2 role(s), latest 2026-11-21 - _Senior Backend Cloud Engineer_
-- **HealthCheck360** - 2 role(s), latest 2026-11-20 - _Data Analyst, Healthcare Analytics_
-- **Honeydew** - 2 role(s), latest 2026-12-04 - _Sr React Native Mobile Engineer_
+- **Guardsquare** - 2 role(s), latest 2026-12-07 - _Java R&D Software Engineer - Leuven_
+- **Hologic** - 2 role(s), 2 intern, latest 2026-12-11 - _Software Engineer Co-op_
+- **Honeycomb.io** - 2 role(s), latest 2026-11-30 - _Forward Deployed Engineer _
 - **Hook Music** - 2 role(s), 2 intern, latest 2026-12-02 - _Machine Learning Engineering Intern, Recommendation Systems_
-- **Housecall Pro** - 2 role(s), latest 2026-12-04 - _Architect Software Engineer - US_
+- **HRL Laboratories** - 2 role(s), 2 intern, latest 2026-12-08 - _GNC Embedded Software Engineer Intern Co-op_
 - **Instructure** - 2 role(s), latest 2026-12-03 - _Senior Analytics Engineer_
 - **Integration Innovation (i3)** - 2 role(s), 2 intern, latest 2026-12-04 - _Software Engineering Intern_
 - **Interdigital** - 2 role(s), 2 intern, latest 2026-11-24 - _PhD Research Intern - AI Lab_
-- **IPConfigure** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Development for Video Surveillance Software Intern_
+- **ITERRA** - 2 role(s), latest 2026-12-11 - _Cloud Infrastructure Engineer_
+- **Ivanti** - 2 role(s), latest 2026-12-09 - _Senior Site Reliability Engineer (Sat-Wed, Night Shift)_
+- **JazzX AI** - 2 role(s), latest 2026-12-09 - _Associate – Mortgage AI_
 - **Jones Lang LaSalle** - 2 role(s), 2 intern, latest 2026-12-04 - _AI Intern_
+- **Kaida** - 2 role(s), latest 2026-12-11 - _Kaida_
+- **Kentucky Farm Bureau** - 2 role(s), 2 intern, latest 2026-12-08 - _Application Programmer Analyst Intern_
 - **Kimley-Horn** - 2 role(s), 2 intern, latest 2026-11-24 - _Data Science Intern_
 - **Kinaxis** - 2 role(s), 2 intern, latest 2026-11-24 - _Developer Co-op, Machine Learning_
-- **Kit** - 2 role(s), latest 2026-11-24 - _Senior Analytics Engineer_
+- **Koch Industries** - 2 role(s), 2 intern, latest 2026-12-11 - _Data Science Intern_
+- **Kpler** - 2 role(s), latest 2026-11-27 - _Data Engineer (Natural Gas)_
+- **Linda Werner & Associates** - 2 role(s), latest 2026-12-08 - _Applied AI Specialist_
 - **Litify** - 2 role(s), latest 2026-11-30 - _Associate Technical Architect (AI Agents)_
-- **LLNL** - 2 role(s), 2 intern, latest 2026-11-20 - _Computing Undergraduate Intern - DevOps_
-- **Lyra** - 2 role(s), latest 2026-12-01 - _Lyra_
 - **M Kopa** - 2 role(s), latest 2026-12-01 - _Senior Backend Engineer II (.NET) _
 - **M3** - 2 role(s), 1 intern, latest 2026-12-04 - _Intern-Quality Engineering (SDET) _
-- **Maine** - 2 role(s), latest 2026-12-04 - _Senior Programmer Analyst_
 - **Mariner Finance** - 2 role(s), 2 intern, latest 2026-11-30 - _.NET Developer Intern_
 - **Marker Learning** - 2 role(s), latest 2026-12-02 - _Marker Learning_
 - **Member Solutions** - 2 role(s), 2 intern, latest 2026-11-30 - _Software Developer Intern_
 - **Milliman** - 2 role(s), 2 intern, latest 2026-11-20 - _Data Analyst Intern_
-- **Minitab** - 2 role(s), 2 intern, latest 2026-11-16 - _Software Engineer Intern_
-- **Molg** - 2 role(s), latest 2026-11-16 - _DevOps Engineer_
 - **Moment Energy** - 2 role(s), latest 2026-12-02 - _Battery Data Scientist - Diagnostics and Prognostics_
-- **Nebraskamed** - 2 role(s), latest 2026-12-04 - _HIM Coding Lead - Revenue Integrity_
-- **Netboxlabs** - 2 role(s), latest 2026-11-20 - _Senior Frontend Engineer, Foundations_
 - **Noctua Technology** - 2 role(s), latest 2026-12-04 - _DevOps Engineer_
 - **Nottingham Spirk** - 2 role(s), 2 intern, latest 2026-11-21 - _Firmware Co-op_
-- **Novanta** - 2 role(s), 1 intern, latest 2026-12-05 - _Sr. Software Engineer – Computer Vision_
+- **Novanta** - 2 role(s), 1 intern, latest 2026-12-04 - _Sr. Software Engineer – Computer Vision_
 - **Nucor** - 2 role(s), 2 intern, latest 2026-11-30 - _Software Engineer Intern_
-- **Pathlabs** - 2 role(s), 2 intern, latest 2026-11-20 - _Software and AI Engineer Intern_
-- **PayNearMe, Inc.** - 2 role(s), latest 2026-12-04 - _Sr. AI Security Engineer_
-- **Pillsburylaw** - 2 role(s), latest 2026-11-20 - _AI Solutions Specialist_
-- **Polygon Labs** - 2 role(s), latest 2026-11-19 - _AI Platform Engineer_
+- **Ohalo** - 2 role(s), latest 2026-11-27 - _Seed Production Research Scientist (Parent Line Characterization)_
+- **Ondo Finance** - 2 role(s), latest 2026-12-01 - _Data Scientist_
+- **Pindrop** - 2 role(s), latest 2026-12-04 - _Research Scientist (Future)_
 - **Postscript** - 2 role(s), latest 2026-11-25 - _Lead Product Counsel (AI, Data & Privacy)_
 - **Prophet Town LLC** - 2 role(s), latest 2026-12-02 - _Prophet Town LLC_
+- **Propio** - 2 role(s), 2 intern, latest 2026-12-09 - _Data Analytics Intern_
 - **QinetiQ** - 2 role(s), 2 intern, latest 2026-11-24 - _Software Engineer Intern_
-- **Red Bull** - 2 role(s), 2 intern, latest 2026-12-02 - _Data Science Intern_
-- **Referral Board** - 2 role(s), latest 2026-12-01 - _Director of Data and Analytics, Self Service Cloud_
+- **Redapt** - 2 role(s), 2 intern, latest 2026-12-09 - _Artificial Intelligence Intern - AI_
 - **Reframesystems** - 2 role(s), latest 2026-12-04 - _Full Stack Software Engineer - Platform Software_
-- **Renaissance Learning North America** - 2 role(s), latest 2026-12-02 - _Software Engineer II (Engineering Enablement)_
-- **REXA** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Engineer Intern_
 - **Reyes Beverage Group** - 2 role(s), 2 intern, latest 2026-12-04 - _Data Science Intern_
 - **Reyes Coca-Cola Bottling** - 2 role(s), 2 intern, latest 2026-12-04 - _Data Science Intern_
 - **Rho** - 2 role(s), latest 2026-12-02 - _Staff Software Engineer_
 - **Rise8** - 2 role(s), latest 2026-12-03 - _Senior Platform Engineer (GCP)_
-- **Rit** - 2 role(s), latest 2026-12-03 - _EDGE Student Success Coaching and Programming Coordinator_
+- **Rit** - 2 role(s), latest 2026-12-02 - _EDGE Student Success Coaching and Programming Coordinator_
 - **Robin Radar** - 2 role(s), latest 2026-12-02 - _Deep Learning Engineer_
 - **Rodriguez Services** - 2 role(s), 2 intern, latest 2026-12-01 - _Software Engineer Intern_
+- **Rwazi** - 2 role(s), latest 2026-12-08 - _Forward Deployed Engineer_
 - **Saab** - 2 role(s), 2 intern, latest 2026-11-23 - _Software Engineering Co-op_
+- **Sanofi** - 2 role(s), 2 intern, latest 2026-11-25 - _Data Science & Digital Transformation Co-op_
+- **Schnucks** - 2 role(s), 1 intern, latest 2026-12-08 - _Junior Software Engineer_
 - **Searchapi** - 2 role(s), latest 2026-12-05 - _AI Search Engineer_
-- **SecurityMetrics** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Engineer Intern_
+- **Silver** - 2 role(s), latest 2026-12-11 - _Wonderful - Forward Deployed Engineer (Monterrey, MX)_
+- **SirenOpt** - 2 role(s), latest 2026-12-10 - _Senior Machine Learning Engineer_
+- **Sixfold** - 2 role(s), latest 2026-12-11 - _Design Lead, AI Underwriter (P&C)_
 - **Solventum** - 2 role(s), 2 intern, latest 2026-12-06 - _Data Science Intern_
 - **Somana** - 2 role(s), latest 2026-12-03 - _Somana_
-- **Southern Mississippi Trading** - 2 role(s), 2 intern, latest 2026-11-20 - _AI and Business Analytics Intern_
+- **Sourcegraph** - 2 role(s), latest 2026-12-07 - _Site Reliability Engineer [IC3]_
 - **TCOM** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Engineer Intern_
+- **Teads** - 2 role(s), latest 2026-12-10 - _Join our Machine Learning Talent Network_
+- **Tebra** - 2 role(s), latest 2026-12-08 - _AI Senior Forward Deployed Engineer_
 - **Technergetics** - 2 role(s), latest 2026-12-03 - _Cybersecurity Software Engineer III_
 - **The Andersons** - 2 role(s), 2 intern, latest 2026-12-03 - _Data Analytics Intern - Information Services_
-- **The Copper River Family of Companies** - 2 role(s), latest 2026-11-20 - _Power Platform Developer/Engineer_
-- **The%20Browser%20Company** - 2 role(s), latest 2026-12-01 - _Offensive AI Security Engineer_
-- **Thndr** - 2 role(s), latest 2026-11-20 - _Senior AI Engineer_
 - **Tillo** - 2 role(s), latest 2026-12-02 - _Senior Software Engineer (Python)_
 - **Truelogic** - 2 role(s), latest 2026-12-02 - _Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)_
 - **UMB** - 2 role(s), 2 intern, latest 2026-11-24 - _Artificial Intelligence Intern_
 - **Underwriters Laboratories** - 2 role(s), 2 intern, latest 2026-12-07 - _Data Science Intern_
 - **University of Maine - Presque Isle** - 2 role(s), 2 intern, latest 2026-11-30 - _Programmer Intern_
+- **UntilLabs** - 2 role(s), 2 intern, latest 2026-12-10 - _Robotics & Software Intern_
 - **US Foods** - 2 role(s), 2 intern, latest 2026-12-05 - _Application Developer Intern_
-- **Utaustin** - 2 role(s), latest 2026-12-04 - _Senior Software Engineer_
 - **Varian** - 2 role(s), 2 intern, latest 2026-11-24 - _Research Intern - Computer Vision and Robotics for Interventional AI_
-- **Viavi Solutions** - 2 role(s), 2 intern, latest 2026-11-15 - _Software Engineering Co-op_
 - **Voodoo** - 2 role(s), latest 2026-12-04 - _Senior User Acquisition Manager - Mobile Games_
 - **Walrusfi** - 2 role(s), latest 2026-11-28 - _Senior Infrastructure Engineer_
 - **Wargaming** - 2 role(s), latest 2026-11-25 - _Data Analyst_
@@ -3194,187 +3040,194 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Waters** - 2 role(s), 2 intern, latest 2026-12-03 - _IT Intern - AI Center of Excellence_
 - **We are hiring for several roles at StudyTurtle, an edutainme** - 2 role(s), latest 2026-12-02 - _We are hiring for several roles at StudyTurtle, an edutainment brand building learning vid_
 - **We The Flywheel** - 2 role(s), latest 2026-12-01 - _We The Flywheel_
-- **Wellth** - 2 role(s), latest 2026-12-02 - _Senior Health Informatics Data Analyst_
+- **Williams International** - 2 role(s), 2 intern, latest 2026-12-08 - _Full Stack Developer Intern_
+- **Wpi** - 2 role(s), latest 2026-12-04 - _Assistant Professor in Histories of Information and Data Sciences, Computing, and Artifici_
 - ***No longer accepting new applications*** - 1 role(s), latest 2026-12-03 - _*No longer accepting new applications*_
 - ***Thinkwell Is Hiring: AI Engineers, Full-Stack Developers &** - 1 role(s), latest 2026-12-01 - _*Thinkwell Is Hiring: AI Engineers, Full-Stack Developers & Business Development Specialis_
 - **1Mind** - 1 role(s), latest 2026-12-03 - _Cloud Infrastructure Platform Engineer_
 - **66Degrees** - 1 role(s), latest 2026-12-01 - _App Dev Architect (Mobile)_
-- **Accuray** - 1 role(s), latest 2026-12-02 - _Motion Controls & Robotics Software Engineer_
-- **Acushnetgolf** - 1 role(s), latest 2026-12-04 - _Associate Product Developer_
+- **Acceldata** - 1 role(s), latest 2026-12-07 - _Senior Software Engineer - Data & Agentic AI_
+- **Acushnetgolf** - 1 role(s), latest 2026-12-03 - _Associate Product Developer_
 - **Ahold Delhaize** - 1 role(s), 1 intern, latest 2026-11-24 - _Software Engineer Distribution & Transportation Co-op_
 - **AI Sound Lab (4M music producers)** - 1 role(s), latest 2026-12-06 - _AI Sound Lab (4M music producers)_
 - **Air Combat Effectiveness Consulting Group** - 1 role(s), 1 intern, latest 2026-12-04 - _AI Application Developer Intern_
-- **Airliquidehr** - 1 role(s), latest 2026-11-27 - _STAGE Data Analyst H/F_
-- **Alephalpha** - 1 role(s), latest 2026-12-04 - _(Senior) AI Researcher, Robotics AI (f/m/d)_
-- **Allina** - 1 role(s), latest 2026-11-18 - _Mobile Cardiac Sonographer_
+- **Ambarella** - 1 role(s), latest 2026-12-07 - _Senior Staff Engineer, Cloud Enterprise Services_
 - **Ameren** - 1 role(s), 1 intern, latest 2026-11-24 - _Robotics, AI, OT, Software Development Intern_
-- **American Institute** - 1 role(s), latest 2026-11-17 - _Medical Billing & Coding Instructor_
-- **Archgroup** - 1 role(s), latest 2026-12-04 - _Data Engineer III_
+- **Amfam** - 1 role(s), latest 2026-12-10 - _Associate Data & AI Governance Specialist_
+- **Amn** - 1 role(s), latest 2026-11-24 - _Sr Workforce Manager, Coding and CDI_
+- **APPLICATIONS CLOSED** - 1 role(s), latest 2026-12-12 - _APPLICATIONS CLOSED_
+- **Arc Boat Company** - 1 role(s), latest 2026-12-01 - _Cloud Developer Security Operations Engineer_
 - **Arkbluecross** - 1 role(s), 1 intern, latest 2026-11-30 - _Federal Employee Program Developer Intern_
 - **ArmorCode Inc.** - 1 role(s), latest 2026-11-30 - _Forward Deployed Engineer (US)_
+- **Aspire Fiber** - 1 role(s), latest 2026-12-07 - _Aspire Fiber_
 - **ASRC Federal** - 1 role(s), 1 intern, latest 2026-11-23 - _Software Development Intern - Data Applications_
 - **Astra** - 1 role(s), latest 2026-12-04 - _Senior Platform Engineer_
-- **Atlantic Health System** - 1 role(s), 1 intern, latest 2026-11-19 - _Pharmacy Intern - Data Analytics_
-- **Backmarket** - 1 role(s), latest 2026-11-20 - _Experienced Analytics Engineer - Customer Experience_
-- **Bci** - 1 role(s), latest 2026-12-02 - _Software Engineer II (Fixed Term, 12 Months)_
+- **Automationanywhere** - 1 role(s), latest 2026-12-07 - _Forward Deployed Engineer_
+- **Availity** - 1 role(s), latest 2026-12-04 - _Software Engineer II_
+- **Barrywehmiller** - 1 role(s), latest 2026-12-11 - _Controls Software Engineer II_
+- **Bayesianhealth** - 1 role(s), 1 intern, latest 2026-12-09 - _Data Science Intern_
+- **Bdx** - 1 role(s), latest 2026-12-08 - _Duales Studium - Informatik Schwerpunkt Software Engineering oder KI  (m/w/d)_
 - **Berkshire Grey** - 1 role(s), 1 intern, latest 2026-11-30 - _Software Co-op_
 - **BEUMERGroup1** - 1 role(s), 1 intern, latest 2026-11-24 - _AI Development Intern_
+- **Bitmovin** - 1 role(s), latest 2026-12-07 - _IT Support & Cloud Operations Specialist (all genders)_
 - **Blue Bird** - 1 role(s), 1 intern, latest 2026-11-20 - _Data Analytics Intern_
 - **Blue Cross Blue Shield of Massachusetts** - 1 role(s), 1 intern, latest 2026-12-03 - _Healthcare Data Analytics & Cost Reporting Intern_
-- **Bonterra** - 1 role(s), latest 2026-12-02 - _EA- Forward Deployed Engineer_
-- **Boystown** - 1 role(s), latest 2026-12-03 - _Sr Software Engineer_
+- **Bonterra** - 1 role(s), latest 2026-12-01 - _EA- Forward Deployed Engineer_
 - **Braid Technologies** - 1 role(s), latest 2026-12-04 - _Braid Technologies_
-- **Branch** - 1 role(s), latest 2026-11-17 - _Android Engineer_
-- **Brookshires** - 1 role(s), latest 2026-12-01 - _Data & Analytics Platform Lead_
+- **Brightwheel** - 1 role(s), latest 2026-12-08 - _Senior AI Software Engineer, Product_
+- **Brookshires** - 1 role(s), latest 2026-11-30 - _Data & Analytics Platform Lead_
 - **BTG Pactual Uruguay** - 1 role(s), latest 2026-11-30 - _Product Developer Hipotecario_
+- **Bynder** - 1 role(s), latest 2026-12-09 - _Software Engineering Manager_
 - **Carpenter Technology** - 1 role(s), 1 intern, latest 2026-11-24 - _Business Continuity Data Analyst & Reporting Intern_
-- **Catch Creation, LLC** - 1 role(s), latest 2026-11-20 - _AI Engineer_
-- **Certifyos** - 1 role(s), latest 2026-12-01 - _Senior Applied AI Engineer, Voice Agents_
+- **Carrot** - 1 role(s), latest 2026-12-02 - _Software Engineer_
+- **Cars** - 1 role(s), latest 2026-12-10 - _Principal Software Engineer_
+- **CDPHP** - 1 role(s), 1 intern, latest 2026-12-10 - _College Intern - AI Engineering_
+- **Censys** - 1 role(s), latest 2026-12-12 - _Senior Detection and Deception Engineer, Applied AI, Intelligence_
 - **Channable** - 1 role(s), latest 2026-12-02 - _Channable_
-- **Chronograph** - 1 role(s), latest 2026-11-16 - _Senior Software Engineer, Data Platform_
-- **CI Azumano** - 1 role(s), latest 2026-11-18 - _Senior Cloud Engineer_
+- **Checkly** - 1 role(s), latest 2026-12-01 - _Checkly_
 - **Civis Analytics** - 1 role(s), latest 2026-11-23 - _Lead, Applied Data Scientist_
 - **CLASSIC.COM** - 1 role(s), latest 2026-12-02 - _CLASSIC.COM_
 - **ClearWatt** - 1 role(s), latest 2026-12-01 - _ClearWatt_
+- **CLOSED: we are no longer accepting applications for this rol** - 1 role(s), latest 2026-12-02 - _CLOSED: we are no longer accepting applications for this role. Thank you to everyone who a_
 - **CNX Resources** - 1 role(s), 1 intern, latest 2026-12-07 - _AI Intern_
+- **Coalesce** - 1 role(s), latest 2026-12-09 - _Senior Software Engineer, Agent Infrastructure _
 - **Coco Robotics** - 1 role(s), 1 intern, latest 2026-11-30 - _ML Engineer Intern_
-- **CodePath** - 1 role(s), latest 2026-11-23 - _Senior Data Engineer_
+- **Collegeboard** - 1 role(s), latest 2026-11-25 - _Senior Software Engineer_
 - **Commence** - 1 role(s), 1 intern, latest 2026-11-25 - _Health Data Analyst Intern_
-- **Commercebank** - 1 role(s), 1 intern, latest 2026-12-03 - _Intern - Data Science (Summer 2027)_
 - **CompTech Computer Technologies** - 1 role(s), latest 2026-12-02 - _Business Data Analyst_
-- **Cordial Experience Inc.** - 1 role(s), latest 2026-11-19 - _AI Go To Market Operations Manager_
-- **Corelight** - 1 role(s), latest 2026-11-16 - _Sr Software Engineer - Cloud Infrastructure/SRE _
-- **Coretelligent** - 1 role(s), latest 2026-11-18 - _AI Architecture Delivery Lead_
+- **Corelab** - 1 role(s), latest 2026-12-10 - _CNC Programmer I_
 - **Covenant Biosciences** - 1 role(s), latest 2026-12-02 - _Covenant Biosciences_
 - **Coveo** - 1 role(s), latest 2026-12-01 - _Coveo_
+- **Cradlebio** - 1 role(s), latest 2026-12-09 - _Software Engineer in Machine Learning_
 - **Cribl** - 1 role(s), latest 2026-12-03 - _Cribl_
-- **Crisp Recruit** - 1 role(s), latest 2026-11-19 - _Document Management and AI Assistant_
-- **Critical Mass Group** - 1 role(s), latest 2026-11-23 - _AI Operations Associate_
-- **CSCI Consulting** - 1 role(s), latest 2026-11-30 - _COBOL/IDMS Developer_
+- **Csiweb** - 1 role(s), latest 2026-12-09 - _Data Engineer, Qolo_
+- **Dairynet** - 1 role(s), 1 intern, latest 2026-12-02 - _Intern, Software Engineering (On-Site - La Crosse, WI)_
+- **Datafold** - 1 role(s), latest 2026-12-11 - _Forward Deployed Engineer - US & Canada_
+- **Datavant** - 1 role(s), latest 2026-12-04 - _Senior Machine Learning Platform Engineer_
 - **Dexa** - 1 role(s), latest 2026-12-01 - _Dexa_
-- **Dexory** - 1 role(s), latest 2026-12-02 - _Forward Deployed Engineer_
+- **Dexory** - 1 role(s), latest 2026-12-02 - _Robotics Manufacturing Software Engineer_
 - **DocsDocs Technologies** - 1 role(s), latest 2026-12-05 - _DocsDocs Technologies_
 - **Don't Panic Labs** - 1 role(s), 1 intern, latest 2026-11-23 - _Software Engineering Intern 2_
 - **DonorsChoose** - 1 role(s), latest 2026-12-03 - _Staff Cloud DevOps Engineer_
-- **Early-stage Startup** - 1 role(s), latest 2026-11-14 - _Early-stage Startup_
-- **Emcins** - 1 role(s), latest 2026-11-24 - _Data Engineering Manager_
+- **Edited** - 1 role(s), latest 2026-11-24 - _Platform SRE_
 - **Encore** - 1 role(s), 1 intern, latest 2026-11-20 - _IT Data Analyst Intern_
+- **Endra** - 1 role(s), latest 2026-11-28 - _Software Engineer - Frontend_
 - **Enveritas** - 1 role(s), latest 2026-12-04 - _Junior Data Analyst – Latin America_
 - **Evenstamp ( https://evenstamp.com )** - 1 role(s), latest 2026-12-03 - _Evenstamp ( https://evenstamp.com )_
 - **Everfield** - 1 role(s), latest 2026-11-24 - _Senior Data Engineer_
+- **Eversource** - 1 role(s), 1 intern, latest 2026-12-04 - _2027 Winter Intern, AI Enablement_
 - **Eversource Energy** - 1 role(s), 1 intern, latest 2026-12-01 - _IT Security Intern, Artificial Intelligence_
 - **Fabri** - 1 role(s), 1 intern, latest 2026-11-21 - _DevOps, IT & Cybersecurity Intern_
+- **Firstquantum** - 1 role(s), latest 2026-11-30 - _Specialist, Data Analytics_
+- **Flipturn** - 1 role(s), latest 2026-12-08 - _Senior Software Engineer, Full-Stack_
 - **Freelance Senior Software Engineers — AI Coding Agent Evalua** - 1 role(s), latest 2026-12-05 - _Freelance Senior Software Engineers — AI Coding Agent Evaluation (Remote, up to $100/hr)_
 - **Full Stack Engineer** - 1 role(s), latest 2026-12-02 - _Full Stack Engineer_
 - **Furnace Direct** - 1 role(s), latest 2026-12-01 - _Furnace Direct_
 - **G-P** - 1 role(s), latest 2026-12-04 - _Global IT Cloud Systems Manager_
-- **Gc Ai** - 1 role(s), latest 2026-11-25 - _Head of GC AI Academy_
-- **Gentuity** - 1 role(s), 1 intern, latest 2026-11-19 - _Software Engineer Co-op_
 - **Geordieai** - 1 role(s), latest 2026-11-30 - _Software Engineer - US East (Remote) _
 - **Great Southern Wood Preserving** - 1 role(s), 1 intern, latest 2026-11-20 - _Engineering Intern - Data Analyst_
 - **Grist Labs** - 1 role(s), latest 2026-12-01 - _Grist Labs_
-- **Groupon** - 1 role(s), latest 2026-11-17 - _Business Developer – German Speaking (Valencia-based)_
-- **Harbor** - 1 role(s), latest 2026-11-20 - _Salesforce Developer_
+- **Hi James,** - 1 role(s), latest 2026-12-09 - _Hi James,_
+- **Hi there, I'm a Senior React Native & Full-Stack JS dev (6+** - 1 role(s), latest 2026-12-11 - _Hi there, I'm a Senior React Native & Full-Stack JS dev (6+ yrs; live fintech, chat, socia_
 - **HII** - 1 role(s), 1 intern, latest 2026-11-25 - _DevOps Engineer Intern_
-- **Homebound** - 1 role(s), latest 2026-11-19 - _Senior / Staff AI Engineer_
+- **Homevision** - 1 role(s), latest 2026-12-07 - _Data & Analytics Engineer_
 - **Hone Health** - 1 role(s), latest 2026-11-30 - _Machine Learning Engineer - Health AI_
+- **Hopscotch Primary Care** - 1 role(s), latest 2026-12-08 - _Director of Clinical Programming_
 - **Horace Mann - Agent Opportunities** - 1 role(s), latest 2026-12-04 - _ Insurance Producer - Mobile, AL_
-- **Hostinger** - 1 role(s), latest 2026-11-18 - _Linux System Administrator_
-- **Hudu** - 1 role(s), latest 2026-11-18 - _Full Stack Rails Engineer_
-- **Hyperhug** - 1 role(s), latest 2026-11-19 - _Senior Backend Developer (C# / .NET)_
 - **I 3 Corps** - 1 role(s), 1 intern, latest 2026-12-04 - _Software Engineering Intern_
-- **iA** - 1 role(s), 1 intern, latest 2026-11-20 - _Software Development Engineer Intern_
+- **IDT** - 1 role(s), 1 intern, latest 2026-12-08 - _AI Software Engineer Intern_
+- **Imagine Pediatrics** - 1 role(s), latest 2026-11-25 - _Coding & Billing Specialist_
 - **Industrial Electric Mfg. ** - 1 role(s), latest 2026-11-30 - _Analytics Engineer_
 - **InfoSum** - 1 role(s), latest 2026-11-23 - _Golang Software Engineer_
 - **Intact Insurance Specialty Solutions** - 1 role(s), 1 intern, latest 2026-12-03 - _Software Developer Intern_
+- **Intelligent Technical Solutions** - 1 role(s), latest 2026-12-10 - _Senior Developer (Remote)_
+- **Intellistack** - 1 role(s), latest 2026-12-11 - _AI GTM Operations Specialist_
 - **Interesting to see that two-thirds of the companies have som** - 1 role(s), latest 2026-12-03 - _Interesting to see that two-thirds of the companies have some AI angle compared to ~3 year_
+- **iodyne** - 1 role(s), latest 2026-12-09 - _iodyne_
 - **J&J Snack Foods** - 1 role(s), latest 2026-11-25 - _Software Engineer_
 - **Jack Henry** - 1 role(s), 1 intern, latest 2026-11-25 - _Enterprise Pricing & Data Analytics Intern_
-- **Jellyfish** - 1 role(s), latest 2026-12-02 - _Senior Data Engineer_
 - **Joko** - 1 role(s), latest 2026-12-02 - _Data Engineer (Senior /Staff level)_
 - **Jonas Software** - 1 role(s), 1 intern, latest 2026-11-30 - _Software Engineer Intern_
 - **JPL** - 1 role(s), 1 intern, latest 2026-12-03 - _Interactive / Web Development Intern_
-- **Junipersquare** - 1 role(s), latest 2026-11-17 - _Senior Site Reliability Engineer II _
-- **Kissusa** - 1 role(s), latest 2026-11-25 - _Category Data Analyst_
-- **Leantechniques** - 1 role(s), latest 2026-12-01 - _Software Engineer - Node and React_
-- **Legal 500** - 1 role(s), latest 2026-11-16 - _Research & Data Analyst_
+- **Juvare** - 1 role(s), latest 2026-12-09 - _Senior DevOps Engineer – Cloud & Data Platforms_
+- **Kailera Therapeutics, Inc.** - 1 role(s), latest 2026-12-04 - _Associate Director, Statistical Programming _
+- **Kbr** - 1 role(s), latest 2026-12-09 - _Safety-Related Electronics and Embedded Software Engineer_
+- **Kissusa** - 1 role(s), latest 2026-11-24 - _Category Data Analyst_
+- **Kit** - 1 role(s), latest 2026-11-24 - _Senior Software Engineer II, Agentic Apps_
+- **Komatsu** - 1 role(s), 1 intern, latest 2026-12-11 - _Data Science Intern_
+- **Landmark Credit Union** - 1 role(s), 1 intern, latest 2026-12-10 - _Data Analytics Intern_
 - **LettrLabs** - 1 role(s), latest 2026-12-05 - _LettrLabs_
 - **Life Time** - 1 role(s), 1 intern, latest 2026-12-03 - _Machine Learning Intern_
 - **LINKIT** - 1 role(s), latest 2026-12-03 - _LINKIT_
 - **Los Alamos National Laboratory** - 1 role(s), 1 intern, latest 2026-12-03 - _Earth System Modeling and Data Analyst Intern_
+- **Lowes** - 1 role(s), latest 2026-12-10 - _Sr Manager, Software Engineering_
+- **Lucas James Talent Partners** - 1 role(s), 1 intern, latest 2026-12-09 - _Data Science Intern_
+- **Lucia Protocol** - 1 role(s), latest 2026-12-10 - _Lucia Protocol_
 - **Lunon** - 1 role(s), latest 2026-12-03 - _Forward Deployed Engineer_
-- **M0** - 1 role(s), latest 2026-11-18 - _Senior Data Engineer_
-- **M3 USA** - 1 role(s), 1 intern, latest 2026-11-16 - _Quality Engineering Intern, SDET_
-- **MANSCAPED** - 1 role(s), latest 2026-11-24 - _Senior Fullstack Engineer, Enterprise Applications Development_
+- **Magna** - 1 role(s), 1 intern, latest 2026-12-09 - _AI & Business Process Improvement Intern_
 - **MarshBerry** - 1 role(s), 1 intern, latest 2026-11-30 - _Data Analyst Intern_
 - **Mary & Pip** - 1 role(s), latest 2026-12-01 - _Mary & Pip_
-- **Mattermost** - 1 role(s), latest 2026-12-06 - _Lead Site Reliability Engineer _
-- **Melaleuca** - 1 role(s), 1 intern, latest 2026-11-20 - _Software Development Intern_
-- **Meriton** - 1 role(s), latest 2026-11-30 - _M365 & AI Infrastructure Engineer_
-- **Mobius** - 1 role(s), latest 2026-12-03 - _Insider Threat Data Scientist and Analyst_
-- **Modern Health** - 1 role(s), latest 2026-11-20 - _Staff Analytics Engineer_
+- **MLT Business Consulting** - 1 role(s), latest 2026-12-10 - _MLT Business Consulting_
 - **Modern Woodmen of America** - 1 role(s), 1 intern, latest 2026-11-20 - _Data Analyst Intern_
-- **Modivcare** - 1 role(s), latest 2026-11-20 - _Site Reliability Engineer IV_
 - **Mokarran Industries** - 1 role(s), latest 2026-12-03 - _Mokarran Industries_
-- **Montauk Capital** - 1 role(s), latest 2026-11-18 - _Co-Founder, Hull.AI_
-- **Mymvw** - 1 role(s), latest 2026-11-19 - _Lead Salesforce Developer_
-- **Mytra** - 1 role(s), 1 intern, latest 2026-11-18 - _Software Engineer Intern_
-- **Neural Earth** - 1 role(s), latest 2026-11-18 - _DevOps Engineer II (6-Month)_
-- **NMI** - 1 role(s), latest 2026-11-25 - _Senior Staff Software Engineer_
 - **Nortal** - 1 role(s), latest 2026-12-04 - _(1646) Senior Software Engineer C#, .NET, VB6-Onsite [Arlington,VA]_
-- **Nozomi Networks** - 1 role(s), latest 2026-11-25 - _Senior Salesforce Developer _
 - **Nuitée** - 1 role(s), latest 2026-11-25 - _Data Analyst, Mapping_
 - **Numat** - 1 role(s), latest 2026-12-03 - _IT Senior Systems Engineer – Security and AI Automation_
 - **NX1 Capital** - 1 role(s), latest 2026-12-02 - _NX1 Capital_
-- **Octoenergy** - 1 role(s), latest 2026-11-18 - _Head of Software_
 - **OLIPOP** - 1 role(s), latest 2026-11-30 - _Data Engineer_
-- **OnBoard** - 1 role(s), latest 2026-11-25 - _Senior Frontend Engineer _
+- **Omada Health** - 1 role(s), latest 2026-12-10 - _Senior Engineering Manager, Data Engineering_
 - **OneMain Financial** - 1 role(s), 1 intern, latest 2026-11-23 - _Data Science Analyst Intern_
-- **Oneoncology** - 1 role(s), latest 2026-11-20 - _Data Scientist — Clinical Analytics & Automation_
-- **Oscilar** - 1 role(s), latest 2026-11-18 - _Engineering Manager - AI Agents (Agent Platform, LLMs, Evals)_
-- **Oxfordcorp** - 1 role(s), latest 2026-11-25 - _Data Engineering Lead_
-- **Pair Team** - 1 role(s), latest 2026-11-18 - _Principal Engineering Manager, AI Care_
+- **PACCAR Technical Center** - 1 role(s), 1 intern, latest 2026-12-10 - _Vehicle Software and Diagnostics Engineer Intern_
 - **Passage** - 1 role(s), latest 2026-11-22 - _Senior Software Engineer_
-- **Patriot Growth Insurance Services, LLC** - 1 role(s), latest 2026-11-17 - _Azure Cloud Platform Engineer_
+- **Pimacounty** - 1 role(s), latest 2026-11-27 - _Land Mobile Radio System Analyst I_
+- **Post Holdings** - 1 role(s), 1 intern, latest 2026-12-09 - _SAP Programming/ABAP Intern_
 - **PQShield** - 1 role(s), 1 intern, latest 2026-11-26 - _Internship - Software Engineer (Placement Year 2027)_
-- **Private Health Management** - 1 role(s), latest 2026-11-20 - _AI Infrastructure Operations Engineer_
-- **Progyny** - 1 role(s), latest 2026-11-26 - _Senior Software Architect_
+- **Progyny** - 1 role(s), latest 2026-11-25 - _Senior Software Architect_
 - **Prompt** - 1 role(s), latest 2026-11-24 - _Senior DevOps Engineer, Team Lead_
 - **Proofline** - 1 role(s), latest 2026-12-02 - _Proofline_
-- **Propel** - 1 role(s), latest 2026-11-16 - _Product Data Scientist_
 - **qSpark** - 1 role(s), latest 2026-12-01 - _qSpark_
 - **Radicle Health** - 1 role(s), latest 2026-11-24 - _Senior Site Reliability Engineer_
+- **Rebuy** - 1 role(s), latest 2026-12-11 - _Director, Revenue Operations and Business Intelligence_
+- **Reed** - 1 role(s), latest 2026-11-27 - _Java Web Developer_
 - **Reflow** - 1 role(s), latest 2026-11-24 - _Senior AI Engineer_
+- **Replicant** - 1 role(s), latest 2026-12-09 - _Senior Site Reliability Engineer_
 - **Rerun** - 1 role(s), latest 2026-11-24 - _Software Engineer, Infrastructure_
 - **RFA Engineering Dubuque Office** - 1 role(s), 1 intern, latest 2026-12-03 - _Software Engineering Intern_
-- **Rjet** - 1 role(s), latest 2026-12-03 - _Systems Integration Developer_
-- **Robert Bosch LLC** - 1 role(s), 1 intern, latest 2026-11-17 - _AI Application Intern_
+- **Rjet** - 1 role(s), latest 2026-12-02 - _Systems Integration Developer_
 - **Runway – Remote (see below) – Full-time – https://runway.com** - 1 role(s), latest 2026-12-02 - _Runway – Remote (see below) – Full-time – https://runway.com/_
+- **SAIC** - 1 role(s), 1 intern, latest 2026-12-11 - _SOC AI Cybersecurity Intern_
 - **Sardine** - 1 role(s), latest 2026-11-23 - _Mobile SDK Engineer_
-- **Scheels** - 1 role(s), 1 intern, latest 2026-11-20 - _Data Analyst Intern_
+- **Savista** - 1 role(s), latest 2026-12-04 - _Medical Coding Auditor-Project Coordinator_
+- **Securian Financial Group** - 1 role(s), 1 intern, latest 2026-12-08 - _Data Engineering Apprentice - Application Development_
 - **SecurityScorecard** - 1 role(s), latest 2026-11-25 - _Staff Software Engineer, AI (Squad Lead)_
+- **SEEKING WORK** - 1 role(s), latest 2026-12-09 - _SEEKING WORK_
+- **Sentradel** - 1 role(s), latest 2026-12-12 - _Computer Vision Engineer_
 - **Sereact** - 1 role(s), 1 intern, latest 2026-11-30 - _R&D Intern – Humanoid Robotics & Physical AI_
-- **Skydropx** - 1 role(s), latest 2026-11-18 - _Conversational Designer & AI Coordinator_
+- **Serendy** - 1 role(s), latest 2026-12-08 - _Serendy_
+- **ShipBob, Inc.** - 1 role(s), latest 2026-12-11 - _Software Development Engineer II_
 - **Sluicebox** - 1 role(s), latest 2026-12-01 - _Sluicebox_
 - **Small company** - 1 role(s), latest 2026-12-02 - _Small company_
+- **SmithRx** - 1 role(s), latest 2026-12-10 - _Senior Data Engineer_
+- **Software Engineer — Remote — US Only — US Work Authorization** - 1 role(s), latest 2026-12-07 - _Software Engineer — Remote — US Only — US Work Authorization Required_
 - **Software Engineer, Platform** - 1 role(s), latest 2026-12-02 - _Software Engineer, Platform_
+- **Sphinx Defense builds software to solve complex national sec** - 1 role(s), latest 2026-12-07 - _Sphinx Defense builds software to solve complex national security problems for America and_
 - **Springshare** - 1 role(s), latest 2026-12-02 - _Springshare_
-- **Sprout General Referrals** - 1 role(s), latest 2026-11-19 - _GTM AI Engineer _
 - **SpruceID (YC W21)** - 1 role(s), latest 2026-12-02 - _SpruceID (YC W21)_
 - **StaysUp** - 1 role(s), latest 2026-12-03 - _StaysUp_
-- **Stedi** - 1 role(s), latest 2026-11-20 - _Product Analytics Engineer_
+- **Stealth AI agents startup (Brazil)** - 1 role(s), latest 2026-12-10 - _Stealth AI agents startup (Brazil)_
+- **SumerSports** - 1 role(s), latest 2026-12-11 - _SumerSports_
 - **Sustaind** - 1 role(s), latest 2026-12-02 - _Sustaind_
-- **T.D. Williamson** - 1 role(s), 1 intern, latest 2026-11-17 - _Software Engineer Intern_
 - **Tapelark** - 1 role(s), latest 2026-12-02 - _Tapelark_
 - **Tasig** - 1 role(s), latest 2026-12-01 - _Tasig_
 - **Taskade ( https://www.taskade.com )** - 1 role(s), latest 2026-12-03 - _Taskade ( https://www.taskade.com )_
-- **Taskus** - 1 role(s), latest 2026-12-05 - _Associate Developer (Full Stack .NET, AWS)_
+- **Taskdesk** - 1 role(s), latest 2026-12-10 - _Taskdesk_
 - **Technical Sales Manager** - 1 role(s), latest 2026-12-01 - _Technical Sales Manager_
-- **TEGNA Inc.** - 1 role(s), latest 2026-12-04 - _Programming Specialist_
 - **Testlio** - 1 role(s), latest 2026-11-22 - _Remote Software Tester (Freelance)_
 - **Tether / Holepunch – Senior Node.js Software Engineer – 100%** - 1 role(s), latest 2026-12-01 - _Tether / Holepunch – Senior Node.js Software Engineer – 100% Remote Worldwide_
-- **The Predictive Index** - 1 role(s), latest 2026-12-02 - _AI Operations Engineer (Agentic Workflows)_
+- **The City of Fort Worth** - 1 role(s), latest 2026-12-10 - _Recreation Programmer_
+- **The Princeton Review** - 1 role(s), latest 2026-12-07 - _AP Tutor, Computer Science_
 - **The Smyth Group** - 1 role(s), latest 2026-12-01 - _The Smyth Group_
+- **Thrivent** - 1 role(s), 1 intern, latest 2026-11-30 - _Junior Associate Software Engineer Intern_
 - **Tigera** - 1 role(s), latest 2026-11-27 - _Senior Software Engineer - Agentic AI Security_
 - **Tines** - 1 role(s), latest 2026-12-01 - _Engineering Manager - Government Cloud_
 - **TMEIC Corporation Americas** - 1 role(s), 1 intern, latest 2026-12-02 - _Applications, AI and Machine Learning Intern_
@@ -3382,168 +3235,184 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Tombras** - 1 role(s), 1 intern, latest 2026-11-25 - _Data Science Intern_
 - **Topcalls ( https://www.topcalls.ai )** - 1 role(s), latest 2026-12-03 - _Topcalls ( https://www.topcalls.ai )_
 - **Transfr** - 1 role(s), latest 2026-12-03 - _eLearning Developer (Contract)_
+- **Travelers** - 1 role(s), 1 intern, latest 2026-11-30 - _Data Science Leadership Development Program Intern_
 - **TRC Companies** - 1 role(s), 1 intern, latest 2026-12-02 - _Data Science Intern_
-- **Tribe Ai** - 1 role(s), latest 2026-11-19 - _AI Delivery Lead_
 - **Trivium China** - 1 role(s), latest 2026-12-02 - _Trivium China_
+- **Turquoise** - 1 role(s), latest 2026-12-09 - _Turquoise_
 - **Twin Labs** - 1 role(s), 1 intern, latest 2026-12-02 - _Research Engineer Intern - Core Platform_
+- **Unite Us** - 1 role(s), latest 2026-12-09 - _Staff Cloud Security Engineer _
+- **University of Nevada, Reno** - 1 role(s), 1 intern, latest 2026-12-08 - _Junior Web Developer Intern - Student Worker_
 - **University of St. Thomas** - 1 role(s), 1 intern, latest 2026-11-25 - _Graduate Assistant for Data Analytics Intern - Center for Well-Being_
 - **University of Virginia** - 1 role(s), 1 intern, latest 2026-12-01 - _Undergraduate / Graduate Research Assistant Intern - VR/AR Developer_
+- **UPDATE (Dec 18): Applications for the Lead Full Stack Engine** - 1 role(s), latest 2026-12-11 - _UPDATE (Dec 18): Applications for the Lead Full Stack Engineer role will close at 11:59 p._
 - **Usertesting** - 1 role(s), latest 2026-11-24 - _Principal Software Engineer (AI)_
-- **Valleychildrens** - 1 role(s), latest 2026-11-19 - _Manager CDI & Inpatient Coding_
 - **Vatic Outsourcing** - 1 role(s), 1 intern, latest 2026-11-21 - _Business Intelligence Analyst Intern_
 - **Vertex Service Partners** - 1 role(s), latest 2026-11-20 - _Junior AI Engineer_
+- **Verve** - 1 role(s), latest 2026-11-25 - _Senior Machine Learning Engineer – Verve for Advertisers (VFA)_
 - **Viral Nation Inc.** - 1 role(s), latest 2026-12-04 - _Director, Business Intelligence_
 - **Virtusan** - 1 role(s), latest 2026-12-02 - _Virtusan_
+- **VITALL** - 1 role(s), 1 intern, latest 2026-12-10 - _Software QA Intern_
+- **Vizo Financial Corporate Credit Union** - 1 role(s), 1 intern, latest 2026-12-12 - _Software Development Intern_
+- **Volarisgroup** - 1 role(s), latest 2026-11-24 - _Senior Agentic AI Engineer_
 - **Voya%20Energy** - 1 role(s), latest 2026-11-25 - _Senior Firmware Engineer_
 - **VSC Fire & Security** - 1 role(s), latest 2026-12-02 - _Senior Fire Alarm Programming Technician_
 - **Wasabi Technologies** - 1 role(s), latest 2026-12-04 - _Software Engineer – S3 (US and Canada Based only)._
 - **Werner Electric Supply** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Intern_
 - **WireScreen (Series A)** - 1 role(s), latest 2026-12-01 - _WireScreen (Series A)_
+- **WITF** - 1 role(s), 1 intern, latest 2026-12-12 - _Data Analytics Intern_
 - **Withclutch** - 1 role(s), latest 2026-12-04 - _Senior Forward Deployed Engineer_
-- **Woodward Governor** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Intern_
-- **Woundedwarriorproject** - 1 role(s), latest 2026-12-02 - _AWS Cloud Engineer_
 - **Wyvern** - 1 role(s), 1 intern, latest 2026-11-26 - _Data Science Intern_
 - **Yazaki** - 1 role(s), 1 intern, latest 2026-12-02 - _Software Engineer Intern, EI Software_
 - **York Space Systems** - 1 role(s), 1 intern, latest 2026-11-24 - _Ground Software Engineer Intern_
+- **ZYAKU LLC** - 1 role(s), latest 2026-12-07 - _ZYAKU LLC_
 - **‎ConnectWise** - 1 role(s), latest 2026-11-23 - _Software Support Specialist II_
 
-## 31-60 days ago (1125 companies)
+## 31-60 days ago (1160 companies)
 
-### SF Bay Area (251)
-- **Muon Space** - 16 role(s), 8 intern, latest 2026-11-12 - _Flight Software Engineering Intern (Summer 2027)_
+### SF Bay Area (254)
+- **Signalfire** - 48 role(s), latest 2026-11-17 - _Staff Full Stack Software Engineer - VC Backed Startups_
+- **Visa** - 29 role(s), 29 intern, latest 2026-11-12 - _Data Science Intern - Data and AI Team_
+- **Sierra** - 19 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
 - **PayPal** - 14 role(s), 14 intern, latest 2026-11-05 - _Machine Learning Engineer Intern_
-- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
 - **Nissan Global** - 12 role(s), 12 intern, latest 2026-10-27 - _AI Agent Architect Intern_
 - **Glean** - 11 role(s), 3 intern, latest 2026-10-26 - _AI Engineer - Data and Evals_
-- **Rhoda Ai** - 11 role(s), 6 intern, latest 2026-11-11 - _Research Member of Technical Staff- Training Systems_
 - **Nissan** - 10 role(s), 10 intern, latest 2026-10-27 - _AI & Data Analytics Intern_
+- **Rhoda Ai** - 10 role(s), 6 intern, latest 2026-11-11 - _Software Engineer in Test (SDET)_
 - **Aurora Innovation** - 9 role(s), 9 intern, latest 2026-11-13 - _Core Autonomy Software Intern - C++_
-- **D Matrix** - 9 role(s), latest 2026-11-11 - _Staff Systems and Platforms Software Engineer_
-- **Etched** - 9 role(s), 4 intern, latest 2026-11-12 - _Chip Simulation Software Engineer_
+- **NetApp** - 9 role(s), 9 intern, latest 2026-11-14 - _Software Engineer Intern_
+- **Reflectionai** - 9 role(s), latest 2026-11-16 - _Member of Technical Staff - Safety_
 - **ABB** - 8 role(s), 8 intern, latest 2026-10-28 - _AI Engineering ERP Intern_
+- **Arlo** - 8 role(s), latest 2026-11-20 - _Senior Developer - AI Developer Tools_
+- **LinkedIn** - 8 role(s), 8 intern, latest 2026-11-20 - _Software Engineer Intern_
 - **onsemi** - 8 role(s), 8 intern, latest 2026-11-10 - _Manufacturing AI Engineering Intern_
-- **Patreon** - 8 role(s), 4 intern, latest 2026-11-13 - _Director of Platform Engineering_
 - **US Internships Public Careers Site** - 8 role(s), 8 intern, latest 2026-11-11 - _Undergraduate Software Engineering Intern_
-- **Atlassian** - 7 role(s), 7 intern, latest 2026-10-26 - _Machine Learning Intern_
-- **NexHealth** - 7 role(s), latest 2026-11-09 - _Senior Software Engineer, Fullstack, Practice Eng_
+- **D Matrix** - 7 role(s), latest 2026-11-11 - _Staff Systems and Platforms Software Engineer_
+- **Patreon** - 7 role(s), 4 intern, latest 2026-11-13 - _Director of Platform Engineering_
 - **Reducto** - 7 role(s), latest 2026-11-03 - _Forward Deployed Engineer, Infrastructure Specialist_
 - **SageSure** - 7 role(s), 7 intern, latest 2026-10-29 - _Data Scientist Intern_
-- **Sentry** - 7 role(s), latest 2026-11-09 - _Staff Software Engineer, AI Platform_
-- **Typesafe Ai** - 7 role(s), latest 2026-11-13 - _Developer Advocate_
-- **Embedding Vc** - 6 role(s), latest 2026-10-22 - _Member of Technical Staff, Applied Research_
+- **Atlassian** - 6 role(s), 6 intern, latest 2026-10-26 - _Data Scientist Intern - Multiple Teams_
 - **Engramme** - 6 role(s), 6 intern, latest 2026-11-03 - _Full-Stack Software Engineer Co-op Intern_
 - **Genesis Molecular Ai** - 6 role(s), 4 intern, latest 2026-10-31 - _Applied ML Scientist (Staff / Principal)_
-- **Marianaminerals** - 6 role(s), latest 2026-11-10 - _Sr. Data Scientist _
-- **Pallet** - 6 role(s), latest 2026-11-07 - _Senior Member of Technical Staff, Platform Engineer (Infra)_
+- **ICONIQ Capital** - 6 role(s), 6 intern, latest 2026-11-16 - _Data & Analytics Intern_
 - **RoboForce** - 6 role(s), 1 intern, latest 2026-11-10 - _AI Resident_
 - **Scribe** - 6 role(s), latest 2026-11-03 - _Senior DevOps Engineer_
 - **Simbe Robotics** - 6 role(s), 6 intern, latest 2026-10-23 - _Computer Vision / Applied AI Intern_
-- **SingleStore** - 6 role(s), 3 intern, latest 2026-10-27 - _Principal Engineer, Platform Engineering_
-- **Watney** - 6 role(s), latest 2026-10-17 - _Machine Learning Engineer_
-- ** ALO** - 5 role(s), latest 2026-11-05 - _Buying & Merchandising AI Analyst_
+- **Typesafe Ai** - 6 role(s), latest 2026-11-13 - _Software Engineer Generalist_
+- **Western Digital** - 6 role(s), 6 intern, latest 2026-11-18 - _Recording Electronics Data Analytics & Optimization Co-op_
 - **Adobe** - 5 role(s), 5 intern, latest 2026-10-24 - _Applied and Research Scientist/Engineer Intern_
-- **AiDASH, Inc.** - 5 role(s), 2 intern, latest 2026-10-16 - _Head of Engineering, AI Platform_
 - **American Express** - 5 role(s), 5 intern, latest 2026-11-03 - _Software Engineer Intern - Enterprise Technology Services_
-- **Brainco** - 5 role(s), latest 2026-11-06 - _AI Platform Engineer, Developer Productivity_
 - **Celonis** - 5 role(s), latest 2026-11-10 - _Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program_
 - **Chaidiscovery** - 5 role(s), latest 2026-11-04 - _Research Scientist, Pre-training Research_
-- **Clockwork.io** - 5 role(s), 1 intern, latest 2026-11-10 - _Senior HPC Developer - RDMA Networking _
-- **DigiCert** - 5 role(s), latest 2026-11-10 - _Forward Deployed Engineer_
 - **Dryft** - 5 role(s), 3 intern, latest 2026-10-31 - _Forward Deployed Engineer - US_
-- **Gatik AI** - 5 role(s), latest 2026-11-13 - _Senior Data Engineer_
+- **Elorian Ai Inc** - 5 role(s), latest 2026-11-18 - _Software Engineer - Core Platform_
 - **Genmd** - 5 role(s), 3 intern, latest 2026-11-03 - _Member of Technical Staff, Evaluation_
 - **Hewlett Packard (HP)** - 5 role(s), 5 intern, latest 2026-11-03 - _Software Intern_
+- **IDMe** - 5 role(s), latest 2026-10-30 - _Principal Software Engineer, Data_
 - **Match Group** - 5 role(s), 5 intern, latest 2026-11-06 - _Backend Engineer Intern_
+- **Motive** - 5 role(s), latest 2026-11-19 - _Data Analyst II_
 - **Neuralink** - 5 role(s), 3 intern, latest 2026-10-26 - _Infrastructure Engineer, Mechanical Tooling_
-- **Normalcomputing** - 5 role(s), latest 2026-10-27 - _Compiler Backend Engineer_
+- **OKX** - 5 role(s), latest 2026-11-19 - _Sr Software Engineer, Card_
 - **Orbit** - 5 role(s), latest 2026-11-09 - _Senior Cloud & Backend Software Engineer_
+- **Pallet** - 5 role(s), latest 2026-11-07 - _Senior Member of Technical Staff, Platform Engineer (Infra)_
+- **Sentry** - 5 role(s), latest 2026-11-09 - _Senior Software Engineer, Billing Platform_
+- **Stripe** - 5 role(s), 5 intern, latest 2026-10-30 - _Software Engineer Intern_
 - **Terranova** - 5 role(s), 4 intern, latest 2026-11-03 - _Back End Data Infrastructure Engineer_
 - **Tinder** - 5 role(s), 5 intern, latest 2026-11-06 - _Android Engineer Intern_
 - **Trajectory** - 5 role(s), 4 intern, latest 2026-11-05 - _ML Infra Engineer_
-- **Amperesand** - 4 role(s), 3 intern, latest 2026-10-23 - _Software Intern, Factory & Ops_
+- ** ALO** - 4 role(s), latest 2026-11-05 - _Buying & Merchandising AI Analyst_
 - **Bobyard** - 4 role(s), 3 intern, latest 2026-10-22 - _Computer Vision Research Engineer - Intern _
+- **Brainco** - 4 role(s), latest 2026-11-06 - _AI Platform Engineer, Developer Productivity_
+- **Depthfirst** - 4 role(s), latest 2026-11-19 - _Senior Software Engineer, Corporate Security_
+- **Ema** - 4 role(s), 1 intern, latest 2026-11-18 - _Software Engineer, Full-Stack _
 - **Gilead Sciences** - 4 role(s), 4 intern, latest 2026-10-29 - _Research Intern, Data Sciences - AI_
+- **Granica** - 4 role(s), latest 2026-11-18 - _Research Scientist – Diffusion Models_
 - **Hearst** - 4 role(s), 4 intern, latest 2026-11-05 - _Editorial AI Development Intern_
-- **Hitachi** - 4 role(s), 4 intern, latest 2026-11-06 - _Research Intern - Knowledge Engineering & Generative AI_
-- **Hover** - 4 role(s), latest 2026-10-20 - _Director of Engineering, Mobile Capture_
 - **JP Morgan Chase** - 4 role(s), 4 intern, latest 2026-10-27 - _AI Research Associate Program Intern_
+- **Litellm** - 4 role(s), latest 2026-11-20 - _Senior Backend Engineer_
 - **Multiply Labs** - 4 role(s), 4 intern, latest 2026-10-23 - _Software Intern_
-- **Obvio** - 4 role(s), latest 2026-11-04 - _Software Engineer, Annotation Systems_
 - **Parasail** - 4 role(s), latest 2026-11-06 - _Senior Site Reliability Engineer_
-- **Playerzero** - 4 role(s), latest 2026-10-22 - _Director, Platform Engineering_
+- **Pinecone** - 4 role(s), latest 2026-11-19 - _Staff Developer Advocate _
 - **Plus 2** - 4 role(s), latest 2026-11-12 - _Senior Machine Learning Engineer - 3D Reconstruction_
 - **Preference Model** - 4 role(s), latest 2026-11-11 - _Member of Technical Staff - ML Platform Engineer_
-- **PsiQuantum** - 4 role(s), latest 2026-11-10 - _Manager, Quantum Applications Software_
 - **Quadric** - 4 role(s), 4 intern, latest 2026-10-23 - _AI Kernel Engineer Intern_
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
 - **Qualified Health Pbc** - 4 role(s), latest 2026-11-13 - _Principal Backend Engineer_
-- **Redwood Materials** - 4 role(s), latest 2026-11-04 - _Senior DevOps Engineer_
 - **RosaicLabs** - 4 role(s), 4 intern, latest 2026-10-28 - _AI Accelerator Design Verification Engineer Intern_
-- **Shepherd** - 4 role(s), latest 2026-10-20 - _Software Engineer, Full Stack_
 - **ShopBack** - 4 role(s), 4 intern, latest 2026-10-31 - _Software Engineer Intern_
 - **Sieve** - 4 role(s), latest 2026-11-12 - _Member of Technical Staff, Security_
 - **Tenex** - 4 role(s), latest 2026-11-03 - _Senior Data Scientist _
 - **Tolmo** - 4 role(s), latest 2026-11-02 - _Member of the Technical Staff, Software Engineering_
 - **Traba** - 4 role(s), latest 2026-11-09 - _Senior Software Engineer (AI Agents)_
 - **Wafer** - 4 role(s), latest 2026-11-10 - _Member of Technical Staff, Security_
+- **Abby Care** - 3 role(s), latest 2026-10-22 - _Senior Mobile Engineer (React Native)_
 - **Adaption** - 3 role(s), latest 2026-11-10 - _Research Scientist_
+- **Altera** - 3 role(s), latest 2026-11-15 - _Head of AI & Product Security_
+- **Amperesand** - 3 role(s), 2 intern, latest 2026-10-23 - _Staff Software Engineer_
+- **Aureliussystems** - 3 role(s), latest 2026-11-16 - _Principal Robotic Software Engineer_
+- **Column** - 3 role(s), latest 2026-11-17 - _Software Engineer_
 - **Develop Health** - 3 role(s), latest 2026-10-22 - _Senior Full Stack Engineer_
+- **Doss** - 3 role(s), latest 2026-11-16 - _Staff Frontend Engineer_
 - **EarnIn** - 3 role(s), latest 2026-11-05 - _Senior AI Builder_
 - **Evolver** - 3 role(s), latest 2026-11-04 - _Senior Full-Stack Engineer — Application Experiences (Vue/React, Python)_
-- **Factory** - 3 role(s), latest 2026-11-10 - _Developer Relations_
-- **Kardigan** - 3 role(s), latest 2026-11-05 - _Associate Director / Director, Data & AI Solution Development _
+- **Kikoff** - 3 role(s), latest 2026-11-16 - _Senior Data Scientist_
+- **Lightfield** - 3 role(s), latest 2026-11-18 - _Research Scientist (Staff+)_
 - **Linkup** - 3 role(s), 2 intern, latest 2026-10-23 - _DevOps Engineer_
-- **Mastercard** - 3 role(s), 3 intern, latest 2026-10-16 - _AI & Data Co-op_
+- **Midi Health** - 3 role(s), latest 2026-11-06 - _Data Scientist, Clinical Outcomes_
 - **Midstream** - 3 role(s), latest 2026-11-12 - _Member of Technical Staff_
-- **Monolithicpower** - 3 role(s), 1 intern, latest 2026-10-28 - _AI Developer Intern_
 - **Otter.ai** - 3 role(s), latest 2026-10-26 - _Director of AI Research_
-- **PagerDuty** - 3 role(s), latest 2026-10-16 - _Forward Deployed Engineer (SDEV)_
-- **Pika** - 3 role(s), 2 intern, latest 2026-11-10 - _Data Engineer _
-- **Pivotal** - 3 role(s), 1 intern, latest 2026-11-11 - _Embedded Software Engineer II_
+- **Pacific Fusion** - 3 role(s), 3 intern, latest 2026-11-16 - _Summer 2027 HPC/DevOps Engineering Intern_
+- **Pear Vc** - 3 role(s), latest 2026-11-17 - _Head of AI Deployment_
+- **Physicalintelligence** - 3 role(s), latest 2026-11-16 - _Software Engineer, Robot Interfaces _
+- **PsiQuantum** - 3 role(s), latest 2026-10-26 - _Manager, Quantum Applications Software_
 - **Resolveai** - 3 role(s), latest 2026-11-06 - _Member of Technical Staff – Tech Lead_
 - **Simple Ai** - 3 role(s), latest 2026-11-12 - _Software Engineer_
+- **Tatari** - 3 role(s), latest 2026-11-20 - _Staff Backend Engineer_
+- **Tencent** - 3 role(s), 3 intern, latest 2026-11-05 - _Data Science Intern_
 - **Tonal** - 3 role(s), latest 2026-11-05 - _Senior Manager, Software Engineering (Experiences)_
-- **Uare.ai** - 3 role(s), latest 2026-10-20 - _Forward Deployed Engineer (U.S. Government / IL5)_
+- **Trener Robotics** - 3 role(s), latest 2026-11-19 - _Senior Cloud Infrastructure Engineer - Product_
+- **Valon** - 3 role(s), latest 2026-11-16 - _Senior Cloud Infrastructure Engineer_
 - **Witnessai** - 3 role(s), latest 2026-11-13 - _Head of DevOps_
-- **Wonderschool** - 3 role(s), latest 2026-11-03 - _Forward Deployed Engineer – Applied AI_
 - **X Development** - 3 role(s), latest 2026-11-09 - _PhD Resident - AI for Science - Early Stage Project_
-- **Aiuc** - 2 role(s), latest 2026-11-02 - _Research Engineer, AIUC Labs_
-- **Assort Health** - 2 role(s), 2 intern, latest 2026-10-16 - _Software Engineer Intern_
 - **Assorthealth** - 2 role(s), latest 2026-10-27 - _Research Engineer_
 - **Axiom Math** - 2 role(s), 2 intern, latest 2026-10-28 - _Member of Technical Staff Intern_
+- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
+- **Biohub** - 2 role(s), 1 intern, latest 2026-11-20 - _AI Research Scientist Intern_
 - **Bracco** - 2 role(s), 2 intern, latest 2026-11-03 - _Firmware Engineering Co-op_
+- **Cadence** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Engineering Intern_
+- **Cartesia** - 2 role(s), latest 2026-11-19 - _Research Engineer, Text Data_
 - **Certa** - 2 role(s), 2 intern, latest 2026-10-28 - _Frontend Engineer Intern_
 - **Claylabs** - 2 role(s), latest 2026-11-14 - _Software Engineer, GTM Ops_
 - **Cohesity** - 2 role(s), 2 intern, latest 2026-10-26 - _Software Engineer Intern_
 - **Conversion** - 2 role(s), latest 2026-10-26 - _Forward Deployed Engineer_
 - **Conviva** - 2 role(s), latest 2026-11-11 - _AI/ML Engineer_
 - **CoreWeave** - 2 role(s), latest 2026-11-02 - _CoreWeave_
-- **Cowboy Space** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineering Intern_
 - **DataRobot** - 2 role(s), 2 intern, latest 2026-11-06 - _Deep Learning Research Engineer Intern_
-- **Ddn** - 2 role(s), latest 2026-11-11 - _Senior Software Engineering Manager – KV Cache Platform_
 - **Diffuse Bio** - 2 role(s), 2 intern, latest 2026-11-10 - _Software Engineering Intern_
 - **Diffusion** - 2 role(s), latest 2026-11-03 - _Diffusion_
+- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
 - **Envoy** - 2 role(s), latest 2026-11-11 - _Member of Technical Staff, Admin Experiences_
 - **Everlaw** - 2 role(s), latest 2026-11-04 - _AI Automation Engineer_
 - **Firework** - 2 role(s), 2 intern, latest 2026-10-31 - _Data Engineer Intern_
 - **Freed** - 2 role(s), latest 2026-10-30 - _Member of Technical Staff_
-- **Gamma** - 2 role(s), latest 2026-10-15 - _Software Engineer, Frontend_
 - **Gridcare** - 2 role(s), latest 2026-10-29 - _Senior/Staff Backend Software Engineer_
 - **Hike Medical** - 2 role(s), latest 2026-11-04 - _Staff Software Engineer_
-- **Humble Robotics** - 2 role(s), 2 intern, latest 2026-10-20 - _Embedded Software Engineer Intern_
 - **ID.me** - 2 role(s), 2 intern, latest 2026-10-23 - _Analytics Engineer Intern_
+- **Infinitus** - 2 role(s), latest 2026-11-19 - _Data Analyst_
 - **Infisical** - 2 role(s), latest 2026-11-06 - _Senior Full Stack Engineer_
-- **InMobi ** - 2 role(s), latest 2026-11-12 - _AI Engineer_
 - **Ixian Robotics** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Intern_
 - **Juicebox** - 2 role(s), latest 2026-10-26 - _Senior Software Engineer_
+- **Kardigan** - 2 role(s), latest 2026-11-05 - _Associate Director / Director, Data & AI Solution Development _
 - **Kastle** - 2 role(s), latest 2026-11-04 - _Technical Lead, SWE_
 - **Khan Academy** - 2 role(s), 1 intern, latest 2026-10-28 - _Senior Search & AI Discoverability Engineer (12 month contract, 40 hours/week, $85/hour)_
 - **Known** - 2 role(s), latest 2026-10-27 - _Backend Engineer_
 - **Labelbox** - 2 role(s), latest 2026-11-13 - _Forward Deployed Engineer, Enterprise Accounts_
-- **LG Electronics** - 2 role(s), latest 2026-11-02 - _Senior AI & Business Transformation Manager_
+- **LG Electronics** - 2 role(s), latest 2026-11-02 - _Lead Physical AI Researcher_
+- **Lumentum** - 2 role(s), 2 intern, latest 2026-11-17 - _Data Science & Analytics Intern_
 - **Mandolin** - 2 role(s), latest 2026-11-07 - _Staff Member of Technical Staff, Product_
 - **Mechanize** - 2 role(s), latest 2026-11-03 - _Mechanize_
 - **Mettler Toledo** - 2 role(s), 2 intern, latest 2026-11-09 - _Embedded Software Engineering Intern_
 - **Nautilus%20Biotechnology** - 2 role(s), latest 2026-10-23 - _Senior Bioinformatics Scientist_
+- **NeuroSpark** - 2 role(s), 2 intern, latest 2026-11-16 - _AI Inference & Training Framework Engineer Intern_
 - **Nex** - 2 role(s), 2 intern, latest 2026-11-03 - _Software Engineer Intern - Sports & Fitness - Game Development_
 - **Octant Bio** - 2 role(s), 2 intern, latest 2026-11-12 - _Software Engineering Intern_
 - **Office Hours** - 2 role(s), latest 2026-11-02 - _Senior Frontend Engineer_
@@ -3552,98 +3421,94 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **OpenArt AI** - 2 role(s), 2 intern, latest 2026-10-22 - _Early Adopter & Product Builder Intern - Creative AI_
 - **Operio** - 2 role(s), 2 intern, latest 2026-11-10 - _Software Engineering Intern_
 - **Paradromics** - 2 role(s), latest 2026-11-02 - _Paradromics_
+- **Pivotal** - 2 role(s), 1 intern, latest 2026-11-11 - _Embedded Software Engineer II_
 - **Pivotal Aero** - 2 role(s), 2 intern, latest 2026-11-09 - _Software Engineering Intern_
-- **Powerline** - 2 role(s), latest 2026-10-19 - _AI Engineer_
-- **Promise** - 2 role(s), latest 2026-11-03 - _Forward Deployed Engineer_
+- **Promise** - 2 role(s), latest 2026-11-03 - _Forward Deployed AI Engineer_
+- **Redwood Materials** - 2 role(s), latest 2026-11-04 - _Senior Manager, Power Electronics Controls and Software_
 - **Relling** - 2 role(s), 2 intern, latest 2026-10-31 - _Robotics Software Engineer Intern_
-- **Retell Ai** - 2 role(s), latest 2026-11-11 - _Staff Frontend Engineer_
 - **Salient** - 2 role(s), latest 2026-11-11 - _Cloud Infrastructure Engineer_
 - **Semgrep** - 2 role(s), 1 intern, latest 2026-10-23 - _Senior Engineering Manager, AI Platform_
-- **Speechmatics** - 2 role(s), latest 2026-10-22 - _Developer Relations Advocate_
 - **Sycamore** - 2 role(s), 2 intern, latest 2026-11-01 - _Member of Technical Staff Intern_
 - **Tacit** - 2 role(s), 1 intern, latest 2026-11-05 - _Head of Software_
 - **Twist Bioscience** - 2 role(s), latest 2026-10-26 - _Bioinformatics Application Scientist, NGS - AMER_
-- **Uber** - 2 role(s), 2 intern, latest 2026-10-21 - _Software Engineer Intern_
 - **Ultima Genomics** - 2 role(s), latest 2026-11-06 - _Firmware Engineer I_
 - **Western Magnetics** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
-- **Wisdom Ai** - 2 role(s), latest 2026-10-21 - _Machine Learning Engineer_
-- **Wispr Flow** - 2 role(s), latest 2026-10-16 - _Lead SDET_
-- **Workwhilejobs** - 2 role(s), latest 2026-11-10 - _Software Engineer, Fullstack_
-- **Zenos** - 2 role(s), latest 2026-10-19 - _Machine Learning Engineer_
-- **Zyphra** - 2 role(s), latest 2026-10-15 - _Machine Learning Systems Administrator / DevOps Engineer: Training Clusters & Inference Cl_
-- **0X** - 1 role(s), latest 2026-10-16 - _Senior Software Engineer, API Products_
+- **2K** - 1 role(s), latest 2026-11-18 - _Senior AI Tools Engineer_
 - **Afterquery** - 1 role(s), latest 2026-11-09 - _Senior Software Engineer - Security/Infrastructure_
 - **Aiprise** - 1 role(s), latest 2026-10-22 - _Engineering Manager (AI)_
+- **Aiuc** - 1 role(s), latest 2026-11-02 - _Member of Technical Staff - Engineering Lead_
+- **Ansa Biotechnologies** - 1 role(s), latest 2026-11-18 - _Lab Systems Software Engineer_
 - **Architect Labs** - 1 role(s), 1 intern, latest 2026-10-31 - _Member of Technical Staff Intern, Research_
+- **Artafinance** - 1 role(s), latest 2026-11-20 - _Senior Platform Engineer_
+- **Atlas** - 1 role(s), latest 2026-11-18 - _Software Engineer _
 - **Axiommath** - 1 role(s), 1 intern, latest 2026-10-28 - _Member of Technical Staff Intern_
-- **Brettonai** - 1 role(s), latest 2026-10-16 - _Software Engineer, Product_
-- **Casca** - 1 role(s), latest 2026-10-20 - _Forward Deployed Engineer_
+- **Brainbaselabs** - 1 role(s), latest 2026-11-17 - _Senior Member of Technical Staff_
+- **Capella Space** - 1 role(s), latest 2026-11-20 - _Senior Flight Software Engineer_
 - **Checkbook** - 1 role(s), latest 2026-10-22 - _Senior Full Stack Engineer_
 - **Cockroach Labs** - 1 role(s), latest 2026-11-10 - _Member of Technical Staff (Storage)_
-- **Collective** - 1 role(s), latest 2026-10-30 - _Senior Product Data Scientist_
+- **Comfy Org** - 1 role(s), latest 2026-11-19 - _Senior Software Engineer, Frontend_
 - **Convoke** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineer Intern_
+- **Cowboy Space** - 1 role(s), 1 intern, latest 2026-10-31 - _Software Engineering Intern_
 - **Creatify Lab** - 1 role(s), 1 intern, latest 2026-10-31 - _Software Engineer Intern_
 - **CTGT** - 1 role(s), 1 intern, latest 2026-11-10 - _AI Evaluation Research Intern_
 - **Descript** - 1 role(s), latest 2026-11-09 - _AI Growth Specialist (BDR)_
 - **Dexmate** - 1 role(s), latest 2026-10-31 - _Robotics Field Engineer, Physical AI_
 - **DivcoWest** - 1 role(s), 1 intern, latest 2026-11-01 - _AI Intern_
 - **Elas** - 1 role(s), 1 intern, latest 2026-11-10 - _Data Science Intern_
-- **Elicit** - 1 role(s), latest 2026-10-17 - _Senior Software Engineer, Data and Integrations_
 - **Eliseai** - 1 role(s), latest 2026-11-09 - _Junior Research Scientist_
 - **Eragon** - 1 role(s), latest 2026-10-28 - _Member of Technical Staff - Product_
-- **Figure AI** - 1 role(s), 1 intern, latest 2026-10-24 - _Developer Productivity Intern_
+- **Everops** - 1 role(s), latest 2026-11-17 - _Senior DevOps Engineer (AI-Enabled Platform Engineering)_
+- **Forterra** - 1 role(s), 1 intern, latest 2026-11-16 - _Software Engineer Intern_
 - **Forum Ventures** - 1 role(s), latest 2026-11-06 - _Founder, AI Insurance_
 - **Georgian** - 1 role(s), latest 2026-11-11 - _AI Tech Lead - Physical AI & Robotics_
 - **Gimlet** - 1 role(s), latest 2026-10-26 - _Member of Technical Staff -  GPU Performance_
 - **Goodfire** - 1 role(s), latest 2026-11-05 - _Member of Technical Staff (Security)_
 - **Gotion, Inc.** - 1 role(s), latest 2026-11-03 - _Machine Learning Engineer_
+- **Gravity** - 1 role(s), latest 2026-11-19 - _Senior Ads ML Engineer_
+- **Greptile** - 1 role(s), latest 2026-11-16 - _Founding Data Scientist_
+- **Hammerhead Ai** - 1 role(s), latest 2026-11-20 - _Data Scientist_
 - **Hellyeah** - 1 role(s), latest 2026-11-02 - _Senior AI Infrastructure Engineer_
 - **HoYoverse** - 1 role(s), 1 intern, latest 2026-11-06 - _Research Scientist Intern - Video Generation_
 - **humans&** - 1 role(s), latest 2026-11-02 - _humans&_
+- **IDMe University Recruiting** - 1 role(s), 1 intern, latest 2026-10-23 - _Summer Intern 2027 - Analytics Engineer Intern_
+- **Influxdata** - 1 role(s), latest 2026-11-06 - _Senior Software Engineer, Database_
 - **Integrated Biosciences, Inc.** - 1 role(s), latest 2026-11-14 - _Software Engineer, Robotics_
 - **Ironcladhq** - 1 role(s), latest 2026-11-05 - _Senior Staff Software Engineer, Developer Productivity_
-- **Jordan Park Group** - 1 role(s), latest 2026-10-20 - _Associate - Full Stack Software Engineer_
 - **Joulent** - 1 role(s), latest 2026-11-13 - _Joulent_
-- **Judgmentlabs** - 1 role(s), latest 2026-10-20 - _Member of Technical Staff, Deployment Engineer_
-- **Juul Labs** - 1 role(s), latest 2026-10-27 - _Full Stack Software Engineer_
-- **Latentlabs** - 1 role(s), latest 2026-11-06 - _Research Scientist_
+- **Koahlabs** - 1 role(s), latest 2026-11-18 - _Developer Growth_
+- **Linqapp** - 1 role(s), latest 2026-11-18 - _Forward Deployed Engineer_
 - **Lumen Labs** - 1 role(s), latest 2026-11-04 - _Lumen Labs_
 - **Luminai** - 1 role(s), latest 2026-11-05 - _Applied AI Engineer, Team Lead _
 - **Lyte AI** - 1 role(s), 1 intern, latest 2026-11-05 - _Software Engineering Intern_
 - **Mach Industries** - 1 role(s), 1 intern, latest 2026-10-21 - _Engineering Intern, Software/GNC_
-- **Mach9** - 1 role(s), latest 2026-10-21 - _Software Engineer - 3D Graphics_
 - **Mantlebio** - 1 role(s), 1 intern, latest 2026-11-10 - _Computational Biology Research Engineer Intern_
-- **Materialsecurity** - 1 role(s), latest 2026-10-16 - _Senior Site Reliability Engineer_
 - **Merge** - 1 role(s), latest 2026-11-13 - _Analytics Engineer_
 - **Meshy** - 1 role(s), latest 2026-11-13 - _Senior Software Engineer, API_
 - **Mixpanel** - 1 role(s), latest 2026-10-27 - _Software Engineer, Growth_
-- **Moss** - 1 role(s), 1 intern, latest 2026-11-07 - _Intern, ML / Perception / Robotics_
 - **Native** - 1 role(s), latest 2026-11-12 - _Native_
 - **Nevoya** - 1 role(s), latest 2026-10-28 - _AI Operations Associate_
-- **Nexxa** - 1 role(s), latest 2026-10-19 - _Senior Software Development Engineer in Test (SDET), QA - AI Systems_
-- **Nubank** - 1 role(s), 1 intern, latest 2026-10-19 - _AI Core PhD Research Intern_
+- **NexHealth** - 1 role(s), latest 2026-11-09 - _Senior Software Engineer, Platform_
+- **Obvio** - 1 role(s), latest 2026-11-04 - _Software Engineer - Traffic Studies_
 - **One Robot** - 1 role(s), 1 intern, latest 2026-10-31 - _Machine Learning Intern_
 - **Openclaw Foundation Inc** - 1 role(s), latest 2026-11-13 - _Mobile Engineer (Member of Technical Staff)_
+- **Opusclip** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Research Intern_
 - **Pacbio** - 1 role(s), latest 2026-11-04 - _Scientist II, Bioinformatics (Applications Lab)_
 - **Palona AI** - 1 role(s), 1 intern, latest 2026-10-29 - _PhD Research Intern - Robotics & Physical AI_
 - **Parkade** - 1 role(s), latest 2026-11-03 - _Staff Front End Software Engineer_
 - **Payzen Inc** - 1 role(s), latest 2026-10-30 - _Senior Software Engineer_
-- **Physical Reasoning** - 1 role(s), 1 intern, latest 2026-10-17 - _Software Engineering Intern_
+- **Phylo** - 1 role(s), latest 2026-11-17 - _Member of Technical Staff - Forward Deployed Engineer_
 - **Polymath** - 1 role(s), latest 2026-11-09 - _Polymath_
 - **Postman** - 1 role(s), 1 intern, latest 2026-11-13 - _AI Engineer Intern_
 - **Pylon** - 1 role(s), latest 2026-11-09 - _Generalist Software Engineer(s)_
 - **Rambus** - 1 role(s), 1 intern, latest 2026-11-10 - _Forward Deployed Engineer Intern - AI & Enterprise Systems_
 - **RetailReady** - 1 role(s), 1 intern, latest 2026-11-10 - _Full Stack Intern_
-- **Rillet** - 1 role(s), latest 2026-11-12 - _Staff Software Engineer, Revenue & Billing_
 - **Sapiom** - 1 role(s), latest 2026-10-26 - _Member of Technical Staff (Payments)_
 - **Saviynt** - 1 role(s), 1 intern, latest 2026-10-27 - _Research Scientist Intern_
 - **Sift** - 1 role(s), latest 2026-10-28 - _Machine Learning Engineer_
 - **SigIQ.ai** - 1 role(s), 1 intern, latest 2026-11-10 - _Machine Learning Intern/Resident_
 - **SK hynix** - 1 role(s), 1 intern, latest 2026-11-12 - _Embedded Software Engineer Intern_
 - **Skild AI** - 1 role(s), latest 2026-10-28 - _Software Engineer, Robot Integration and Test_
-- **Skylo** - 1 role(s), latest 2026-10-28 - _Applied AI Engineer, Agentic Systems & Identity_
 - **Sparcle** - 1 role(s), latest 2026-11-06 - _Sparcle_
-- **Spring Fertility** - 1 role(s), latest 2026-11-11 - _Director of AI Transformation & Digital Patient Experience_
 - **Stealth Health-Tech Startup** - 1 role(s), latest 2026-11-09 - _Stealth Health-Tech Startup_
 - **Subimage (YC W25)** - 1 role(s), latest 2026-11-02 - _Subimage (YC W25)_
 - **Substrate** - 1 role(s), 1 intern, latest 2026-11-10 - _Systems Software Engineer Intern_
@@ -3651,38 +3516,36 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Thebotcompany** - 1 role(s), latest 2026-11-03 - _Firmware_
 - **Toshiba International Corporation** - 1 role(s), 1 intern, latest 2026-10-27 - _Firmware Engineer Intern_
 - **Treasury Prime** - 1 role(s), latest 2026-10-22 - _Senior DevOps Engineer_
-- **Typeface** - 1 role(s), latest 2026-10-19 - _Staff Cloud Security Engineer _
-- **Unify** - 1 role(s), latest 2026-10-20 - _Applied AI Engineer_
-- **UnitedMasters | Translation** - 1 role(s), latest 2026-10-16 - _Staff Site Reliability Engineer_
+- **Usekernel** - 1 role(s), latest 2026-11-19 - _Security Software Engineer_
+- **Valeriehealth** - 1 role(s), latest 2026-11-19 - _AI Operations Specialist_
 - **Verition Group** - 1 role(s), 1 intern, latest 2026-10-28 - _AI Associate Intern, Equity Long/Short_
 - **Vigil Labs** - 1 role(s), 1 intern, latest 2026-10-26 - _Software Engineer Intern_
 - **Vohuman - Agentastic** - 1 role(s), latest 2026-11-03 - _Vohuman - Agentastic_
 - **Vooma** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineering Intern_
-- **Watershed** - 1 role(s), latest 2026-10-15 - _Software engineer, cloud infrastructure_
 - **Withpulley** - 1 role(s), latest 2026-11-10 - _Software Engineer, Platform_
 - **Workato** - 1 role(s), latest 2026-11-06 - _Senior Software Engineer_
 
-### Seattle (41)
-- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
+### Seattle (39)
+- **Visa** - 29 role(s), 29 intern, latest 2026-11-12 - _Data Science Intern - Data and AI Team_
 - **GE Vernova** - 11 role(s), 11 intern, latest 2026-10-30 - _SCS Commercial Intern - : AI Data Mining Agent_
 - **Sonos** - 10 role(s), 10 intern, latest 2026-11-02 - _Software Engineering Co-op - Signal Processing_
 - **Aurora Innovation** - 9 role(s), 9 intern, latest 2026-11-13 - _Core Autonomy Software Intern - C++_
-- **D Matrix** - 9 role(s), latest 2026-11-11 - _Staff Systems and Platforms Software Engineer_
 - **Costco** - 8 role(s), 8 intern, latest 2026-11-02 - _CDS Intern - Powerapps Developer - ECM Digital Workflow_
-- **Atlassian** - 7 role(s), 7 intern, latest 2026-10-26 - _Machine Learning Intern_
-- **NexHealth** - 7 role(s), latest 2026-11-09 - _Senior Software Engineer, Fullstack, Practice Eng_
-- **VYNYL** - 6 role(s), latest 2026-10-30 - _Senior Full Stack Python Engineer_
+- **D Matrix** - 7 role(s), latest 2026-11-11 - _Staff Systems and Platforms Software Engineer_
+- **Atlassian** - 6 role(s), 6 intern, latest 2026-10-26 - _Data Scientist Intern - Multiple Teams_
 - **Adobe** - 5 role(s), 5 intern, latest 2026-10-24 - _Applied and Research Scientist/Engineer Intern_
+- **Motive** - 5 role(s), latest 2026-11-19 - _Data Analyst II_
+- **Stripe** - 5 role(s), 5 intern, latest 2026-10-30 - _Software Engineer Intern_
 - **Zillow** - 5 role(s), 5 intern, latest 2026-10-26 - _Applied Scientist Intern - Economics_
+- **Carnival Corporation** - 4 role(s), 4 intern, latest 2026-11-19 - _Data & AI Solutions Intern_
 - **JP Morgan Chase** - 4 role(s), 4 intern, latest 2026-10-27 - _AI Research Associate Program Intern_
-- **The Allen Institute for Artificial Intelligence** - 4 role(s), 1 intern, latest 2026-11-06 - _Research Engineer, Climate Modeling _
 - **CWAN** - 3 role(s), 3 intern, latest 2026-11-03 - _Software Development Intern_
 - **GenScript** - 3 role(s), 1 intern, latest 2026-11-05 - _AI Intern, Enterprise Agent Development _
-- **Integrate** - 3 role(s), 3 intern, latest 2026-10-20 - _Software Engineer Intern_
+- **Impinj** - 3 role(s), latest 2026-11-09 - _Senior Software Engineer_
 - **Level** - 3 role(s), latest 2026-11-05 - _Staff Fullstack Web Engineer_
-- **Monolithicpower** - 3 role(s), 1 intern, latest 2026-10-28 - _AI Developer Intern_
 - **Pacific Northwest National Laboratory** - 3 role(s), 3 intern, latest 2026-11-02 - _NSIP Master's Intern - Artificial Intelligence & Data Analytics - SWE Conference_
 - **Stoke Space ** - 3 role(s), 2 intern, latest 2026-11-04 - _Software Integration Engineer - Test Site_
+- **Amperity** - 2 role(s), 2 intern, latest 2026-11-19 - _Software Development Engineer Intern_
 - **Astronics** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
 - **CoreWeave** - 2 role(s), latest 2026-11-02 - _CoreWeave_
 - **DataRobot** - 2 role(s), 2 intern, latest 2026-11-06 - _Deep Learning Research Engineer Intern_
@@ -3690,113 +3553,116 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Golden Analytics** - 2 role(s), 2 intern, latest 2026-11-05 - _Software Engineer Intern_
 - **Overland AI** - 2 role(s), 2 intern, latest 2026-11-05 - _Software Engineering Intern_
 - **Perspective Therapeutics** - 2 role(s), 2 intern, latest 2026-10-28 - _AI Innovation Intern_
-- **Uber** - 2 role(s), 2 intern, latest 2026-10-21 - _Software Engineer Intern_
+- **Read Ai** - 2 role(s), latest 2026-11-18 - _Software Engineer - Fullstack_
 - **Aurelian** - 1 role(s), latest 2026-11-02 - _Forward Deployed Engineer_
 - **Compa** - 1 role(s), latest 2026-11-06 - _Staff Security Engineer, AI_
 - **Duranta ( https://getduranta.com/ ) is hiring a computer vis** - 1 role(s), latest 2026-11-02 - _Duranta ( https://getduranta.com/ ) is hiring a computer vision engineer, enterprise accou_
 - **Hackerone** - 1 role(s), latest 2026-10-27 - _Staff Software Engineer, Applied AI_
-- **LevelTen Energy** - 1 role(s), latest 2026-11-12 - _Cloud Engineering Manager, Infrastructure_
-- **Qualtrics** - 1 role(s), latest 2026-10-30 - _Senior Machine Learning Engineer_
+- **NexHealth** - 1 role(s), latest 2026-11-09 - _Senior Software Engineer, Platform_
+- **PitchBook Data** - 1 role(s), latest 2026-11-16 - _Sr. Software Development Engineer, Back End_
 - **Scholarly** - 1 role(s), latest 2026-11-02 - _Scholarly_
 - **Sift** - 1 role(s), latest 2026-10-28 - _Machine Learning Engineer_
 - **Symmetry** - 1 role(s), latest 2026-11-13 - _Senior Applied AI Engineer_
-- **The Allen Institute for AI** - 1 role(s), 1 intern, latest 2026-10-19 - _Research Intern - AI for Science_
+- **Usekernel** - 1 role(s), latest 2026-11-19 - _Security Software Engineer_
 - **Withpulley** - 1 role(s), latest 2026-11-10 - _Software Engineer, Platform_
-- **Wrapbook** - 1 role(s), latest 2026-10-15 - _Senior Software Engineer II, Agentic AI_
-- **Yoodli AI Roleplays** - 1 role(s), latest 2026-10-15 - _Principal Data Scientist_
 
-### New York City (162)
+### New York City (169)
+- **Signalfire** - 48 role(s), latest 2026-11-17 - _Staff Full Stack Software Engineer - VC Backed Startups_
 - **Intercontinental Exchange** - 25 role(s), 25 intern, latest 2026-11-06 - _Data Science Intern_
-- **Johnson & Johnson** - 17 role(s), 17 intern, latest 2026-11-03 - _Production Data Analyst Co-op - Manufacturing_
-- **Justworks** - 12 role(s), latest 2026-11-12 - _Senior AI Enablement Engineer, People_
+- **Sierra** - 19 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
+- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
+- **Johnson & Johnson** - 14 role(s), 14 intern, latest 2026-11-03 - _Software Engineer Co-op_
+- **Justworks** - 11 role(s), latest 2026-11-12 - _Senior AI Engineer, People_
 - **SeatGeek** - 10 role(s), 4 intern, latest 2026-11-05 - _Senior Data Analyst, Supply_
-- **Kitware** - 9 role(s), 4 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
-- **EvolutionIQ** - 8 role(s), latest 2026-11-13 - _AI Engineer (CCC Auto / Agentic)_
-- **Patreon** - 8 role(s), 4 intern, latest 2026-11-13 - _Director of Platform Engineering_
+- **Reflectionai** - 9 role(s), latest 2026-11-16 - _Member of Technical Staff - Safety_
 - **Dow Jones** - 7 role(s), 7 intern, latest 2026-10-30 - _Data Analyst Intern_
+- **Patreon** - 7 role(s), 4 intern, latest 2026-11-13 - _Director of Platform Engineering_
 - **SageSure** - 7 role(s), 7 intern, latest 2026-10-29 - _Data Scientist Intern_
-- **Embedding Vc** - 6 role(s), latest 2026-10-22 - _Member of Technical Staff, Applied Research_
-- **Gecko Robotics** - 6 role(s), 4 intern, latest 2026-11-12 - _AI/Machine Learning Engineering Intern_
+- **Distributed Spectrum** - 6 role(s), latest 2026-11-18 - _Technical Lead, Backend Systems_
 - **Genesis Molecular Ai** - 6 role(s), 4 intern, latest 2026-10-31 - _Applied ML Scientist (Staff / Principal)_
+- **ICONIQ Capital** - 6 role(s), 6 intern, latest 2026-11-16 - _Data & Analytics Intern_
+- **Judi Health** - 6 role(s), 3 intern, latest 2026-11-17 - _AI Solutions Intern_
+- **Kitware** - 6 role(s), 1 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
 - **NBCUniversal** - 6 role(s), 6 intern, latest 2026-11-11 - _Software Engineer Intern_
-- **Pallet** - 6 role(s), latest 2026-11-07 - _Senior Member of Technical Staff, Platform Engineer (Infra)_
 - **Adobe** - 5 role(s), 5 intern, latest 2026-10-24 - _Applied and Research Scientist/Engineer Intern_
 - **Arcesium LLC** - 5 role(s), 5 intern, latest 2026-11-11 - _AI Transformation Intern_
-- **Brainco** - 5 role(s), latest 2026-11-06 - _AI Platform Engineer, Developer Productivity_
 - **Capco** - 5 role(s), latest 2026-10-29 - _AI Technical Architect_
 - **Celonis** - 5 role(s), latest 2026-11-10 - _Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program_
 - **DreamWorks Animation** - 5 role(s), 5 intern, latest 2026-11-09 - _Software Engineer Intern_
-- **Normalcomputing** - 5 role(s), latest 2026-10-27 - _Compiler Backend Engineer_
+- **Pallet** - 5 role(s), latest 2026-11-07 - _Senior Member of Technical Staff, Platform Engineer (Infra)_
+- **Stripe** - 5 role(s), 5 intern, latest 2026-10-30 - _Software Engineer Intern_
+- **Brainco** - 4 role(s), latest 2026-11-06 - _AI Platform Engineer, Developer Productivity_
+- **Citizen** - 4 role(s), latest 2026-11-19 - _Senior iOS Engineer_
 - **Confido** - 4 role(s), latest 2026-11-03 - _Data Engineering Manager/Head of Data_
-- **Healthpeak Properties** - 4 role(s), 4 intern, latest 2026-10-16 - _Forward Deployed Software Engineer Intern_
-- **Hover** - 4 role(s), latest 2026-10-20 - _Director of Engineering, Mobile Capture_
+- **Depthfirst** - 4 role(s), latest 2026-11-19 - _Senior Software Engineer, Corporate Security_
 - **JP Morgan Chase** - 4 role(s), 4 intern, latest 2026-10-27 - _AI Research Associate Program Intern_
 - **Percepta** - 4 role(s), latest 2026-11-09 - _Research Scientist – Reinforcement Learning (RL)_
+- **Pinecone** - 4 role(s), latest 2026-11-19 - _Staff Developer Advocate _
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
 - **ShopBack** - 4 role(s), 4 intern, latest 2026-10-31 - _Software Engineer Intern_
-- **Sony** - 4 role(s), 4 intern, latest 2026-10-22 - _Audio Processing and Machine Learning Intern - Music Technology_
 - **Traba** - 4 role(s), latest 2026-11-09 - _Senior Software Engineer (AI Agents)_
-- **Valinor** - 4 role(s), latest 2026-10-26 - _Software Engineer, Backend (Platform)_
 - **Adaption** - 3 role(s), latest 2026-11-10 - _Research Scientist_
-- **Blossom Health** - 3 role(s), latest 2026-11-06 - _Software Engineer_
 - **Cboe Global Markets** - 3 role(s), 3 intern, latest 2026-11-12 - _Software Engineer Intern, C++_
 - **Coast** - 3 role(s), latest 2026-11-06 - _AI Operations Engineer _
 - **Duolingo University Recruitment** - 3 role(s), 2 intern, latest 2026-11-06 - _AI Research Engineer, New PhD Graduate _
-- **Fidelity Investments** - 3 role(s), 3 intern, latest 2026-10-21 - _Undergraduate Internship - Software_
 - **Guardian Life** - 3 role(s), 3 intern, latest 2026-11-03 - _Data Engineering Intern, Digital & Technology_
 - **JPMorganChase** - 3 role(s), 2 intern, latest 2026-11-02 - _AI Research Associate Intern_
 - **Linkup** - 3 role(s), 2 intern, latest 2026-10-23 - _DevOps Engineer_
-- **Melotech** - 3 role(s), latest 2026-10-15 - _Full-Stack Developer, Music & Audio_
-- **PagerDuty** - 3 role(s), latest 2026-10-16 - _Forward Deployed Engineer (SDEV)_
+- **Pear Vc** - 3 role(s), latest 2026-11-17 - _Head of AI Deployment_
 - **Resolveai** - 3 role(s), latest 2026-11-06 - _Member of Technical Staff – Tech Lead_
 - **St Labs** - 3 role(s), latest 2026-11-10 - _Software Engineer, Agents_
+- **Tatari** - 3 role(s), latest 2026-11-20 - _Staff Backend Engineer_
 - **Tracelabs** - 3 role(s), 2 intern, latest 2026-10-23 - _Machine Learning Engineer, Applied_
+- **Valon** - 3 role(s), latest 2026-11-16 - _Senior Cloud Infrastructure Engineer_
 - **Voyant Photonics** - 3 role(s), latest 2026-10-22 - _Systems Software Engineer, Hardware Validation_
 - **ACLU Kentucky** - 2 role(s), 2 intern, latest 2026-10-27 - _Undergraduate Software Engineer Intern - Technology and Analytics Department-Educate Pod_
-- **Adonis** - 2 role(s), latest 2026-11-04 - _Senior Software Engineer_
-- **Ardian** - 2 role(s), 2 intern, latest 2026-10-15 - _Data Scientist Intern_
 - **Beli** - 2 role(s), 2 intern, latest 2026-10-28 - _Software Engineer Intern_
+- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
+- **Biohub** - 2 role(s), 1 intern, latest 2026-11-20 - _AI Research Scientist Intern_
 - **C1** - 2 role(s), latest 2026-11-05 - _Software Engineer_
-- **Carta** - 2 role(s), latest 2026-10-16 - _Senior Software Engineer II, Investors_
-- **Clair** - 2 role(s), latest 2026-11-13 - _Senior Fullstack Engineer, Core Products_
+- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
 - **Clay** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
 - **Claylabs** - 2 role(s), latest 2026-11-14 - _Software Engineer, GTM Ops_
-- **Crosby** - 2 role(s), latest 2026-10-15 - _Member of Technical Staff, Infrastructure_
+- **Cloaked** - 2 role(s), latest 2026-11-18 - _Staff Software Engineer (Full Stack & Backend)_
+- **Doppel** - 2 role(s), latest 2026-11-17 - _Software Engineer, Email_
+- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
 - **Finch Legal** - 2 role(s), latest 2026-10-29 - _Member of Technical Staff_
 - **Formulary Financial** - 2 role(s), 2 intern, latest 2026-11-08 - _Software Engineer Intern_
 - **Garage** - 2 role(s), latest 2026-11-08 - _Software Engineer, Growth_
+- **Gecko Robotics** - 2 role(s), latest 2026-11-12 - _Software Engineer_
 - **Generalintuition Medal** - 2 role(s), latest 2026-10-30 - _Member of Technical Staff – Research_
 - **Genius AI** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Engineer Intern_
-- **Govsignals** - 2 role(s), latest 2026-11-03 - _Platform Engineer_
+- **IEX Group** - 2 role(s), latest 2026-11-02 - _Software Engineer for Test_
 - **Jomboy Media** - 2 role(s), 2 intern, latest 2026-11-03 - _Business Intelligence Intern - Spring 2027_
 - **Known** - 2 role(s), latest 2026-10-27 - _Backend Engineer_
-- **Leap** - 2 role(s), latest 2026-10-16 - _Head of Data Science & Analytics_
 - **Lorikeet** - 2 role(s), latest 2026-11-13 - _Senior Software Engineer_
 - **Makai Labs** - 2 role(s), latest 2026-11-03 - _AI Engineer _
 - **Mimica** - 2 role(s), latest 2026-11-05 - _Senior/Lead Machine Learning Engineer_
 - **Niural** - 2 role(s), 2 intern, latest 2026-11-06 - _AI Product Operator Intern_
 - **Nory Co** - 2 role(s), latest 2026-11-11 - _School Break Day Camp Coding Lead Teacher (Manhattan, Brooklyn)_
+- **Octaura** - 2 role(s), 2 intern, latest 2026-11-16 - _Data Engineer Intern_
 - **Openai Deployment Company** - 2 role(s), latest 2026-10-27 - _Forward Deployed Engineer - Cybersecurity - US_
 - **Orbital** - 2 role(s), latest 2026-11-13 - _AI Ops Engineer (GTM) _
-- **Polymarket** - 2 role(s), latest 2026-10-16 - _Staff Backend Engineer_
 - **Probook** - 2 role(s), latest 2026-11-05 - _Member of Technical Staff - Product Engineering_
-- **Recidiviz** - 2 role(s), latest 2026-10-26 - _Data Analyst _
-- **Solstice** - 2 role(s), latest 2026-10-20 - _Member of Technical Staff (Fullstack AI)_
+- **River** - 2 role(s), latest 2026-11-17 - _Staff Platform Engineer_
 - **Springs Window Fashions** - 2 role(s), 2 intern, latest 2026-11-07 - _Textile Engineering Analytics & Software Intern_
 - **Talos** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Engineer Intern, RFQ_
 - **Talos Trading** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Engineer Intern, Dealer_
 - **Thread Ai** - 2 role(s), latest 2026-10-27 - _Applied AI Strategist, Federal_
 - **Trace Labs** - 2 role(s), 2 intern, latest 2026-10-23 - _Robotics Engineer Intern - Hardware & Software_
 - **Trinity Life Sciences** - 2 role(s), 2 intern, latest 2026-10-27 - _Data Science Intern_
-- **TripleLift ** - 2 role(s), latest 2026-10-26 - _Senior Data Engineer_
+- **Valinor** - 2 role(s), latest 2026-10-26 - _Software Engineer, Backend (Platform)_
 - **Walrus** - 2 role(s), 2 intern, latest 2026-10-21 - _Full Stack Developer Intern_
-- **Wealth Com** - 2 role(s), latest 2026-10-19 - _Sr Data Engineer_
-- **Workwhilejobs** - 2 role(s), latest 2026-11-10 - _Software Engineer, Fullstack_
 - **WTW** - 2 role(s), 2 intern, latest 2026-11-13 - _Data Analyst Intern_
 - ***Confidential Healthcare AI Startup** - 1 role(s), latest 2026-11-13 - _*Confidential Healthcare AI Startup_
+- **Adaptive Innovations** - 1 role(s), latest 2026-11-19 - _Software Engineer, Agents_
+- **Adonis** - 1 role(s), latest 2026-10-22 - _Senior Software Engineer_
 - **Ajax** - 1 role(s), latest 2026-11-05 - _Forward Deployed Engineer_
-- **Analyticpartners** - 1 role(s), 1 intern, latest 2026-10-21 - _Data Science Co-Op_
+- **Ataraxis Ai** - 1 role(s), latest 2026-11-16 - _Software Engineer_
+- **Atlas** - 1 role(s), latest 2026-11-18 - _Software Engineer _
 - **Avantos** - 1 role(s), latest 2026-10-29 - _Senior Software Engineer, AI Platform_
 - **AXA** - 1 role(s), 1 intern, latest 2026-10-29 - _Underwriting Data & Analytics Intern_
+- **Barry's** - 1 role(s), 1 intern, latest 2026-11-19 - _Undergraduate Summer Scholar Intern - Data Analyst_
 - **Beparallel** - 1 role(s), latest 2026-11-06 - _Medical Coding Lead, US_
 - **Bertelsmann** - 1 role(s), 1 intern, latest 2026-10-23 - _Data Science Intern_
 - **Bikky** - 1 role(s), latest 2026-11-04 - _Bikky_
@@ -3804,40 +3670,43 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Blockhouse** - 1 role(s), latest 2026-11-06 - _Quant Developer, Trading Systems (Rust and C++)_
 - **Bonfire Analytics** - 1 role(s), latest 2026-11-13 - _Bonfire Analytics_
 - **Business Insider** - 1 role(s), latest 2026-11-13 - _Programmer, Streaming & Video Operations_
+- **CAIS** - 1 role(s), latest 2026-11-19 - _Applied AI Engineer_
 - **ChukMedia** - 1 role(s), latest 2026-11-11 - _Data Analytics Resident_
 - **Clad (YC W23)** - 1 role(s), latest 2026-11-03 - _Clad (YC W23)_
+- **Clair** - 1 role(s), latest 2026-11-13 - _Senior Data Analyst_
 - **Cockroach Labs** - 1 role(s), latest 2026-11-10 - _Member of Technical Staff (Storage)_
+- **Commvault** - 1 role(s), latest 2026-11-19 - _Cloud Partner Business Manager _
 - **Conduct** - 1 role(s), latest 2026-11-13 - _Platform Engineer_
 - **Credit Genie** - 1 role(s), latest 2026-11-02 - _Credit Genie_
 - **Darkroom** - 1 role(s), latest 2026-11-04 - _Full-Stack Engineer_
-- **Digital Asset** - 1 role(s), latest 2026-10-16 - _Director, Data Architecture (AI Enablement)_
 - **Dirac, Inc.** - 1 role(s), latest 2026-11-13 - _Software Engineer_
-- **DV Trading** - 1 role(s), latest 2026-10-15 - _Quantitative Software Engineer (DV Commodities)_
 - **Edra** - 1 role(s), latest 2026-10-29 - _AI Research Engineer (New York)_
 - **Elm AI** - 1 role(s), latest 2026-11-13 - _Elm AI_
-- **Engflow** - 1 role(s), latest 2026-10-16 - _Site Reliability Engineer_
+- **Emerson Collective** - 1 role(s), 1 intern, latest 2026-11-19 - _Technology Intern, CRM AI Enablement_
 - **Equall** - 1 role(s), latest 2026-11-02 - _Equall_
-- **Exponent** - 1 role(s), latest 2026-11-03 - _Exponent_
 - **Farsight** - 1 role(s), latest 2026-10-28 - _Senior Software Engineer_
 - **Fora** - 1 role(s), latest 2026-11-11 - _Data Scientist_
+- **Forbes** - 1 role(s), latest 2026-11-19 - _Director, Programming, ForbesLive_
 - **Forum Ventures** - 1 role(s), latest 2026-11-06 - _Founder, AI Insurance_
 - **Gannett Fleming** - 1 role(s), 1 intern, latest 2026-11-06 - _Data Analytics Intern_
-- **Good Inside** - 1 role(s), latest 2026-10-23 - _Senior Analytics Engineer_
+- **Genius Sports** - 1 role(s), latest 2026-10-30 - _Senior Site Reliability Engineer_
 - **Govdash** - 1 role(s), latest 2026-11-13 - _Software Engineer _
 - **Grey State Apparel** - 1 role(s), 1 intern, latest 2026-11-10 - _Data Analyst Intern_
+- **Harry's** - 1 role(s), latest 2026-11-18 - _Senior Software Engineer, DTC_
 - **Headstarter** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineering Intern, Agents & FE_
 - **ICD** - 1 role(s), 1 intern, latest 2026-11-06 - _AI/ML Engineering Intern_
 - **Joinpogo** - 1 role(s), latest 2026-11-11 - _Full Stack Engineer_
 - **Kalshi** - 1 role(s), latest 2026-11-04 - _Software Engineer, Growth_
-- **Krakentech** - 1 role(s), latest 2026-11-06 - _Forward Deployed Engineer (Client Solutions)_
+- **KBRA** - 1 role(s), latest 2026-11-18 - _Senior Director of AI (NY)_
+- **Koahlabs** - 1 role(s), latest 2026-11-18 - _Developer Growth_
 - **Kroo** - 1 role(s), latest 2026-11-11 - _Kroo_
-- **Latent%20Defense** - 1 role(s), latest 2026-10-16 - _Staff Software Engineer_
+- **Linqapp** - 1 role(s), latest 2026-11-18 - _Forward Deployed Engineer_
 - **Lio** - 1 role(s), latest 2026-10-24 - _Oracle Procurement Expert (AI Procurement Integration)_
 - **Luminai** - 1 role(s), latest 2026-11-05 - _Applied AI Engineer, Team Lead _
+- **Mammoth Brands** - 1 role(s), latest 2026-11-18 - _Senior Software Engineer, DTC_
 - **Mason** - 1 role(s), 1 intern, latest 2026-11-10 - _AI Engineer Intern_
 - **Morgan Stanley** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineer Co-op, Parametric_
 - **Motherduck** - 1 role(s), latest 2026-10-30 - _Software Engineer - Database_
-- **Neko Health** - 1 role(s), latest 2026-10-15 - _Lead Software Engineer - Medical OS_
 - **Nirvana Robotics** - 1 role(s), latest 2026-11-05 - _Nirvana Robotics_
 - **Nivoda** - 1 role(s), latest 2026-10-22 - _Senior Full Stack Engineer – Growth Pod_
 - **Normal Computing** - 1 role(s), latest 2026-10-27 - _AI Research Resident - Algorithms Codesign_
@@ -3845,34 +3714,32 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Passagehealth** - 1 role(s), latest 2026-10-23 - _Senior Platform Engineer_
 - **Permitflow** - 1 role(s), latest 2026-11-04 - _Principal Software Engineer, Platform_
 - **Perry** - 1 role(s), latest 2026-11-03 - _Perry_
-- **Physical Reasoning** - 1 role(s), 1 intern, latest 2026-10-17 - _Software Engineering Intern_
-- **PhysicsX** - 1 role(s), 1 intern, latest 2026-11-12 - _Data Science Intern_
 - **Piramidal (YC W24)** - 1 role(s), latest 2026-11-05 - _Piramidal (YC W24)_
 - **Pontera** - 1 role(s), latest 2026-10-30 - _Senior Data Engineer_
 - **Posh** - 1 role(s), latest 2026-10-30 - _Head of Data & ML_
-- **Pyyne** - 1 role(s), latest 2026-11-02 - _Sr. Backend Engineer _
 - **Radar** - 1 role(s), latest 2026-10-22 - _Senior/Staff Software Engineer, Search _
 - **Radix Trading Experienced Job Board** - 1 role(s), latest 2026-10-30 - _AI Engineer_
 - **Rallyuxr** - 1 role(s), latest 2026-11-09 - _Senior Platform Engineer_
+- **Recidiviz** - 1 role(s), latest 2026-10-26 - _Impact Analytics Data Analyst_
 - **Rfcuny** - 1 role(s), latest 2026-10-28 - _Application Developer_
 - **Rokt** - 1 role(s), latest 2026-10-22 - _Junior Software Engineer Resident_
+- **S&P Global** - 1 role(s), 1 intern, latest 2026-11-18 - _Machine Learning Engineer Intern_
 - **Sola** - 1 role(s), latest 2026-10-23 - _Forward Deployed Engineer_
 - **Special** - 1 role(s), latest 2026-11-03 - _Special_
 - **Tetrix** - 1 role(s), latest 2026-11-11 - _Senior Full Stack Engineer (Python + JavaScript)_
 - **Thought Machine** - 1 role(s), latest 2026-10-22 - _Forward Deployed Engineer - Infrastructure_
 - **Traversal** - 1 role(s), latest 2026-11-03 - _Applied AI Engineer_
 - **Twin Health** - 1 role(s), latest 2026-10-30 - _Lead Health Economics Analytics Engineer_
-- **Two Sigma** - 1 role(s), 1 intern, latest 2026-10-18 - _Software Engineering Intern_
-- **Unify** - 1 role(s), latest 2026-10-20 - _Applied AI Engineer_
 - **United Risk** - 1 role(s), 1 intern, latest 2026-11-02 - _United Risk_
+- **Usekernel** - 1 role(s), latest 2026-11-19 - _Security Software Engineer_
 - **Vatic Investments** - 1 role(s), 1 intern, latest 2026-11-03 - _AI Research Intern_
 - **Verition Group** - 1 role(s), 1 intern, latest 2026-10-28 - _AI Associate Intern, Equity Long/Short_
+- **Viant Technology** - 1 role(s), latest 2026-10-21 - _Staff Software Engineer (Data & Back End), TVision_
 - **Zingage** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineer Co-op_
 
-### Chicago (31)
+### Chicago (30)
 - **PayPal** - 14 role(s), 14 intern, latest 2026-11-05 - _Machine Learning Engineer Intern_
-- **EvolutionIQ** - 8 role(s), latest 2026-11-13 - _AI Engineer (CCC Auto / Agentic)_
-- **NexHealth** - 7 role(s), latest 2026-11-09 - _Senior Software Engineer, Fullstack, Practice Eng_
+- **Constellation Brands** - 11 role(s), 11 intern, latest 2026-11-20 - _AI Enablement Intern_
 - **SageSure** - 7 role(s), 7 intern, latest 2026-10-29 - _Data Scientist Intern_
 - **The Federal Reserve System** - 7 role(s), 7 intern, latest 2026-11-09 - _Computer Science and Software Engineering Intern_
 - **Valtech** - 6 role(s), latest 2026-11-06 - _Client Partner, Growth and AI Augmented _
@@ -3880,99 +3747,102 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **McDonald's** - 5 role(s), 5 intern, latest 2026-11-10 - _Software Development Engineer Intern_
 - **Compeer Financial** - 4 role(s), 1 intern, latest 2026-11-10 - _Principal AI Platform Engineer_
 - **HCSC** - 4 role(s), 4 intern, latest 2026-10-27 - _Developer Intern_
+- **HUB International** - 4 role(s), 4 intern, latest 2026-11-18 - _AI Engineer Intern_
 - **Cboe Global Markets** - 3 role(s), 3 intern, latest 2026-11-12 - _Software Engineer Intern, C++_
 - **CNA Insurance** - 3 role(s), 3 intern, latest 2026-11-03 - _Software Engineering Intern, Technology_
 - **CWAN** - 3 role(s), 3 intern, latest 2026-11-03 - _Software Development Intern_
 - **Revantage Corporate Services** - 3 role(s), 3 intern, latest 2026-10-28 - _Quantitative Developer Intern_
+- **TransUnion** - 3 role(s), 3 intern, latest 2026-11-20 - _Data Science and Analytics Intern_
 - **Ace Hardware** - 2 role(s), 2 intern, latest 2026-10-28 - _IT Associate Software Engineer Intern_
 - **Aon** - 2 role(s), 2 intern, latest 2026-10-21 - _IT / AI Engineer Intern_
-- **Coinflow** - 2 role(s), latest 2026-10-29 - _ML Ops Engineer_
+- **Fever** - 2 role(s), latest 2026-11-17 - _AI Search Innovation Lead - Madrid based_
 - **Chowbus** - 1 role(s), latest 2026-11-10 - _Full Stack Engineer, GTM Systems (Built with and powered by AI)_
 - **Chubb** - 1 role(s), 1 intern, latest 2026-11-05 - _Business Intelligence Intern_
+- **Coinflow** - 1 role(s), latest 2026-10-29 - _ML Ops Engineer_
 - **Echo** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineering Intern_
-- **Ecolab** - 1 role(s), 1 intern, latest 2026-11-03 - _Digital & AI Technology Intern_
 - **ENFOS** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Engineer Intern_
 - **Epsilon** - 1 role(s), latest 2026-11-10 - _Epsilon |Hybrid (Chicago, IL)_
 - **Forum Ventures** - 1 role(s), latest 2026-11-06 - _Founder, AI Insurance_
-- **Home Chef  ** - 1 role(s), latest 2026-10-19 - _Software Engineer II_
 - **Optimal Market Technologies, LLC** - 1 role(s), latest 2026-11-13 - _Senior Software Engineer_
 - **Prospect Equities** - 1 role(s), 1 intern, latest 2026-11-05 - _Backend / Frontend Developer Intern_
 - **Quantum Rise** - 1 role(s), latest 2026-11-02 - _Quantum Rise_
 - **Radix Trading Experienced Job Board** - 1 role(s), latest 2026-10-30 - _AI Engineer_
-- **Rewards Network** - 1 role(s), latest 2026-11-11 - _Front End Engineer (Hybrid)_
 - **Spoton** - 1 role(s), latest 2026-11-10 - _Senior Analytics Platform Engineer_
 
-### Texas (79)
+### Texas (81)
+- **Visa** - 29 role(s), 29 intern, latest 2026-11-12 - _Data Science Intern - Data and AI Team_
+- **Aptiv** - 18 role(s), 18 intern, latest 2026-10-22 - _Compiler Intern - Compiler Team_
 - **PayPal** - 14 role(s), 14 intern, latest 2026-11-05 - _Machine Learning Engineer Intern_
+- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
 - **Sierra Nevada Corporation** - 13 role(s), 12 intern, latest 2026-11-05 - _Software Engineer 1_
-- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
-- **Electronic Arts** - 10 role(s), 10 intern, latest 2026-10-19 - _Software Engineer Intern_
 - **Nissan** - 10 role(s), 10 intern, latest 2026-10-27 - _AI & Data Analytics Intern_
 - **Resideo** - 10 role(s), 10 intern, latest 2026-11-02 - _Embedded Firmware Engineer Intern_
-- **Tyler Technologies** - 10 role(s), 10 intern, latest 2026-11-05 - _Software Development Intern_
 - **Q2** - 9 role(s), 9 intern, latest 2026-11-03 - _Software Engineer Intern_
-- **Verizon Communications** - 8 role(s), 8 intern, latest 2026-10-20 - _AI Science Intern - Network and Technology_
-- **NexHealth** - 7 role(s), latest 2026-11-09 - _Senior Software Engineer, Fullstack, Practice Eng_
 - **The Federal Reserve System** - 7 role(s), 7 intern, latest 2026-11-09 - _Computer Science and Software Engineering Intern_
 - **Toshiba Global Commerce Solutions** - 7 role(s), 7 intern, latest 2026-11-03 - _AI Data Science & Business Analytics Intern_
-- **Marianaminerals** - 6 role(s), latest 2026-11-10 - _Sr. Data Scientist _
-- **Ryan** - 6 role(s), 6 intern, latest 2026-10-16 - _Software Development Intern_
-- **VYNYL** - 6 role(s), latest 2026-10-30 - _Senior Full Stack Python Engineer_
 - **Adobe** - 5 role(s), 5 intern, latest 2026-10-24 - _Applied and Research Scientist/Engineer Intern_
-- **Axiom Space** - 5 role(s), 5 intern, latest 2026-10-29 - _Software Engineer Intern_
 - **Capco** - 5 role(s), latest 2026-10-29 - _AI Technical Architect_
+- **Cirrus Logic** - 5 role(s), 5 intern, latest 2026-11-18 - _Embedded Firmware Engineer Intern_
 - **Hewlett Packard (HP)** - 5 role(s), 5 intern, latest 2026-11-03 - _Software Intern_
 - **Neuralink** - 5 role(s), 3 intern, latest 2026-10-26 - _Infrastructure Engineer, Mechanical Tooling_
+- **Noda Ai** - 5 role(s), latest 2026-11-17 - _AI/ML Engineer_
 - **Toshiba Commerce Solutions** - 5 role(s), 5 intern, latest 2026-11-03 - _Agentic Software Engineering Intern_
 - **Apache Industrial** - 4 role(s), 4 intern, latest 2026-11-09 - _AI Implementation Intern_
+- **Avride** - 4 role(s), latest 2026-11-20 - _Labeling Backend Software Engineer_
+- **Axiom Space** - 4 role(s), 4 intern, latest 2026-10-29 - _Software Engineer Intern_
+- **Birdseye Security Solutions** - 4 role(s), 4 intern, latest 2026-11-17 - _AI Systems Intern_
 - **Dell Technologies** - 4 role(s), 4 intern, latest 2026-11-03 - _Undergraduate Data Science Intern_
 - **DriveTime** - 4 role(s), 4 intern, latest 2026-11-03 - _Data Analytics Intern_
 - **HCSC** - 4 role(s), 4 intern, latest 2026-10-27 - _Developer Intern_
-- **Hitachi** - 4 role(s), 4 intern, latest 2026-11-06 - _Research Intern - Knowledge Engineering & Generative AI_
+- **Michaels Stores** - 4 role(s), 4 intern, latest 2026-11-16 - _Digital Software Engineer Intern_
 - **Plus 2** - 4 role(s), latest 2026-11-12 - _Senior Machine Learning Engineer - 3D Reconstruction_
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
 - **RosaicLabs** - 4 role(s), 4 intern, latest 2026-10-28 - _AI Accelerator Design Verification Engineer Intern_
-- **Valinor** - 4 role(s), latest 2026-10-26 - _Software Engineer, Backend (Platform)_
-- **Ambiq Micro, Inc.** - 3 role(s), latest 2026-11-03 - _Sr Staff Software Engineer - Power Management _
-- **GE Aerospace** - 3 role(s), 3 intern, latest 2026-11-02 - _Data Science Co-op - Flight Analytics Platform_
+- **Ericsson** - 3 role(s), 3 intern, latest 2026-11-14 - _AI and Automation Engineer Intern_
 - **Level** - 3 role(s), latest 2026-11-05 - _Staff Fullstack Web Engineer_
 - **Revantage Corporate Services** - 3 role(s), 3 intern, latest 2026-10-28 - _Quantitative Developer Intern_
 - **8Am** - 2 role(s), latest 2026-11-06 - _Forward Deployed Engineer_
 - **Allen Control Systems** - 2 role(s), 1 intern, latest 2026-10-29 - _DevOps Engineer_
 - **Arista Networks** - 2 role(s), 2 intern, latest 2026-11-10 - _Data Analytics Intern_
+- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
+- **Bread Financial** - 2 role(s), 2 intern, latest 2026-11-16 - _Software Engineer Intern_
 - **Conga** - 2 role(s), latest 2026-10-23 - _Principal Software Engineer_
 - **Corgan** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Development Intern_
 - **Cox** - 2 role(s), 2 intern, latest 2026-11-03 - _Data Scientist Co-op_
+- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
 - **FieldPulse** - 2 role(s), 2 intern, latest 2026-11-13 - _AI Intern_
 - **Hunt Oil Company** - 2 role(s), 2 intern, latest 2026-11-10 - _Application Developer Intern_
-- **ON.energy** - 2 role(s), latest 2026-10-26 - _Senior Quality Assurance Engineer - Cloud & Data Platforms_
-- **Ontic** - 2 role(s), latest 2026-10-29 - _Analytics Engineer _
 - **Paradromics** - 2 role(s), latest 2026-11-02 - _Paradromics_
 - **PMG** - 2 role(s), latest 2026-10-28 - _AI & Software Engineering Lead _
-- **Qualia** - 2 role(s), latest 2026-11-05 - _Engineering Manager 2, Cloud Security_
+- **Renesas Electronics** - 2 role(s), 2 intern, latest 2026-11-20 - _Firmware Engineer Intern_
 - **Republic Finance** - 2 role(s), 2 intern, latest 2026-11-06 - _React Developer Intern_
-- **Sustainment** - 2 role(s), latest 2026-11-13 - _Software Engineer_
 - **SWBC** - 2 role(s), 2 intern, latest 2026-11-03 - _Software Engineering Intern_
 - **The Exploration Company** - 2 role(s), latest 2026-11-07 - _Senior Software System Engineer  _
-- **Toyota** - 2 role(s), 2 intern, latest 2026-10-21 - _Data Science Intern_
+- **Valinor** - 2 role(s), latest 2026-10-26 - _Software Engineer, Backend (Platform)_
 - **Wells Fargo** - 2 role(s), 2 intern, latest 2026-10-26 - _Technology Intern - Early Careers - Data Engineering_
 - **Western Alliance Bancorporation** - 2 role(s), 2 intern, latest 2026-11-05 - _Platform Engineering Intern_
 - **Alcon** - 1 role(s), 1 intern, latest 2026-11-03 - _Software, Data & AI Engineering Intern_
+- **Allied Consultants** - 1 role(s), 1 intern, latest 2026-11-19 - _AI/ML Engineer Intern_
 - **CAMS** - 1 role(s), 1 intern, latest 2026-10-28 - _Application Performance Monitoring Predictive Analytics Engineer Intern_
 - **Career Team** - 1 role(s), latest 2026-11-13 - _Job Developer - Youth_
 - **Cigna** - 1 role(s), 1 intern, latest 2026-11-12 - _Software Engineering Intern_
 - **Cook Systems** - 1 role(s), latest 2026-11-09 - _Data Analytics - Data Scientist_
 - **Dimensional Fund Advisors** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Engineer Intern_
 - **Economy Polymers & Chemicals** - 1 role(s), 1 intern, latest 2026-10-30 - _AI & Business Systems Automation Intern_
-- **Engflow** - 1 role(s), latest 2026-10-16 - _Site Reliability Engineer_
-- **Epay Policy** - 1 role(s), latest 2026-10-27 - _Sr Customer Experience AI Engineer_
 - **Fab2** - 1 role(s), latest 2026-10-27 - _Computer Vision Software Engineer_
 - **Flosports** - 1 role(s), latest 2026-10-23 - _Programming Coordinator - Contract_
+- **Four Hands** - 1 role(s), latest 2026-11-20 - _Product Developer, Dining_
+- **ICON** - 1 role(s), latest 2026-11-05 - _Manager, Robotics Software_
+- **Integra FEC** - 1 role(s), latest 2026-11-18 - _Junior Data Scientist_
 - **Ketjen** - 1 role(s), 1 intern, latest 2026-11-03 - _Data Science Intern_
 - **Lennox** - 1 role(s), 1 intern, latest 2026-11-06 - _AI & Analytics Intern_
-- **LPL Financial Holdings** - 1 role(s), 1 intern, latest 2026-10-18 - _Platform Engineer Intern_
 - **METECS** - 1 role(s), 1 intern, latest 2026-11-05 - _Software Intern_
 - **NCR Atleos** - 1 role(s), 1 intern, latest 2026-11-05 - _Data Science Intern_
+- **OpenTeams** - 1 role(s), latest 2026-11-18 - _Forward Deployed Engineer, AI/ML Infrastructure_
 - **Perryweather** - 1 role(s), latest 2026-11-04 - _Staff Software Engineer_
+- **Plains All American Pipeline** - 1 role(s), 1 intern, latest 2026-11-20 - _Operations Management System Intern - Digital & AI Innovation_
+- **Qualia** - 1 role(s), latest 2026-11-03 - _Engineering Manager 2, Cloud Security_
+- **SoFi Tech Solutions** - 1 role(s), latest 2026-11-16 - _Software Technical Analyst_
 - **Steadily** - 1 role(s), latest 2026-10-29 - _Senior Machine Learning Engineer_
 - **Stealth** - 1 role(s), latest 2026-11-03 - _Stealth_
 - **stealth-startup-community** - 1 role(s), 1 intern, latest 2026-10-27 - _Embedded Firmware and Controls Engineer Intern_
@@ -3980,42 +3850,38 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Tenet Healthcare** - 1 role(s), 1 intern, latest 2026-11-05 - _Data Engineer Intern_
 - **Tokyo Electron** - 1 role(s), 1 intern, latest 2026-11-04 - _Research Scientist Intern - Summer 2027_
 - **TRG** - 1 role(s), 1 intern, latest 2026-11-01 - _Full Stack Application Developer Intern_
-- **University of Texas at Austin** - 1 role(s), 1 intern, latest 2026-10-16 - _Research Assistant: Remote Sensing Intern - UAV/Satellite Image Processing - Computer Scie_
 - **Veryable** - 1 role(s), 1 intern, latest 2026-11-05 - _Platform Engineer Intern_
 
-### Boston (61)
-- **Johnson & Johnson** - 17 role(s), 17 intern, latest 2026-11-03 - _Production Data Analyst Co-op - Manufacturing_
-- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
+### Boston (58)
+- **Visa** - 29 role(s), 29 intern, latest 2026-11-12 - _Data Science Intern - Data and AI Team_
+- **Formlabs** - 16 role(s), 5 intern, latest 2026-11-19 - _Embedded Software Engineer - Entry Level_
+- **Johnson & Johnson** - 14 role(s), 14 intern, latest 2026-11-03 - _Software Engineer Co-op_
+- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
 - **CarGurus** - 12 role(s), 12 intern, latest 2026-11-11 - _Software Engineer Intern - Full Stack_
 - **Regeneron Pharmaceuticals** - 12 role(s), 12 intern, latest 2026-11-03 - _Data Science & Digital Innovation Co-op - Preclinical Manufacturing & Research IT_
 - **GE Vernova** - 11 role(s), 11 intern, latest 2026-10-30 - _SCS Commercial Intern - : AI Data Mining Agent_
 - **Sonos** - 10 role(s), 10 intern, latest 2026-11-02 - _Software Engineering Co-op - Signal Processing_
 - **Booz Allen Hamilton** - 9 role(s), 9 intern, latest 2026-11-10 - _Software Engineer Intern_
-- **Cuspai** - 7 role(s), latest 2026-11-05 - _Scientific Software Engineer (Lab Integration)_
-- **NexHealth** - 7 role(s), latest 2026-11-09 - _Senior Software Engineer, Fullstack, Practice Eng_
+- **Whoop** - 8 role(s), 1 intern, latest 2026-11-17 - _Software Engineering Manager, Business Systems_
 - **Circuithub** - 6 role(s), latest 2026-11-05 - _Software Engineer, Robotics_
+- **PTC** - 6 role(s), 6 intern, latest 2026-11-19 - _Software Engineer Intern_
 - **Wabtec** - 6 role(s), 6 intern, latest 2026-11-03 - _Firmware Engineer Co-op_
 - **Zus Health** - 6 role(s), 4 intern, latest 2026-10-31 - _Staff/Principal AI/ML Engineer_
 - **Adobe** - 5 role(s), 5 intern, latest 2026-10-24 - _Applied and Research Scientist/Engineer Intern_
 - **Celonis** - 5 role(s), latest 2026-11-10 - _Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program_
-- **Mfs** - 5 role(s), 4 intern, latest 2026-11-03 - _Software Engineering, Sr. Data Engineer_
-- **Eclipse Automation** - 4 role(s), 4 intern, latest 2026-10-20 - _Software Developer Co-op_
 - **Elucid** - 4 role(s), 4 intern, latest 2026-11-06 - _Software Engineer Intern_
 - **Merck** - 4 role(s), 3 intern, latest 2026-10-23 - _Associate Scientist Postdoctoral Fellow - AI/ML and Agentic AI for Drug Discovery_
 - **Percepta** - 4 role(s), latest 2026-11-09 - _Research Scientist – Reinforcement Learning (RL)_
-- **Starburst** - 4 role(s), latest 2026-10-23 - _AI Agent Engineer_
-- **Arrowstreetcapital** - 3 role(s), 2 intern, latest 2026-11-11 - _Quantitative Developer Intern, Summer 2027_
-- **Bitsight** - 3 role(s), latest 2026-11-10 - _Principal DevOps Engineer_
-- **Fidelity Investments** - 3 role(s), 3 intern, latest 2026-10-21 - _Undergraduate Internship - Software_
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
 - **KBR Wyle Services** - 3 role(s), 3 intern, latest 2026-11-14 - _Image Processing Software Engineer Intern_
 - **Later** - 3 role(s), 1 intern, latest 2026-10-23 - _Senior Data Platform Engineer_
 - **Telus Digital** - 3 role(s), latest 2026-11-10 - _Senior DevOps Engineer_
 - **Trinzic** - 3 role(s), 3 intern, latest 2026-11-05 - _Image Processing Software Engineer Intern_
-- **AgZen** - 2 role(s), 2 intern, latest 2026-10-16 - _Software Engineer Co-op_
 - **AI x Healthcare Startup** - 2 role(s), latest 2026-11-02 - _AI x Healthcare Startup_
 - **Arrowstreet Capital** - 2 role(s), 2 intern, latest 2026-11-03 - _Software Engineer Intern_
-- **Bracebridge Capital** - 2 role(s), 2 intern, latest 2026-10-19 - _Software Engineer: Business Intelligence Co-op_
-- **Codametrix** - 2 role(s), latest 2026-10-19 - _Senior Data Engineer_
+- **AVEVA** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Developer Intern_
+- **Cadence** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Engineering Intern_
+- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
 - **Conga** - 2 role(s), latest 2026-10-23 - _Principal Software Engineer_
 - **DataRobot** - 2 role(s), 2 intern, latest 2026-11-06 - _Deep Learning Research Engineer Intern_
 - **Delos Data** - 2 role(s), latest 2026-10-28 - _Forward Deployed Engineer_
@@ -4024,128 +3890,146 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Manulife Financial** - 2 role(s), 2 intern, latest 2026-11-13 - _Software Engineering Co-op Intern_
 - **Metalenz** - 2 role(s), 2 intern, latest 2026-10-21 - _Camera Software Intern_
 - **Mimica** - 2 role(s), latest 2026-11-05 - _Senior/Lead Machine Learning Engineer_
-- **Speechmatics** - 2 role(s), latest 2026-10-22 - _Developer Relations Advocate_
+- **mthree Recruiting Portal** - 2 role(s), latest 2026-11-17 - _Java Developer_
 - **Trinity Life Sciences** - 2 role(s), 2 intern, latest 2026-10-27 - _Data Science Intern_
+- **Vestmark, Inc.** - 2 role(s), 1 intern, latest 2026-11-17 - _Senior Software Engineer _
 - **Wolters Kluwer** - 2 role(s), 2 intern, latest 2026-11-12 - _Product Software Engineer Intern_
 - **Asimov** - 1 role(s), latest 2026-11-10 - _Staff Data Engineer, Lab Data Platform _
-- **Axiomatic_AI** - 1 role(s), latest 2026-11-09 - _Applied AI Engineer_
 - **Brooke Charter Schools** - 1 role(s), latest 2026-10-31 - _High School Computer Science Teacher 2027-2028_
 - **Charles River Analytics** - 1 role(s), 1 intern, latest 2026-10-29 - _AI Scientist Intern_
 - **CMTelematics** - 1 role(s), latest 2026-11-09 - _Senior Site Reliability Engineer, SecOps_
-- **CommonAI C.I.C.** - 1 role(s), 1 intern, latest 2026-10-20 - _Software Engineer Intern_
-- **Datadog** - 1 role(s), latest 2026-11-02 - _Datadog_
 - **Forum Ventures** - 1 role(s), latest 2026-11-06 - _Founder, AI Insurance_
 - **Gearset** - 1 role(s), 1 intern, latest 2026-10-29 - _Software Engineer Intern_
+- **Manifold Bio** - 1 role(s), latest 2026-11-18 - _Senior Software Engineer, Lab Applications_
 - **National Grid** - 1 role(s), 1 intern, latest 2026-11-09 - _Data, Analytics & Technology Intern_
 - **Nutanix** - 1 role(s), 1 intern, latest 2026-10-29 - _Software Engineer Intern_
-- **Pendar Technologies** - 1 role(s), latest 2026-11-06 - _Scientific Software Engineer – Algorithms_
 - **Powertown** - 1 role(s), 1 intern, latest 2026-10-31 - _Machine Learning Engineer Intern_
 - **Rallyuxr** - 1 role(s), latest 2026-11-09 - _Senior Platform Engineer_
 - **Rapdev** - 1 role(s), latest 2026-10-30 - _Senior Cloud Engineer_
-- **Redgate** - 1 role(s), 1 intern, latest 2026-10-20 - _Software Engineer Intern_
+- **Raptor Maps** - 1 role(s), 1 intern, latest 2026-11-17 - _Software Engineer Intern_
+- **S&P Global** - 1 role(s), 1 intern, latest 2026-11-18 - _Machine Learning Engineer Intern_
 - **University of Cambridge, University of Manchester** - 1 role(s), latest 2026-11-02 - _University of Cambridge, University of Manchester_
 - **Vesalius Therapeutics** - 1 role(s), latest 2026-10-27 - _Principal Data Engineer_
+- **Viant Technology** - 1 role(s), latest 2026-10-21 - _Staff Software Engineer (Data & Back End), TVision_
 
-### Los Angeles (31)
-- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
-- **ZipRecruiter** - 12 role(s), 2 intern, latest 2026-11-09 - _Engineering Manager, Machine Learning, Ranking_
+### Los Angeles (29)
 - **US Internships Public Careers Site** - 8 role(s), 8 intern, latest 2026-11-11 - _Undergraduate Software Engineering Intern_
-- **Inversion Space** - 6 role(s), 6 intern, latest 2026-10-19 - _Avionics Embedded Software Engineer Intern_
-- **VYNYL** - 6 role(s), latest 2026-10-30 - _Senior Full Stack Python Engineer_
+- **Western Digital** - 6 role(s), 6 intern, latest 2026-11-18 - _Recording Electronics Data Analytics & Optimization Co-op_
 - **Match Group** - 5 role(s), 5 intern, latest 2026-11-06 - _Backend Engineer Intern_
 - **Riot Games** - 5 role(s), 5 intern, latest 2026-11-11 - _Software Engineer Intern_
 - **Vital Lyfe** - 5 role(s), 4 intern, latest 2026-11-12 - _Software Engineer, Backend & Data_
-- **Anysignal** - 4 role(s), latest 2026-10-16 - _Embedded Software Engineer, Ground Systems_
-- **Healthpeak Properties** - 4 role(s), 4 intern, latest 2026-10-16 - _Forward Deployed Software Engineer Intern_
 - **Insomniac Games** - 4 role(s), 4 intern, latest 2026-11-01 - _Gameplay Programmer Intern_
-- **Antares** - 3 role(s), 1 intern, latest 2026-10-22 - _Senior Software Engineer, Hardware Test Platform_
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
 - **KBR Wyle Services** - 3 role(s), 3 intern, latest 2026-11-14 - _Image Processing Software Engineer Intern_
+- **Pear Vc** - 3 role(s), latest 2026-11-17 - _Head of AI Deployment_
+- **Revelyst** - 3 role(s), 3 intern, latest 2026-11-18 - _Operations AI Process Innovation Intern_
+- **Tatari** - 3 role(s), latest 2026-11-20 - _Staff Backend Engineer_
 - **Trinzic** - 3 role(s), 3 intern, latest 2026-11-05 - _Image Processing Software Engineer Intern_
+- **Blizzard Entertainment** - 2 role(s), 2 intern, latest 2026-11-16 - _Applied Science Intern - PhD_
 - **Fredrin** - 2 role(s), latest 2026-11-02 - _Fredrin_
 - **GITAI** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
 - **ITT** - 2 role(s), 2 intern, latest 2026-11-06 - _Data Analytics / AI Intern - Summer 2027_
 - **Make Rain** - 2 role(s), latest 2026-11-01 - _Embedded Software Engineer_
 - **Terran Orbital Corporation** - 2 role(s), latest 2026-11-05 - _Flight Software Engineer_
+- **The Exploration Company** - 2 role(s), latest 2026-11-07 - _Senior Software System Engineer  _
+- **ZipRecruiter** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
 - **Absurd Ventures** - 1 role(s), latest 2026-10-23 - _Software Engineer, Gameplay Animation_
-- **Angel City** - 1 role(s), 1 intern, latest 2026-10-16 - _Data Analytics Intern_
-- **Centerfield** - 1 role(s), latest 2026-10-26 - _Data Scientist_
+- **Bridge to Enter Advanced Mathematics (BEAM)** - 1 role(s), latest 2026-11-18 - _Saturday Enrichment Faculty - Programming (Part Time - BEAM Gateway)_
 - **Compa** - 1 role(s), latest 2026-11-06 - _Staff Security Engineer, AI_
-- **Faraday Future** - 1 role(s), latest 2026-10-17 - _SDK Platform Engineer_
 - **Gardens** - 1 role(s), latest 2026-11-07 - _Lead Backend Engineer_
-- **Loancrate** - 1 role(s), latest 2026-10-23 - _Senior Software Engineer - Security_
-- **Salient Motion** - 1 role(s), latest 2026-10-20 - _Software Engineer_
-- **Starz** - 1 role(s), latest 2026-11-10 - _VP, Original Programming_
+- **Ruggable** - 1 role(s), latest 2026-11-18 - _ Director of Data Engineering_
 - **Syntiant** - 1 role(s), 1 intern, latest 2026-10-29 - _DevOps Machine Learning Infrastructure Intern_
+- **Turtle Rock Studios** - 1 role(s), latest 2026-10-28 - _Senior Network Platform Engineer_
 - **TWG Global** - 1 role(s), 1 intern, latest 2026-11-03 - _AI Engineering Intern_
 - **Zefr** - 1 role(s), latest 2026-11-06 - _Zefr_
 
-### San Diego (8)
-- **Johnson & Johnson** - 17 role(s), 17 intern, latest 2026-11-03 - _Production Data Analyst Co-op - Manufacturing_
+### San Diego (9)
+- **Aptiv** - 18 role(s), 18 intern, latest 2026-10-22 - _Compiler Intern - Compiler Team_
+- **Johnson & Johnson** - 14 role(s), 14 intern, latest 2026-11-03 - _Software Engineer Co-op_
 - **US Internships Public Careers Site** - 8 role(s), 8 intern, latest 2026-11-11 - _Undergraduate Software Engineering Intern_
 - **Art of Problem Solving** - 4 role(s), 4 intern, latest 2026-11-10 - _Software Engineer Intern_
 - **Axos Bank** - 4 role(s), 4 intern, latest 2026-11-03 - _Software Development Intern_
-- **Insulet Corporation** - 4 role(s), 4 intern, latest 2026-11-03 - _Software Development Engineer in Test Co-op_
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Insulet Corporation** - 3 role(s), 3 intern, latest 2026-11-03 - _Software Development Engineer in Test Co-op_
 - **E2 Consulting Engineers** - 2 role(s), 2 intern, latest 2026-11-13 - _Data Analyst Intern_
-- **SDSU Research Foundation** - 2 role(s), 2 intern, latest 2026-10-21 - _Computer Science Intern_
 - **StepStone Group** - 2 role(s), 2 intern, latest 2026-11-11 - _AI Quant Summer Analyst Intern_
 
-### Washington DC (25)
+### Washington DC (39)
+- **Sierra** - 19 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
+- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
 - **ICF International** - 16 role(s), 16 intern, latest 2026-10-28 - _Data Scientist Intern_
-- **ACT1 Federal** - 9 role(s), latest 2026-10-19 - _Air Mobility Division Scenario Developer_
 - **Booz Allen Hamilton** - 9 role(s), 9 intern, latest 2026-11-10 - _Software Engineer Intern_
-- **Kitware** - 9 role(s), 4 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
 - **Raft Company Website** - 9 role(s), 8 intern, latest 2026-11-06 - _AI/ML Intern - Summer 2027_
-- **Axle** - 8 role(s), latest 2026-11-13 - _Bioinformatics / Data Scientist_
+- **Reflectionai** - 9 role(s), latest 2026-11-16 - _Member of Technical Staff - Safety_
 - **Range** - 8 role(s), 3 intern, latest 2026-10-31 - _Software Engineer_
-- **Valinor** - 4 role(s), latest 2026-10-26 - _Software Engineer, Backend (Platform)_
+- **Kitware** - 6 role(s), 1 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
+- **IDMe** - 5 role(s), latest 2026-10-30 - _Principal Software Engineer, Data_
+- **Sedaro** - 5 role(s), 5 intern, latest 2026-11-17 - _Compiler Intern - Simulator_
+- **Attain Partners** - 4 role(s), 2 intern, latest 2026-11-17 - _Migration & Integration Developer (Higher Education / Advancement)_
+- **Sallie Mae** - 4 role(s), 4 intern, latest 2026-11-18 - _Data Science and Engineering Intern_
+- **Scout Space** - 4 role(s), 4 intern, latest 2026-11-19 - _Computer Vision Engineer Intern - AI/ML_
+- **Virtru** - 4 role(s), latest 2026-11-18 - _Forward Deployed Engineer - Security Clearance Required_
+- **Ardent** - 3 role(s), latest 2026-11-19 - _Geospatial Application Developer_
+- **Element84** - 3 role(s), latest 2026-11-19 - _Full Stack Software Engineer_
 - **KBR Wyle Services** - 3 role(s), 3 intern, latest 2026-11-14 - _Image Processing Software Engineer Intern_
 - **Trinzic** - 3 role(s), 3 intern, latest 2026-11-05 - _Image Processing Software Engineer Intern_
+- **Betterup** - 2 role(s), latest 2026-11-19 - _Staff Forward Deployed Engineer_
+- **BTI360 Website** - 2 role(s), latest 2026-11-18 - _Data Scientist - Polygraph Required _
+- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
+- **Eight Sleep** - 2 role(s), 2 intern, latest 2026-11-14 - _Firmware Intern_
 - **Iridium Communications** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineering Intern_
 - **NPR** - 2 role(s), latest 2026-11-06 - _Manager, AI Engineering and Vendor Operations_
 - **Openai Deployment Company** - 2 role(s), latest 2026-10-27 - _Forward Deployed Engineer - Cybersecurity - US_
-- **Promise** - 2 role(s), latest 2026-11-03 - _Forward Deployed Engineer_
+- **Promise** - 2 role(s), latest 2026-11-03 - _Forward Deployed AI Engineer_
 - **Protagonist** - 2 role(s), 2 intern, latest 2026-10-27 - _Software Engineer Intern_
+- **Quartermaster** - 2 role(s), latest 2026-11-20 - _Applied Machine Learning Engineer_
 - **STR** - 2 role(s), 2 intern, latest 2026-10-22 - _Data Analyst Intern_
 - **Sunriseseniorliving** - 2 role(s), latest 2026-11-02 - _Senior DevOps and Application Engineer_
 - **Alphataraxia** - 1 role(s), latest 2026-10-26 - _Senior Platform Engineer_
 - **Antithesis** - 1 role(s), latest 2026-11-03 - _Antithesis_
 - **Axios** - 1 role(s), latest 2026-11-03 - _AI Fellow_
+- **Forterra** - 1 role(s), 1 intern, latest 2026-11-16 - _Software Engineer Intern_
 - **HawkEye 360** - 1 role(s), latest 2026-11-02 - _Software Integration & Test Engineer - ELINT Systems_
 - **ICF** - 1 role(s), 1 intern, latest 2026-11-11 - _Data Analytics Intern_
 - **Strada Education Foundation** - 1 role(s), 1 intern, latest 2026-10-30 - _Clear Outcomes and Data Science Intern_
 - **Strategic Growth Partners** - 1 role(s), latest 2026-11-03 - _Senior Data Platform & AI Lead_
 - **Virginia Tech Applied Research Corporation** - 1 role(s), 1 intern, latest 2026-10-30 - _Research Intern, Applied AI & Software Development_
 
-### Denver / Boulder (15)
+### Denver / Boulder (16)
+- **Visa** - 29 role(s), 29 intern, latest 2026-11-12 - _Data Science Intern - Data and AI Team_
 - **ICF International** - 16 role(s), 16 intern, latest 2026-10-28 - _Data Scientist Intern_
-- **Muon Space** - 16 role(s), 8 intern, latest 2026-11-12 - _Flight Software Engineering Intern (Summer 2027)_
-- **NexHealth** - 7 role(s), latest 2026-11-09 - _Senior Software Engineer, Fullstack, Practice Eng_
 - **Biodesix** - 6 role(s), 6 intern, latest 2026-11-09 - _Software Development Intern_
+- **Judi Health** - 6 role(s), 3 intern, latest 2026-11-17 - _AI Solutions Intern_
 - **Invitation-charter** - 4 role(s), 4 intern, latest 2026-11-10 - _Data Science Intern_
-- **Stream** - 4 role(s), latest 2026-11-02 - _Staff Software Engineer, Infrastructure_
+- **Sierra Space** - 4 role(s), 4 intern, latest 2026-11-20 - _Flight Software Engineer Intern_
 - **Alta Resource Technologies, Inc.** - 2 role(s), latest 2026-10-28 - _Director/Associate Director, Computational Biology_
 - **Chatham Financial** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Engineer Intern_
 - **chathamfinancial** - 2 role(s), 2 intern, latest 2026-10-28 - _Software Engineering Intern_
-- **Creative Artists Agency** - 2 role(s), 2 intern, latest 2026-10-19 - _Data Analytics Intern_
-- **Branchlab** - 1 role(s), latest 2026-10-21 - _Senior Data Scientist_
+- **Stream** - 2 role(s), latest 2026-11-02 - _Staff Backend Engineer – Real-Time Video _
+- **Xcimer** - 2 role(s), latest 2026-11-20 - _Control Systems Engineer II - Applied Science_
+- **Capella Space** - 1 role(s), latest 2026-11-20 - _Senior Flight Software Engineer_
 - **Compa** - 1 role(s), latest 2026-11-06 - _Staff Security Engineer, AI_
 - **FusionAuth** - 1 role(s), latest 2026-11-02 - _FusionAuth_
 - **iCallidus** - 1 role(s), latest 2026-11-06 - _iCallidus_
 - **Lighttable** - 1 role(s), latest 2026-11-11 - _Staff Software Engineer_
 
-### Atlanta (19)
+### Atlanta (23)
 - **Intercontinental Exchange** - 25 role(s), 25 intern, latest 2026-11-06 - _Data Science Intern_
+- **Sierra** - 19 role(s), latest 2026-11-19 - _Research Engineer, Applied Research_
 - **GE Vernova** - 11 role(s), 11 intern, latest 2026-10-30 - _SCS Commercial Intern - : AI Data Mining Agent_
-- **Gordon Food Service** - 9 role(s), 9 intern, latest 2026-11-11 - _Data Engineering Intern - Atlanta Tech Hub - Data Engineering_
 - **Assurant** - 5 role(s), 5 intern, latest 2026-10-27 - _Software Engineer Intern_
 - **Ciena** - 5 role(s), 5 intern, latest 2026-11-03 - _Software Intern - WaveLogic_
-- **Playerzero** - 4 role(s), latest 2026-10-22 - _Director, Platform Engineering_
-- **PagerDuty** - 3 role(s), latest 2026-10-16 - _Forward Deployed Engineer (SDEV)_
-- **Acuity** - 2 role(s), 2 intern, latest 2026-10-22 - _Data and AI Intern_
+- **Gordon Food Service** - 5 role(s), 5 intern, latest 2026-11-11 - _Software Engineer Intern - Transportation Routing_
+- **Falcomm** - 4 role(s), 4 intern, latest 2026-11-17 - _AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration_
+- **Acuity** - 3 role(s), 3 intern, latest 2026-10-22 - _Data and AI Intern_
 - **Cox** - 2 role(s), 2 intern, latest 2026-11-03 - _Data Scientist Co-op_
+- **HexArmor** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Engineer Intern_
 - **Hive Financial Systems** - 2 role(s), 2 intern, latest 2026-10-26 - _Software Engineer Intern_
+- **Illumia, LLC** - 2 role(s), latest 2026-11-12 - _Senior People Data Analyst _
 - **Manhattan Associates** - 2 role(s), 2 intern, latest 2026-10-26 - _A.I. Developer Co-op_
+- **mthree Recruiting Portal** - 2 role(s), latest 2026-11-17 - _Java Developer_
 - **Nexus Cognitive** - 2 role(s), 2 intern, latest 2026-11-13 - _Data Engineering Intern_
+- **Signify** - 2 role(s), 2 intern, latest 2026-11-17 - _Firmware Development Engineer Intern_
 - **Atrium Hospitality** - 1 role(s), 1 intern, latest 2026-11-09 - _AI & Automation Intern_
 - **CharterUP** - 1 role(s), latest 2026-10-28 - _Data Analyst_
 - **Mativ** - 1 role(s), 1 intern, latest 2026-10-29 - _Data Science and Business Analytics Intern_
@@ -4154,63 +4038,73 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **NexusOne** - 1 role(s), 1 intern, latest 2026-11-13 - _Data Engineering Intern_
 - **VIVA Finance** - 1 role(s), latest 2026-11-02 - _VIVA Finance_
 
-### Raleigh-Durham (14)
+### Raleigh-Durham (20)
+- **NetApp** - 9 role(s), 9 intern, latest 2026-11-14 - _Software Engineer Intern_
 - **Q2** - 9 role(s), 9 intern, latest 2026-11-03 - _Software Engineer Intern_
 - **ABB** - 8 role(s), 8 intern, latest 2026-10-28 - _AI Engineering ERP Intern_
 - **First Citizens BancShares** - 8 role(s), 8 intern, latest 2026-11-03 - _IT Intern - Software Developer_
+- **SAS** - 8 role(s), 8 intern, latest 2026-11-16 - _Software Development and Testing Intern_
 - **Toshiba Global Commerce Solutions** - 7 role(s), 7 intern, latest 2026-11-03 - _AI Data Science & Business Analytics Intern_
 - **Celonis** - 5 role(s), latest 2026-11-10 - _Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program_
 - **Toshiba Commerce Solutions** - 5 role(s), 5 intern, latest 2026-11-03 - _Agentic Software Engineering Intern_
 - **Inmar Intelligence** - 4 role(s), 4 intern, latest 2026-11-03 - _Data Science Intern_
 - **Martin Marietta** - 4 role(s), 4 intern, latest 2026-11-13 - _Software Data Integration Engineer Intern_
-- **Valinor** - 4 role(s), latest 2026-10-26 - _Software Engineer, Backend (Platform)_
-- **Fidelity Investments** - 3 role(s), 3 intern, latest 2026-10-21 - _Undergraduate Internship - Software_
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Sierra Space** - 4 role(s), 4 intern, latest 2026-11-20 - _Flight Software Engineer Intern_
+- **Syngenta Group** - 3 role(s), 3 intern, latest 2026-11-18 - _Data Scientist Intern_
 - **Telus Digital** - 3 role(s), latest 2026-11-10 - _Senior DevOps Engineer_
+- **bioMérieux** - 2 role(s), 2 intern, latest 2026-11-16 - _Data Science Co-op_
 - **JMP Statistical Discovery** - 2 role(s), 2 intern, latest 2026-11-10 - _C++ Software Development Intern_
+- **Prometheus Group** - 2 role(s), 2 intern, latest 2026-11-17 - _Web Development Intern_
 - **WEP Clinical** - 2 role(s), 2 intern, latest 2026-11-10 - _IT Intern: AI & Transformation_
 - **Direct Supply** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Engineer Intern_
+- **Forterra** - 1 role(s), 1 intern, latest 2026-11-16 - _Software Engineer Intern_
 
 ### Pittsburgh (11)
-- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
+- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
 - **Aurora Innovation** - 9 role(s), 9 intern, latest 2026-11-13 - _Core Autonomy Software Intern - C++_
-- **Smith+Nephew** - 8 role(s), 8 intern, latest 2026-11-04 - _Data Science Intern - AI Center of Excellence_
-- **Gecko Robotics** - 6 role(s), 4 intern, latest 2026-11-12 - _AI/Machine Learning Engineering Intern_
-- **Bosch** - 3 role(s), 3 intern, latest 2026-10-19 - _Software Engineering Co-op_
+- **Carnegie Mellon University** - 9 role(s), 9 intern, latest 2026-11-16 - _Full-Stack Software Development Intern_
+- **Smith+Nephew** - 6 role(s), 6 intern, latest 2026-11-04 - _Agentic AI Software Engineering Intern_
 - **Duolingo University Recruitment** - 3 role(s), 2 intern, latest 2026-11-06 - _AI Research Engineer, New PhD Graduate _
-- **Gray%20Swan%20Ai** - 3 role(s), latest 2026-11-09 - _Machine Learning Engineer_
-- **Alstom** - 1 role(s), 1 intern, latest 2026-10-18 - _ATC Software Intern_
+- **Gecko Robotics** - 2 role(s), latest 2026-11-12 - _Software Engineer_
 - **Burns Engineering** - 1 role(s), 1 intern, latest 2026-10-26 - _Software Engineer Intern_
 - **Carnegie Mellon SEI** - 1 role(s), 1 intern, latest 2026-10-30 - _Full-Stack Software Development Intern_
+- **enGen** - 1 role(s), 1 intern, latest 2026-11-20 - _Data Engineer & Analyst Undergraduate Intern_
 - **Innovative Systems** - 1 role(s), 1 intern, latest 2026-11-05 - _Software Engineering Co-op_
+- **Sheetz** - 1 role(s), 1 intern, latest 2026-11-18 - _Business Intelligence Analytics Intern_
 
 ### Salt Lake City (10)
 - **Pattern** - 7 role(s), 7 intern, latest 2026-10-26 - _AI Automation Engineer Intern_
+- **Smule** - 6 role(s), 6 intern, latest 2026-11-20 - _Applied Research Scientist Intern_
 - **Adobe** - 5 role(s), 5 intern, latest 2026-10-24 - _Applied and Research Scientist/Engineer Intern_
 - **American Express** - 5 role(s), 5 intern, latest 2026-11-03 - _Software Engineer Intern - Enterprise Technology Services_
-- **DigiCert** - 5 role(s), latest 2026-11-10 - _Forward Deployed Engineer_
-- **1-800 Contacts** - 2 role(s), latest 2026-10-19 - _Senior Software Engineer_
+- **Bread Financial** - 2 role(s), 2 intern, latest 2026-11-16 - _Software Engineer Intern_
 - **Canopy** - 2 role(s), latest 2026-11-06 - _Engineering Team Lead, Data Engineer_
 - **Verisk** - 2 role(s), 2 intern, latest 2026-11-13 - _Data Science/AI Intern_
 - **Leland** - 1 role(s), 1 intern, latest 2026-11-11 - _AI Education Intern_
 - **Mindsmith** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineering Intern_
-- **sephora.com** - 1 role(s), 1 intern, latest 2026-10-27 - _AI & Distribution Analytics Intern_
+- **Workstream AI** - 1 role(s), latest 2026-10-30 - _Senior Full Stack Engineer _
 
-### Portland (5)
+### Portland (6)
 - **Daimler Truck** - 4 role(s), 4 intern, latest 2026-11-13 - _Data Science Intern_
+- **Metron** - 3 role(s), latest 2026-11-09 - _Mid-Level Software Engineer _
 - **C1** - 2 role(s), latest 2026-11-05 - _Software Engineer_
 - **KEEN Footwear** - 2 role(s), 2 intern, latest 2026-11-02 - _Analytics Engineer Intern_
 - **CreativeX** - 1 role(s), latest 2026-10-23 - _Senior Platform Engineer_
 - **Landlord** - 1 role(s), latest 2026-11-12 - _Landlord_
 
-### Phoenix (16)
+### Phoenix (19)
 - **PayPal** - 14 role(s), 14 intern, latest 2026-11-05 - _Machine Learning Engineer Intern_
 - **onsemi** - 8 role(s), 8 intern, latest 2026-11-10 - _Manufacturing AI Engineering Intern_
 - **American Express** - 5 role(s), 5 intern, latest 2026-11-03 - _Software Engineer Intern - Enterprise Technology Services_
-- **Cambridge Investment Research** - 5 role(s), 5 intern, latest 2026-11-03 - _Data Engineer Intern - Business Intelligence and Insights_
+- **Cirrus Logic** - 5 role(s), 5 intern, latest 2026-11-18 - _Embedded Firmware Engineer Intern_
 - **DriveTime** - 4 role(s), 4 intern, latest 2026-11-03 - _Data Analytics Intern_
-- **SmartRent** - 4 role(s), latest 2026-11-12 - _Data Engineer_
+- **Qualcomm** - 4 role(s), 4 intern, latest 2026-11-16 - _GPU Compiler Intern_
+- **Cambridge Investment Research** - 3 role(s), 3 intern, latest 2026-11-03 - _Software Engineering Intern_
 - **Microchip Technology** - 3 role(s), 3 intern, latest 2026-11-04 - _Engineer Intern - Software_
+- **Illumia, LLC** - 2 role(s), latest 2026-11-12 - _Senior People Data Analyst _
 - **Iridium Communications** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineering Intern_
+- **SmartRent** - 2 role(s), latest 2026-11-12 - _Data Engineer_
 - **Arizona State University** - 1 role(s), 1 intern, latest 2026-10-26 - _Student Assistant Intern - Data Science_
 - **ASM** - 1 role(s), 1 intern, latest 2026-11-06 - _Product Intelligence Engineering Intern, AI/ML_
 - **ASM International** - 1 role(s), 1 intern, latest 2026-11-06 - _Product Intelligence Engineering Intern - AI/ML_
@@ -4218,251 +4112,245 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **CNH** - 1 role(s), 1 intern, latest 2026-11-02 - _CNH_
 - **CSAA Insurance Group** - 1 role(s), 1 intern, latest 2026-10-27 - _Data Science Intern_
 - **NXP Semiconductors** - 1 role(s), 1 intern, latest 2026-11-02 - _Hardware/Software System and Application Engineer Intern_
-- **Treat Health** - 1 role(s), latest 2026-10-15 - _Treat Health_
+- **Uplinq** - 1 role(s), 1 intern, latest 2026-11-19 - _Software Engineer Intern - ASU_
 
-### Minneapolis (11)
-- **Kitware** - 9 role(s), 4 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
+### Minneapolis (8)
 - **The Federal Reserve System** - 7 role(s), 7 intern, latest 2026-11-09 - _Computer Science and Software Engineering Intern_
-- **Eaton** - 5 role(s), 5 intern, latest 2026-10-18 - _Embedded Software Engineer Intern - Research & Development Engineering_
+- **Kitware** - 6 role(s), 1 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
 - **Nordson** - 4 role(s), 4 intern, latest 2026-11-05 - _Software Engineer Intern_
 - **RR Donnelley** - 4 role(s), 4 intern, latest 2026-11-05 - _Software Developer Intern_
-- **SPS Commerce** - 2 role(s), 2 intern, latest 2026-10-22 - _Software Engineer Intern_
-- **Trane Technologies** - 2 role(s), 2 intern, latest 2026-10-30 - _Software Engineer Intern_
-- **Associated Bank** - 1 role(s), 1 intern, latest 2026-10-19 - _Corporate Internship - Artificial Intelligence - Corp. & Commercial Banking_
-- **Ecolab** - 1 role(s), 1 intern, latest 2026-11-03 - _Digital & AI Technology Intern_
+- **Piper Sandler** - 2 role(s), 2 intern, latest 2026-11-19 - _Data Engineering Intern_
 - **Hq** - 1 role(s), latest 2026-11-06 - _AI Enterprise Architect (Hybrid)_
 - **Punch Through Design** - 1 role(s), 1 intern, latest 2026-11-12 - _Cloud Software Engineer Intern_
+- **Trane Technologies** - 1 role(s), 1 intern, latest 2026-10-30 - _AI & Analytics Intern_
 
-### Philadelphia (1)
+### Philadelphia (2)
+- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
 - **Credit Genie** - 1 role(s), latest 2026-11-02 - _Credit Genie_
 
-### Miami (12)
+### Miami (8)
 - **Assurant** - 5 role(s), 5 intern, latest 2026-10-27 - _Software Engineer Intern_
+- **Carnival Corporation** - 4 role(s), 4 intern, latest 2026-11-19 - _Data & AI Solutions Intern_
 - **University of Miami** - 4 role(s), 4 intern, latest 2026-10-30 - _Data Science & AI Intern_
 - **Florida Atlantic University** - 3 role(s), 2 intern, latest 2026-10-28 - _Student Web Developer - Research Computing Systems Administration_
 - **Analytic Partners** - 2 role(s), 2 intern, latest 2026-10-21 - _Data Science Co-op_
 - **Modernizing Medicine** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
-- **Commvault** - 1 role(s), latest 2026-10-21 - _Senior Cloud Resilience Architect_
-- **Hut 8** - 1 role(s), latest 2026-11-10 - _Principal, Data Engineering (Data Ops)_
-- **Inter Miami CF** - 1 role(s), 1 intern, latest 2026-10-16 - _Business Intelligence Intern, Software Development_
-- **Nubank** - 1 role(s), 1 intern, latest 2026-10-19 - _AI Core PhD Research Intern_
-- **Perry Ellis International** - 1 role(s), latest 2026-11-02 - _Data Analyst_
 - **Triedge Investments** - 1 role(s), latest 2026-10-30 - _Director, BI & Data Engineering_
 - **Verition Group** - 1 role(s), 1 intern, latest 2026-10-28 - _AI Associate Intern, Equity Long/Short_
 
 ### Detroit / Ann Arbor (8)
 - **Booz Allen Hamilton** - 9 role(s), 9 intern, latest 2026-11-10 - _Software Engineer Intern_
-- **Marianaminerals** - 6 role(s), latest 2026-11-10 - _Sr. Data Scientist _
 - **Titan Security Group** - 6 role(s), latest 2026-10-27 - _Mobile Patrol & Guard Shack Officers_
+- **Blue Cross Blue Shield of Michigan** - 4 role(s), 4 intern, latest 2026-11-19 - _Data Analytics Intern - HEDIS_
 - **KBR Wyle Services** - 3 role(s), 3 intern, latest 2026-11-14 - _Image Processing Software Engineer Intern_
 - **Little Caesars Enterprises** - 3 role(s), 3 intern, latest 2026-11-05 - _AI IT Intern_
 - **Trinzic** - 3 role(s), 3 intern, latest 2026-11-05 - _Image Processing Software Engineer Intern_
 - **Rocket Mortgage** - 1 role(s), 1 intern, latest 2026-11-13 - _Data Analyst Intern_
 - **Sonatus** - 1 role(s), latest 2026-11-05 - _Staff System Test Automation Engineer, AI_
 
-### Columbus (5)
-- **American Electric Power** - 3 role(s), 3 intern, latest 2026-10-20 - _Data Scientist Intern_
+### Columbus (9)
+- **CAS** - 6 role(s), 6 intern, latest 2026-11-20 - _Business Data Analytics Intern - AI/ML Focus_
+- **Impact.Com** - 5 role(s), latest 2026-11-17 - _Associate Data Platform Engineer_
+- **Park National Bank** - 4 role(s), 4 intern, latest 2026-11-20 - _Data Engineering/Data Science Intern_
 - **Telus Digital** - 3 role(s), latest 2026-11-10 - _Senior DevOps Engineer_
-- **Rogue Fitness** - 2 role(s), 2 intern, latest 2026-10-19 - _AI Engineer Intern_
+- **Bread Financial** - 2 role(s), 2 intern, latest 2026-11-16 - _Software Engineer Intern_
+- **River** - 2 role(s), latest 2026-11-17 - _Staff Platform Engineer_
 - **Western Alliance Bancorporation** - 2 role(s), 2 intern, latest 2026-11-05 - _Platform Engineering Intern_
 - **Branchinsurance** - 1 role(s), latest 2026-11-05 - _Analytics Engineer II_
+- **Worthington Enterprises** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Intern_
 
-### Nashville (6)
+### Nashville (8)
 - **Nissan Global** - 12 role(s), 12 intern, latest 2026-10-27 - _AI Agent Architect Intern_
 - **Nissan** - 10 role(s), 10 intern, latest 2026-10-27 - _AI & Data Analytics Intern_
+- **Chambercardio** - 2 role(s), latest 2026-11-16 - _Staff Data Engineer_
 - **Designed Conveyor Systems** - 2 role(s), latest 2026-11-02 - _Sr. Software Engineer, Warehouse Execution & Control Systems (WES/WCS)_
 - **AllianceBernstein** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Development Intern_
+- **ECM Tek** - 1 role(s), 1 intern, latest 2026-11-17 - _Developer Intern - Python Development_
 - **Ecmtek** - 1 role(s), 1 intern, latest 2026-11-09 - _Developer Intern, Python Development_
-- **Mitsubishi Motors North America, Inc.** - 1 role(s), latest 2026-10-16 - _Jr. Cloud Administrator_
+- **Mechanical Licensing Collective** - 1 role(s), latest 2026-11-16 - _Engineer, Matching Software_
 
-### Other US (567)
+### Other US (592)
+- **Signalfire** - 48 role(s), latest 2026-11-17 - _Staff Full Stack Software Engineer - VC Backed Startups_
+- **Visa** - 29 role(s), 29 intern, latest 2026-11-12 - _Data Science Intern - Data and AI Team_
 - **Intercontinental Exchange** - 25 role(s), 25 intern, latest 2026-11-06 - _Data Science Intern_
-- **Johnson & Johnson** - 17 role(s), 17 intern, latest 2026-11-03 - _Production Data Analyst Co-op - Manufacturing_
+- **Aptiv** - 18 role(s), 18 intern, latest 2026-10-22 - _Compiler Intern - Compiler Team_
+- **Highmark Health** - 17 role(s), 17 intern, latest 2026-11-19 - _Data Science Research and Development Graduate Intern_
+- **Formlabs** - 16 role(s), 5 intern, latest 2026-11-19 - _Embedded Software Engineer - Entry Level_
 - **ICF International** - 16 role(s), 16 intern, latest 2026-10-28 - _Data Scientist Intern_
-- **Muon Space** - 16 role(s), 8 intern, latest 2026-11-12 - _Flight Software Engineering Intern (Summer 2027)_
-- **Xsolla** - 15 role(s), 1 intern, latest 2026-10-28 - _AI-First Engineering Intern_
-- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
+- **Johnson & Johnson** - 14 role(s), 14 intern, latest 2026-11-03 - _Software Engineer Co-op_
+- **Xsolla** - 14 role(s), 1 intern, latest 2026-10-28 - _AI-First Engineering Intern_
+- **Lutron** - 13 role(s), 13 intern, latest 2026-11-19 - _Embedded Firmware Engineering Intern_
 - **Sierra Nevada Corporation** - 13 role(s), 12 intern, latest 2026-11-05 - _Software Engineer 1_
-- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
 - **Nissan Global** - 12 role(s), 12 intern, latest 2026-10-27 - _AI Agent Architect Intern_
 - **Regeneron Pharmaceuticals** - 12 role(s), 12 intern, latest 2026-11-03 - _Data Science & Digital Innovation Co-op - Preclinical Manufacturing & Research IT_
-- **ZipRecruiter** - 12 role(s), 2 intern, latest 2026-11-09 - _Engineering Manager, Machine Learning, Ranking_
 - **Bask Health** - 11 role(s), 11 intern, latest 2026-11-12 - _AI Product Intern_
-- **Allegion** - 10 role(s), 10 intern, latest 2026-11-03 - _Software Engineer Intern_
+- **Constellation Brands** - 11 role(s), 11 intern, latest 2026-11-20 - _AI Enablement Intern_
 - **Auto-Owners Insurance** - 10 role(s), 10 intern, latest 2026-11-03 - _Business Intelligence Engineer Intern_
-- **Electronic Arts** - 10 role(s), 10 intern, latest 2026-10-19 - _Software Engineer Intern_
 - **JM Family** - 10 role(s), 10 intern, latest 2026-11-05 - _Data Engineer Intern_
 - **Nissan** - 10 role(s), 10 intern, latest 2026-10-27 - _AI & Data Analytics Intern_
 - **Radiance Technologies** - 10 role(s), 10 intern, latest 2026-11-09 - _Software Engineer Intern_
 - **Resideo** - 10 role(s), 10 intern, latest 2026-11-02 - _Embedded Firmware Engineer Intern_
 - **SeatGeek** - 10 role(s), 4 intern, latest 2026-11-05 - _Senior Data Analyst, Supply_
-- **Tyler Technologies** - 10 role(s), 10 intern, latest 2026-11-05 - _Software Development Intern_
-- **ACT1 Federal** - 9 role(s), latest 2026-10-19 - _Air Mobility Division Scenario Developer_
 - **Agoda** - 9 role(s), 9 intern, latest 2026-11-06 - _[Cooperative Internship 2027] Back-end Internship BKK_
+- **Allegion** - 9 role(s), 9 intern, latest 2026-11-03 - _Software Engineering Intern_
 - **Aurora Innovation** - 9 role(s), 9 intern, latest 2026-11-13 - _Core Autonomy Software Intern - C++_
 - **Booz Allen Hamilton** - 9 role(s), 9 intern, latest 2026-11-10 - _Software Engineer Intern_
-- **Gordon Food Service** - 9 role(s), 9 intern, latest 2026-11-11 - _Data Engineering Intern - Atlanta Tech Hub - Data Engineering_
 - **JM Family Enterprises** - 9 role(s), 9 intern, latest 2026-11-05 - _Data Engineer Intern_
-- **Kitware** - 9 role(s), 4 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
 - **Metasys** - 9 role(s), 9 intern, latest 2026-11-10 - _Data Scientist Intern_
+- **NetApp** - 9 role(s), 9 intern, latest 2026-11-14 - _Software Engineer Intern_
 - **Raft Company Website** - 9 role(s), 8 intern, latest 2026-11-06 - _AI/ML Intern - Summer 2027_
+- **Schweitzer Engineering Laboratories** - 9 role(s), 9 intern, latest 2026-11-16 - _Software Engineer Intern_
 - **ABB** - 8 role(s), 8 intern, latest 2026-10-28 - _AI Engineering ERP Intern_
-- **Axle** - 8 role(s), latest 2026-11-13 - _Bioinformatics / Data Scientist_
-- **Inter Carreiras** - 8 role(s), latest 2026-10-23 - _Data Scientist III - Growth / CRM_
+- **Arlo** - 8 role(s), latest 2026-11-20 - _Senior Developer - AI Developer Tools_
+- **National Interstate Insurance** - 8 role(s), 8 intern, latest 2026-11-18 - _Data Engineering Intern_
 - **onsemi** - 8 role(s), 8 intern, latest 2026-11-10 - _Manufacturing AI Engineering Intern_
-- **Smith+Nephew** - 8 role(s), 8 intern, latest 2026-11-04 - _Data Science Intern - AI Center of Excellence_
+- **SAS** - 8 role(s), 8 intern, latest 2026-11-16 - _Software Development and Testing Intern_
 - **US Internships Public Careers Site** - 8 role(s), 8 intern, latest 2026-11-11 - _Undergraduate Software Engineering Intern_
-- **Verizon Communications** - 8 role(s), 8 intern, latest 2026-10-20 - _AI Science Intern - Network and Technology_
 - **VSP Vision** - 8 role(s), 8 intern, latest 2026-10-30 - _Software Engineer Intern_
-- **Wellmark** - 8 role(s), 8 intern, latest 2026-11-02 - _Software Engineer Intern - Technology Healthcare Innovation_
-- **Cuspai** - 7 role(s), latest 2026-11-05 - _Scientific Software Engineer (Lab Integration)_
+- **Great American Insurance Company** - 7 role(s), 7 intern, latest 2026-11-18 - _Cloud Data Platform Intern_
 - **KION Group** - 7 role(s), 7 intern, latest 2026-11-12 - _Software Engineer Intern_
 - **SageSure** - 7 role(s), 7 intern, latest 2026-10-29 - _Data Scientist Intern_
-- **Solvd** - 7 role(s), latest 2026-11-13 - _Senior Data Engineer — Retrieval & RAG Platform _
-- **Typesafe Ai** - 7 role(s), latest 2026-11-13 - _Developer Advocate_
 - **Westinghouse Electric Company** - 7 role(s), 7 intern, latest 2026-10-22 - _Software Developer Intern - Tools & Apps_
-- **Amplify** - 6 role(s), 6 intern, latest 2026-10-19 - _AI Scientist Intern_
+- **Alteryx** - 6 role(s), latest 2026-11-19 - _Senior Software Engineer - Orchestration & Job Execution_
+- **Altice USA** - 6 role(s), 6 intern, latest 2026-11-16 - _Software Development Intern_
 - **Cook Group** - 6 role(s), 6 intern, latest 2026-11-06 - _Information Technology Intern - Artificial Intelligence_
 - **DwyerOmega** - 6 role(s), 6 intern, latest 2026-11-10 - _Software Engineer Intern_
-- **Entrust** - 6 role(s), 6 intern, latest 2026-11-02 - _Software Engineer Co-op_
 - **Fresenius Medical Care** - 6 role(s), 6 intern, latest 2026-11-12 - _Software Engineering Co-op_
-- **Inversion Space** - 6 role(s), 6 intern, latest 2026-10-19 - _Avionics Embedded Software Engineer Intern_
-- **Marianaminerals** - 6 role(s), latest 2026-11-10 - _Sr. Data Scientist _
+- **Grafana Labs** - 6 role(s), latest 2026-11-12 - _Senior Backend Engineer - Databases - Analytics_
+- **Honeywell Aerospace** - 6 role(s), 6 intern, latest 2026-11-20 - _AI Software Engineer Intern_
+- **Kitware** - 6 role(s), 1 intern, latest 2026-10-28 - _3D Computer Vision Researcher – Arlington, VA_
 - **NBCUniversal** - 6 role(s), 6 intern, latest 2026-11-11 - _Software Engineer Intern_
-- **NeuraFlash, Part of Accenture** - 6 role(s), latest 2026-10-26 - _Forward Deployed Engineer, AI & Agentforce_
+- **Pillsburylaw** - 6 role(s), latest 2026-11-19 - _Analyst - AI Applications_
 - **Scribe** - 6 role(s), latest 2026-11-03 - _Senior DevOps Engineer_
-- **SingleStore** - 6 role(s), 3 intern, latest 2026-10-27 - _Principal Engineer, Platform Engineering_
+- **Smith+Nephew** - 6 role(s), 6 intern, latest 2026-11-04 - _Agentic AI Software Engineering Intern_
 - **Titan Security Group** - 6 role(s), latest 2026-10-27 - _Mobile Patrol & Guard Shack Officers_
+- **Typesafe Ai** - 6 role(s), latest 2026-11-13 - _Software Engineer Generalist_
 - **Valtech** - 6 role(s), latest 2026-11-06 - _Client Partner, Growth and AI Augmented _
-- **VYNYL** - 6 role(s), latest 2026-10-30 - _Senior Full Stack Python Engineer_
 - **Wabtec** - 6 role(s), 6 intern, latest 2026-11-03 - _Firmware Engineer Co-op_
-- ** ALO** - 5 role(s), latest 2026-11-05 - _Buying & Merchandising AI Analyst_
-- **Adaptyv** - 5 role(s), latest 2026-10-19 - _Software Engineer, Product_
-- **AGCO** - 5 role(s), 5 intern, latest 2026-10-16 - _AI & Data Science Intern_
-- **Aspenview Technology Partners** - 5 role(s), latest 2026-10-21 - _Bilingual AI Software Development Engineer_
+- **Wellmark** - 6 role(s), 6 intern, latest 2026-11-02 - _Software Engineer Intern - Metadata Enablement Team_
+- **Western Digital** - 6 role(s), 6 intern, latest 2026-11-18 - _Recording Electronics Data Analytics & Optimization Co-op_
 - **Bask** - 5 role(s), 5 intern, latest 2026-11-13 - _Backend Engineering Intern_
-- **Brainco** - 5 role(s), latest 2026-11-06 - _AI Platform Engineer, Developer Productivity_
-- **CAI** - 5 role(s), 5 intern, latest 2026-11-09 - _Data Analyst Intern_
 - **Capco** - 5 role(s), latest 2026-10-29 - _AI Technical Architect_
 - **Care Access** - 5 role(s), latest 2026-10-30 - _Director, Engineering (AI Patient Engagement Platform)_
 - **CHS** - 5 role(s), 5 intern, latest 2026-10-26 - _Data Analyst Intern_
 - **Ciena** - 5 role(s), 5 intern, latest 2026-11-03 - _Software Intern - WaveLogic_
 - **Cincinnati Children’s Hospital and Medical Center** - 5 role(s), 5 intern, latest 2026-11-02 - _Software Engineer Intern_
-- **DigiCert** - 5 role(s), latest 2026-11-10 - _Forward Deployed Engineer_
 - **DreamWorks Animation** - 5 role(s), 5 intern, latest 2026-11-09 - _Software Engineer Intern_
-- **Eaton** - 5 role(s), 5 intern, latest 2026-10-18 - _Embedded Software Engineer Intern - Research & Development Engineering_
+- **EQT Corporation** - 5 role(s), 2 intern, latest 2026-11-18 - _AI Engineer I/II/III_
 - **Genmd** - 5 role(s), 3 intern, latest 2026-11-03 - _Member of Technical Staff, Evaluation_
+- **Gordon Food Service** - 5 role(s), 5 intern, latest 2026-11-11 - _Software Engineer Intern - Transportation Routing_
+- **Impact.Com** - 5 role(s), latest 2026-11-17 - _Associate Data Platform Engineer_
 - **KnowBe4** - 5 role(s), 3 intern, latest 2026-11-01 - _Snr. Site Reliability Engineer (Remote)_
-- **Neo4j** - 5 role(s), latest 2026-11-04 - _Principal AI Solutions Architect_
+- **Motive** - 5 role(s), latest 2026-11-19 - _Data Analyst II_
+- **Nelnet** - 5 role(s), 5 intern, latest 2026-11-20 - _IT Software Engineer Intern_
 - **Riot Games** - 5 role(s), 5 intern, latest 2026-11-11 - _Software Engineer Intern_
+- **Sandboxaq** - 5 role(s), latest 2026-11-16 - _Machine Learning Scientist – Generative Molecular Design_
 - **Susquehanna International Group** - 5 role(s), 5 intern, latest 2026-11-05 - _Machine Learning Engineer Intern_
 - **Tinder** - 5 role(s), 5 intern, latest 2026-11-06 - _Android Engineer Intern_
 - **Vital Lyfe** - 5 role(s), 4 intern, latest 2026-11-12 - _Software Engineer, Backend & Data_
 - **Zotec Partners** - 5 role(s), 5 intern, latest 2026-11-11 - _Software Engineer Intern - Rci_
-- **Amperesand** - 4 role(s), 3 intern, latest 2026-10-23 - _Software Intern, Factory & Ops_
+- ** ALO** - 4 role(s), latest 2026-11-05 - _Buying & Merchandising AI Analyst_
+- **Attain Partners** - 4 role(s), 2 intern, latest 2026-11-17 - _Migration & Integration Developer (Higher Education / Advancement)_
+- **Brainco** - 4 role(s), latest 2026-11-06 - _AI Platform Engineer, Developer Productivity_
 - **Brownhealth** - 4 role(s), latest 2026-11-13 - _Data Analyst_
 - **Buzz Solutions** - 4 role(s), latest 2026-11-12 - _Senior Backend Engineer, Data & Integrations_
-- **Cencora** - 4 role(s), 4 intern, latest 2026-11-01 - _Software Intern_
-- **Cir** - 4 role(s), 3 intern, latest 2026-10-20 - _Software Engineering Intern_
+- **CAI** - 4 role(s), 4 intern, latest 2026-11-09 - _Software Developer Intern_
+- **Camunda** - 4 role(s), latest 2026-11-17 - _AI Process Forward Deployed Engineer_
 - **Commonwealth Fusion Systems** - 4 role(s), 4 intern, latest 2026-11-03 - _AI & Infrastructure Engineer Intern_
 - **Compeer Financial** - 4 role(s), 1 intern, latest 2026-11-10 - _Principal AI Platform Engineer_
 - **Daimler Truck** - 4 role(s), 4 intern, latest 2026-11-13 - _Data Science Intern_
-- **Definitive Healthcare, US** - 4 role(s), latest 2026-10-27 - _AI Governance & Enablement Lead_
 - **Dell Technologies** - 4 role(s), 4 intern, latest 2026-11-03 - _Undergraduate Data Science Intern_
 - **Enovation Controls** - 4 role(s), 4 intern, latest 2026-11-06 - _Embedded Machine Learning Engineer Intern_
 - **Entegris** - 4 role(s), 4 intern, latest 2026-11-12 - _Embedded Software Engineer Intern_
 - **Framatome** - 4 role(s), 4 intern, latest 2026-11-07 - _AI and Software Innovation Intern_
 - **Hearst** - 4 role(s), 4 intern, latest 2026-11-05 - _Editorial AI Development Intern_
-- **Hitachi** - 4 role(s), 4 intern, latest 2026-11-06 - _Research Intern - Knowledge Engineering & Generative AI_
-- **Hover** - 4 role(s), latest 2026-10-20 - _Director of Engineering, Mobile Capture_
 - **Inmar Intelligence** - 4 role(s), 4 intern, latest 2026-11-03 - _Data Science Intern_
-- **Insulet Corporation** - 4 role(s), 4 intern, latest 2026-11-03 - _Software Development Engineer in Test Co-op_
 - **Invitation-charter** - 4 role(s), 4 intern, latest 2026-11-10 - _Data Science Intern_
 - **ISO New England** - 4 role(s), 4 intern, latest 2026-11-02 - _Market Data Analyst Intern_
 - **Johns Hopkins APL** - 4 role(s), 4 intern, latest 2026-11-10 - _Cybersecurity Software Developer Intern_
 - **Keenfinity** - 4 role(s), 4 intern, latest 2026-10-31 - _Embedded Firmware Engineer Co-op_
+- **Keycard Labs** - 4 role(s), latest 2026-11-18 - _Software Engineer, SDK_
+- **Langan Engineering & Environmental Services** - 4 role(s), latest 2026-11-18 - _Data Scientist - SAC_
 - **Light & Wonder** - 4 role(s), 4 intern, latest 2026-11-06 - _Software Engineer Intern_
 - **Merck** - 4 role(s), 3 intern, latest 2026-10-23 - _Associate Scientist Postdoctoral Fellow - AI/ML and Agentic AI for Drug Discovery_
+- **Neo4j** - 4 role(s), latest 2026-11-04 - _Principal AI Solutions Architect_
 - **Nordson** - 4 role(s), 4 intern, latest 2026-11-05 - _Software Engineer Intern_
+- **Palmetto Clean Technology** - 4 role(s), latest 2026-11-18 - _Director, Data & AI _
 - **Parasail** - 4 role(s), latest 2026-11-06 - _Senior Site Reliability Engineer_
+- **Park National Bank** - 4 role(s), 4 intern, latest 2026-11-20 - _Data Engineering/Data Science Intern_
 - **Phantom** - 4 role(s), latest 2026-11-05 - _Senior Engineer, Backend (Data Platform)_
-- **PsiQuantum** - 4 role(s), latest 2026-11-10 - _Manager, Quantum Applications Software_
-- **Redwood Materials** - 4 role(s), latest 2026-11-04 - _Senior DevOps Engineer_
+- **Pinecone** - 4 role(s), latest 2026-11-19 - _Staff Developer Advocate _
 - **RR Donnelley** - 4 role(s), 4 intern, latest 2026-11-05 - _Software Developer Intern_
-- **Sewer Ai** - 4 role(s), latest 2026-11-12 - _Senior/Staff Software Engineer_
-- **Sony** - 4 role(s), 4 intern, latest 2026-10-22 - _Audio Processing and Machine Learning Intern - Music Technology_
-- **Starburst** - 4 role(s), latest 2026-10-23 - _AI Agent Engineer_
-- **Stream** - 4 role(s), latest 2026-11-02 - _Staff Software Engineer, Infrastructure_
+- **Sallie Mae** - 4 role(s), 4 intern, latest 2026-11-18 - _Data Science and Engineering Intern_
 - **Tenex** - 4 role(s), latest 2026-11-03 - _Senior Data Scientist _
 - **Thinkahead** - 4 role(s), latest 2026-11-10 - _Principal Forward Deployed Engineer, AI Security_
-- **Vanta** - 4 role(s), latest 2026-11-03 - _Staff Software Engineer, Vanta for Government_
-- **Bosch** - 3 role(s), 3 intern, latest 2026-10-19 - _Software Engineering Co-op_
+- **Tyler Technologies** - 4 role(s), 4 intern, latest 2026-11-05 - _Software Developer Intern_
+- **Valar Atomics** - 4 role(s), latest 2026-11-18 - _AI Security Engineer (AppSec, Cloud & On-Premises) _
+- **Virtru** - 4 role(s), latest 2026-11-18 - _Forward Deployed Engineer - Security Clearance Required_
+- **Acuity** - 3 role(s), 3 intern, latest 2026-10-22 - _Data and AI Intern_
+- **Amperesand** - 3 role(s), 2 intern, latest 2026-10-23 - _Staff Software Engineer_
+- **Ardent** - 3 role(s), latest 2026-11-19 - _Geospatial Application Developer_
 - **Bugcrowd** - 3 role(s), latest 2026-10-26 - _Reinforcement Learning Engineer_
-- **Buildertrend** - 3 role(s), latest 2026-11-03 - _Senior Software Engineer_
 - **Cboe Global Markets** - 3 role(s), 3 intern, latest 2026-11-12 - _Software Engineer Intern, C++_
-- **CenturyLink** - 3 role(s), 3 intern, latest 2026-10-16 - _AI Product & Business Innovation Intern_
 - **Cintas** - 3 role(s), 3 intern, latest 2026-11-13 - _IT OT Software Engineer Intern_
 - **Civil Design** - 3 role(s), 3 intern, latest 2026-11-11 - _GIS/Data Science Intern_
-- **Cotiviti** - 3 role(s), 3 intern, latest 2026-11-05 - _Generative AI Research Engineer Intern_
+- **CoLab Software** - 3 role(s), latest 2026-11-19 - _Senior Cloud Architect _
 - **CWAN** - 3 role(s), 3 intern, latest 2026-11-03 - _Software Development Intern_
+- **Definitive Healthcare, US** - 3 role(s), latest 2026-10-27 - _Data Engineer_
 - **DistantJob** - 3 role(s), latest 2026-11-13 - _Applied AI Engineer _
 - **EarnIn** - 3 role(s), latest 2026-11-05 - _Senior AI Builder_
-- **Eliza** - 3 role(s), latest 2026-10-22 - _AI Deployment Manager_
-- **Factory** - 3 role(s), latest 2026-11-10 - _Developer Relations_
-- **Farmers Mutual Hail** - 3 role(s), 3 intern, latest 2026-11-11 - _AI Intern_
+- **Extend** - 3 role(s), latest 2026-11-19 - _Senior AI Software Engineer, AI Enablement_
+- **Flox** - 3 role(s), latest 2026-11-17 - _Member of Technical Staff, Infrastructure & Operations_
 - **Garda Capital Partners** - 3 role(s), 2 intern, latest 2026-11-06 - _Infrastructure Engineer_
-- **GE Aerospace** - 3 role(s), 3 intern, latest 2026-11-02 - _Data Science Co-op - Flight Analytics Platform_
 - **GenScript** - 3 role(s), 1 intern, latest 2026-11-05 - _AI Intern, Enterprise Agent Development _
-- **GiveCampus** - 3 role(s), latest 2026-11-06 - _AI Platform Engineer_
 - **Guardian Life** - 3 role(s), 3 intern, latest 2026-11-03 - _Data Engineering Intern, Digital & Technology_
 - **Haskell** - 3 role(s), 3 intern, latest 2026-11-09 - _AI Engineering Design Intern for Facility Design_
-- **Human Interest** - 3 role(s), latest 2026-11-11 - _Engineering Manager - Mobile_
-- **INFUSE** - 3 role(s), latest 2026-10-21 - _Senior DevOps Engineer (Remote, Contract)_
-- **Kardigan** - 3 role(s), latest 2026-11-05 - _Associate Director / Director, Data & AI Solution Development _
+- **Insulet Corporation** - 3 role(s), 3 intern, latest 2026-11-03 - _Software Development Engineer in Test Co-op_
 - **KBR Wyle Services** - 3 role(s), 3 intern, latest 2026-11-14 - _Image Processing Software Engineer Intern_
-- **Maincode** - 3 role(s), 1 intern, latest 2026-11-10 - _Graduate Software Engineer (Melbourne)_
-- **Mastercard** - 3 role(s), 3 intern, latest 2026-10-16 - _AI & Data Co-op_
+- **Lean TECHniques** - 3 role(s), 3 intern, latest 2026-11-17 - _Software Engineer Intern_
+- **Marias Technology** - 3 role(s), 3 intern, latest 2026-11-20 - _Software Developer Intern_
+- **Metron** - 3 role(s), latest 2026-11-09 - _Mid-Level Software Engineer _
 - **Microchip Technology** - 3 role(s), 3 intern, latest 2026-11-04 - _Engineer Intern - Software_
 - **Midstream** - 3 role(s), latest 2026-11-12 - _Member of Technical Staff_
 - **National Information Solutions Cooperative** - 3 role(s), 3 intern, latest 2026-11-06 - _Application Analyst Intern, Financials Software_
 - **Ndeavour** - 3 role(s), latest 2026-10-29 - _Principal SRE_
-- **Nerdwallet** - 3 role(s), latest 2026-11-04 - _Software Engineering Manager, Mobile Products_
+- **Optimum (Altice USA)** - 3 role(s), 3 intern, latest 2026-11-16 - _DevOps Toolchain Intern_
+- **Pacific Fusion** - 3 role(s), 3 intern, latest 2026-11-16 - _Summer 2027 HPC/DevOps Engineering Intern_
 - **People Data Labs** - 3 role(s), latest 2026-10-26 - _Senior Software Engineer, Data Acquisition _
-- **Pika** - 3 role(s), 2 intern, latest 2026-11-10 - _Data Engineer _
-- **Praxis Precision Medicines, Inc. ** - 3 role(s), latest 2026-10-15 - _Patient Ambassador Programming Lead (Associate Director level)_
+- **Phizenix** - 3 role(s), latest 2026-11-17 - _Agile Coach (AI-Native / Agentic Ways of Working) _
+- **PsiQuantum** - 3 role(s), latest 2026-10-26 - _Manager, Quantum Applications Software_
 - **REGENT** - 3 role(s), 3 intern, latest 2026-11-10 - _Mission Software Engineering Intern_
 - **Revantage Corporate Services** - 3 role(s), 3 intern, latest 2026-10-28 - _Quantitative Developer Intern_
 - **RGA Reinsurance Company** - 3 role(s), 3 intern, latest 2026-11-03 - _Data Science/AI Intern_
-- **Sephora** - 3 role(s), 3 intern, latest 2026-10-28 - _AI Automation Intern, WMS & DC Systems_
+- **Sewer Ai** - 3 role(s), latest 2026-11-12 - _Forward Deployed Engineer Manager_
 - **Sezzle** - 3 role(s), latest 2026-10-29 - _Data Engineer II, Credit Reporting_
-- **Snhu** - 3 role(s), latest 2026-10-20 - _Online Adjunct Faculty - Programming for Game Engines_
+- **SingleStore** - 3 role(s), latest 2026-10-27 - _Principal Engineer, Platform Engineering_
+- **SRI International** - 3 role(s), 3 intern, latest 2026-11-17 - _Embedded Software Engineering Co-op_
 - **Stoke Space ** - 3 role(s), 2 intern, latest 2026-11-04 - _Software Integration Engineer - Test Site_
 - **Sun Life** - 3 role(s), 3 intern, latest 2026-10-23 - _Data Science Intern_
+- **Syngenta Group** - 3 role(s), 3 intern, latest 2026-11-18 - _Data Scientist Intern_
 - **Telus Digital** - 3 role(s), latest 2026-11-10 - _Senior DevOps Engineer_
-- **Thorit** - 3 role(s), 1 intern, latest 2026-10-26 - _Expert Solution Architect, AI & Enterprise (all genders)_
 - **Trinzic** - 3 role(s), 3 intern, latest 2026-11-05 - _Image Processing Software Engineer Intern_
 - **Valmont** - 3 role(s), 3 intern, latest 2026-10-28 - _Operations Data Analyst Intern_
+- **Valon** - 3 role(s), latest 2026-11-16 - _Senior Cloud Infrastructure Engineer_
 - **Western & Southern Financial Group** - 3 role(s), 3 intern, latest 2026-11-06 - _Artificial Intelligence Developer Intern_
-- **Zekelman** - 3 role(s), 2 intern, latest 2026-11-10 - _AI Intern_
 - **Zoetis Services** - 3 role(s), 3 intern, latest 2026-11-09 - _Chemistry Data Science Intern - Digital CMC Workflows_
-- **84 Lumber** - 2 role(s), 2 intern, latest 2026-10-16 - _Business Intelligence Intern - Business Intelligence_
 - **8Am** - 2 role(s), latest 2026-11-06 - _Forward Deployed Engineer_
-- **A Place For Mom** - 2 role(s), latest 2026-11-11 - _Senior Software Engineer - Lead Platform_
 - **ABC Legal Services** - 2 role(s), latest 2026-10-27 - _DevOps Engineer_
-- **Acuity** - 2 role(s), 2 intern, latest 2026-10-22 - _Data and AI Intern_
+- **AEVEX** - 2 role(s), latest 2026-10-28 - _Software Engineer, Mid-Level_
+- **AffirmedRx, PBC** - 2 role(s), latest 2026-11-19 - _Data Scientist _
 - **Akeshya Private Limited** - 2 role(s), 2 intern, latest 2026-11-10 - _Full Stack Developer Intern_
 - **Alaska Airlines** - 2 role(s), 2 intern, latest 2026-11-06 - _Software Engineer Intern_
 - **America First Policy Institute - Office for Fiscal and Regul** - 2 role(s), latest 2026-11-02 - _America First Policy Institute - Office for Fiscal and Regulatory Analysis_
-- **American Fidelity** - 2 role(s), 2 intern, latest 2026-10-19 - _Software Developer Intern_
 - **Americo Financial Life and Annuity** - 2 role(s), 2 intern, latest 2026-10-23 - _Artificial Intelligence Intern_
 - **Arista Networks** - 2 role(s), 2 intern, latest 2026-11-10 - _Data Analytics Intern_
+- **Ascertain** - 2 role(s), latest 2026-11-17 - _Forward Deployed Engineer_
 - **Assorthealth** - 2 role(s), latest 2026-10-27 - _Research Engineer_
 - **Babylist** - 2 role(s), latest 2026-10-30 - _Staff Engineer, Site Reliability_
 - **Baird** - 2 role(s), 2 intern, latest 2026-11-06 - _Software Developer Intern_
-- **Banyan Software** - 2 role(s), latest 2026-11-05 - _Forward Deployed Engineer - Applied AI_
-- **BarkleyOKRP** - 2 role(s), latest 2026-10-16 - _Senior Infrastructure Engineer_
-- **Berkshire Hathaway Energy** - 2 role(s), 2 intern, latest 2026-10-20 - _Software Engineer Intern_
-- **BetterHelp** - 2 role(s), latest 2026-11-09 - _Data Science Extern_
+- **Bexar** - 2 role(s), latest 2026-11-20 - _MAC Senior Research Data Analyst_
+- **bioMérieux** - 2 role(s), 2 intern, latest 2026-11-16 - _Data Science Co-op_
+- **Bissell** - 2 role(s), 2 intern, latest 2026-11-17 - _AI & Automation Intern_
 - **BorgWarner** - 2 role(s), 2 intern, latest 2026-11-05 - _Software Engineering Intern_
 - **Bracco** - 2 role(s), 2 intern, latest 2026-11-03 - _Firmware Engineering Co-op_
 - **Brookhaven Lab** - 2 role(s), 2 intern, latest 2026-10-22 - _Data Engineering Student Assistant Intern_
@@ -4472,97 +4360,107 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **CFS Energy** - 2 role(s), 2 intern, latest 2026-11-03 - _Scientific Software Engineer Intern_
 - **Chatham Financial** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Engineer Intern_
 - **chathamfinancial** - 2 role(s), 2 intern, latest 2026-10-28 - _Software Engineering Intern_
-- **Cisive** - 2 role(s), 1 intern, latest 2026-11-05 - _Associate Software Developer_
-- **Clair** - 2 role(s), latest 2026-11-13 - _Senior Fullstack Engineer, Core Products_
+- **Chorus Innovations** - 2 role(s), latest 2026-11-19 - _Senior Data Engineer_
 - **Clean Harbors** - 2 role(s), 2 intern, latest 2026-10-28 - _Software & Field Technology Intern IS_
-- **Cognex** - 2 role(s), 2 intern, latest 2026-10-19 - _Software Engineer Intern_
+- **Clickup** - 2 role(s), latest 2026-11-20 - _Senior Backend Engineer, Identity and Access Management _
+- **Codat** - 2 role(s), latest 2026-11-16 - _Senior AI Engineer_
+- **Compassion International** - 2 role(s), 2 intern, latest 2026-11-19 - _Summer Intern - Data and Software Engineering_
+- **Compunetix** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Engineer Co-op_
 - **Constructor** - 2 role(s), latest 2026-11-12 - _Staff Backend Engineer - Search Features & APIs (SABR)_
 - **Consumer Edge** - 2 role(s), latest 2026-11-09 - _Staff Data Engineer_
 - **Convene Hospitality Group** - 2 role(s), latest 2026-10-23 - _Analytics Engineer_
 - **Coretek Services** - 2 role(s), 2 intern, latest 2026-10-23 - _AI & Data Automation Developer Co-op_
-- **Corning** - 2 role(s), 2 intern, latest 2026-11-07 - _Engineering Data Analyst Intern_
 - **Correlation One** - 2 role(s), latest 2026-11-02 - _Lead Instructor: Data Analytics (Somali speaking)_
-- **Cryptic Vector** - 2 role(s), 2 intern, latest 2026-10-20 - _Full Stack Developer Intern_
+- **Cotiviti** - 2 role(s), 2 intern, latest 2026-11-05 - _Data Engineer Intern - Multiple Teams_
+- **CPI Security** - 2 role(s), latest 2026-11-16 - _Full Stack Software Engineer_
 - **Curai** - 2 role(s), latest 2026-11-02 - _Curai_
-- **Datacor** - 2 role(s), 2 intern, latest 2026-10-31 - _Data Science Intern - Summer 2027 - Program_
+- **Datacor** - 2 role(s), 2 intern, latest 2026-10-31 - _Summer 2027 AI Engineer Intern_
 - **Dayton Freight** - 2 role(s), 2 intern, latest 2026-11-07 - _Software Developer Intern_
 - **Dee Zee** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Development Intern_
+- **DigiCert** - 2 role(s), latest 2026-11-06 - _Forward Deployed Engineer_
+- **Directsupply** - 2 role(s), 1 intern, latest 2026-11-18 - _AI Engineer_
 - **DP World** - 2 role(s), 2 intern, latest 2026-11-10 - _AI & Analytics Intern - Talent Management_
-- **eClinical Solutions** - 2 role(s), latest 2026-10-19 - _Principal Software Development Engineer in Test (hybrid)_
 - **EggAI** - 2 role(s), latest 2026-11-03 - _EggAI_
+- **Epirus** - 2 role(s), latest 2026-11-17 - _Principal  Embedded Software Engineer_
 - **Estuary** - 2 role(s), latest 2026-11-03 - _Estuary_
 - **eventfirst** - 2 role(s), latest 2026-11-02 - _eventfirst_
+- **Farmers Mutual Hail** - 2 role(s), 2 intern, latest 2026-11-11 - _Software Developer Intern_
 - **FedEx Freight** - 2 role(s), 2 intern, latest 2026-10-22 - _Data Scientist Intern_
+- **Fever** - 2 role(s), latest 2026-11-17 - _AI Search Innovation Lead - Madrid based_
+- **First Bank & Trust** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Development Intern_
 - **Fredrin** - 2 role(s), latest 2026-11-02 - _Fredrin_
+- **Fticonsulting** - 2 role(s), latest 2026-11-19 - _Senior Director_
 - **Fundamental** - 2 role(s), latest 2026-10-22 - _ML Researcher (remote)_
 - **Fussball Club Cincinnati LLC (“FC Cincinnati”)** - 2 role(s), 2 intern, latest 2026-10-30 - _Data Analyst Intern_
 - **GardaWorld** - 2 role(s), 2 intern, latest 2026-10-30 - _Software Engineer Intern, C#_
+- **GEI Consultants** - 2 role(s), 2 intern, latest 2026-11-17 - _Web Developer Intern_
 - **GITAI** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
-- **Govsignals** - 2 role(s), latest 2026-11-03 - _Platform Engineer_
+- **GiveCampus** - 2 role(s), latest 2026-11-06 - _AI Platform Engineer_
 - **GreatAmerica Financial Services** - 2 role(s), 2 intern, latest 2026-11-03 - _Platform Engineering Intern_
 - **Greystone** - 2 role(s), 2 intern, latest 2026-10-27 - _Full Stack Engineer Intern_
+- **HealthCheck360** - 2 role(s), latest 2026-11-20 - _Data Analyst, Healthcare Analytics_
 - **Hestus** - 2 role(s), latest 2026-11-02 - _Hestus_
 - **Hmhw** - 2 role(s), latest 2026-10-26 - _Senior Windchill-PLM Developer_
 - **Holiday World** - 2 role(s), 2 intern, latest 2026-11-10 - _Software Engineer Intern_
 - **IDeaS** - 2 role(s), 2 intern, latest 2026-11-05 - _Data Science Research Intern_
-- **Impulse Space** - 2 role(s), 2 intern, latest 2026-10-16 - _Enterprise Software Engineer Intern_
+- **Immunome, Inc.** - 2 role(s), latest 2026-11-14 - _Principal Statistical Programmer_
 - **Ingredion** - 2 role(s), 2 intern, latest 2026-11-03 - _AI & Data Scientist Intern_
-- **InMobi ** - 2 role(s), latest 2026-11-12 - _AI Engineer_
 - **Intelura** - 2 role(s), 2 intern, latest 2026-11-10 - _Backend Engineering & Security Intern_
 - **Interco** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Development Intern - Software Development - React_
 - **International** - 2 role(s), 2 intern, latest 2026-11-10 - _Artificial Intelligence/Machine Learning Intern_
+- **IPConfigure** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Development for Video Surveillance Software Intern_
 - **Irissoftwaregroup** - 2 role(s), latest 2026-11-11 - _Senior Software Engineer - US_
-- **K1** - 2 role(s), 2 intern, latest 2026-10-20 - _AI Intern_
+- **Kardigan** - 2 role(s), latest 2026-11-05 - _Associate Director / Director, Data & AI Solution Development _
 - **Khan Academy** - 2 role(s), 1 intern, latest 2026-10-28 - _Senior Search & AI Discoverability Engineer (12 month contract, 40 hours/week, $85/hour)_
 - **KSC Trading** - 2 role(s), latest 2026-11-03 - _KSC Trading_
-- **Leap** - 2 role(s), latest 2026-10-16 - _Head of Data Science & Analytics_
 - **Legrand** - 2 role(s), 2 intern, latest 2026-11-05 - _Firmware Engineer Intern_
-- **LG Electronics** - 2 role(s), latest 2026-11-02 - _Senior AI & Business Transformation Manager_
+- **LG Electronics** - 2 role(s), latest 2026-11-02 - _Lead Physical AI Researcher_
 - **Lumbermen's** - 2 role(s), 2 intern, latest 2026-11-05 - _Software Developer Intern_
 - **M&T Bank** - 2 role(s), 2 intern, latest 2026-10-22 - _Technology Intern - Software Engineering - Enterprise API Services Development Team_
 - **Machinify** - 2 role(s), latest 2026-11-03 - _Assistant General Counsel, Commercial Contracts (AI, Data & IP)_
 - **Makai Labs** - 2 role(s), latest 2026-11-03 - _AI Engineer _
 - **Manhattan Associates** - 2 role(s), 2 intern, latest 2026-10-26 - _A.I. Developer Co-op_
+- **Mitratech** - 2 role(s), latest 2026-11-04 - _Senior Software Engineer (Python) - Remote_
 - **MKS Instruments** - 2 role(s), 2 intern, latest 2026-11-11 - _Software Engineer Co-op_
 - **Mobiik** - 2 role(s), latest 2026-10-29 - _Data Engineer_
+- **Molg** - 2 role(s), latest 2026-11-16 - _DevOps Engineer_
 - **Molina Healthcare** - 2 role(s), 2 intern, latest 2026-10-30 - _Data Analytics Intern_
-- **Monster Energy** - 2 role(s), latest 2026-11-11 - _AI Architect_
 - **Mosaic** - 2 role(s), 2 intern, latest 2026-11-03 - _Artificial Intelligence Co-op Intern_
 - **MSA Safety** - 2 role(s), 2 intern, latest 2026-10-23 - _AI Engineer Co-op_
 - **Navy Federal** - 2 role(s), 2 intern, latest 2026-10-23 - _Data Analytics Intern_
+- **Netboxlabs** - 2 role(s), latest 2026-11-20 - _Senior Frontend Engineer, Foundations_
 - **Neuroscale** - 2 role(s), latest 2026-11-08 - _Founding Member of Technical Staff_
 - **New York ISO** - 2 role(s), 2 intern, latest 2026-10-31 - _IT Software Development Intern_
 - **NextEra Energy** - 2 role(s), 2 intern, latest 2026-11-13 - _Software Engineering Intern - Technical_
 - **Nomad GCS** - 2 role(s), 2 intern, latest 2026-10-27 - _Software Engineer Intern_
 - **North Atlantic Industries** - 2 role(s), 2 intern, latest 2026-11-12 - _Embedded Software Engineer Intern_
 - **onepot** - 2 role(s), 2 intern, latest 2026-11-03 - _Machine Learning Researcher Intern - Machine Learning_
-- **Onhires** - 2 role(s), latest 2026-10-21 - _Senior Technical Trainer — Machine Learning Remote, worldwide_
-- **Ontic** - 2 role(s), latest 2026-10-29 - _Analytics Engineer _
 - **Ontra** - 2 role(s), latest 2026-10-28 - _Staff Software Engineer_
+- **OpenEye** - 2 role(s), latest 2026-11-19 - _Department Administrator, Software Engineering_
 - **Operio** - 2 role(s), 2 intern, latest 2026-11-10 - _Software Engineering Intern_
 - **Panera Bread** - 2 role(s), 2 intern, latest 2026-11-11 - _Data Science & AI Analytics Intern_
-- **Penn Interactive** - 2 role(s), latest 2026-11-10 - _Senior Data Engineer_
-- **Pennsylvania State University** - 2 role(s), 2 intern, latest 2026-11-06 - _Artificial Intelligence & Image Processing Research Assistant Intern_
+- **Pathlabs** - 2 role(s), 2 intern, latest 2026-11-20 - _Software and AI Engineer Intern_
 - **Phamily** - 2 role(s), latest 2026-11-10 - _Lead Data Scientist, Causal Inference & Clinical Outcomes Contractor (Bolingbrook, IL)_
 - **Piedmont Airlines** - 2 role(s), 2 intern, latest 2026-11-13 - _Safety Data Analytics Intern_
+- **Polygon Labs** - 2 role(s), latest 2026-11-19 - _AI Platform Engineer_
 - **PPL** - 2 role(s), 2 intern, latest 2026-11-05 - _AI Governance & Automation Intern_
 - **RapidFort, Inc.** - 2 role(s), latest 2026-11-03 - _Senior Linux Systems Administrator_
 - **Refurbed** - 2 role(s), latest 2026-11-02 - _Senior AI Engineer (f/m/x)_
-- **Rendezvous Robotics** - 2 role(s), 1 intern, latest 2026-10-22 - _Flight Software Engineer (Early Career)_
-- **Republic Airways** - 2 role(s), 2 intern, latest 2026-11-03 - _Data Analytics Intern_
-- **Ribbon** - 2 role(s), 2 intern, latest 2026-11-11 - _AI Engineer Co-op_
+- **Resolvetech** - 2 role(s), latest 2026-11-19 - _Ai Engineer_
+- **REXA** - 2 role(s), 2 intern, latest 2026-11-20 - _Software Engineer Intern_
 - **Riverside Research** - 2 role(s), 2 intern, latest 2026-11-05 - _Software Applications Intern_
-- **Rochester Regional Health** - 2 role(s), 2 intern, latest 2026-10-21 - _Data & Analytics Services Co-op_
 - **Safran** - 2 role(s), 2 intern, latest 2026-10-21 - _Software Engineering Intern_
 - **Saintfrancis** - 2 role(s), latest 2026-11-11 - _Workday Integration Developer_
 - **Salient** - 2 role(s), latest 2026-11-11 - _Cloud Infrastructure Engineer_
+- **Sash** - 2 role(s), latest 2026-11-20 - _Research Scientist - Neo_
 - **Search Atlas** - 2 role(s), latest 2026-11-04 - _Search Atlas_
-- **Sensor Tower** - 2 role(s), latest 2026-10-29 - _AI Engineer_
+- **SecurityMetrics** - 2 role(s), 2 intern, latest 2026-11-17 - _Software Engineer Intern_
 - **SerpApi** - 2 role(s), latest 2026-11-02 - _SerpApi_
 - **Sherwin-Williams** - 2 role(s), 2 intern, latest 2026-10-28 - _R&D Data Science Co-op_
 - **Shive-Hattery** - 2 role(s), 2 intern, latest 2026-11-11 - _Software Developer Intern - Software Development_
-- **Skelar** - 2 role(s), latest 2026-10-16 - _AI Creator - Entertainment Tech_
+- **Sidecar Health** - 2 role(s), latest 2026-10-22 - _Senior Software Engineer, Full Stack (Member Experience)_
 - **Sophinea** - 2 role(s), 2 intern, latest 2026-10-30 - _Mobile App Developer Intern_
+- **Southern Mississippi Trading** - 2 role(s), 2 intern, latest 2026-11-20 - _AI and Business Analytics Intern_
 - **Southgeeks** - 2 role(s), latest 2026-11-02 - _RPA Developer (UIPath)_
 - **Spade** - 2 role(s), latest 2026-11-02 - _Spade_
 - **Sphinx Defense** - 2 role(s), latest 2026-11-03 - _Sphinx Defense_
@@ -4570,69 +4468,67 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Spruceid** - 2 role(s), latest 2026-11-02 - _Staff Forward Deployed Software Engineer_
 - **Stand Together** - 2 role(s), 2 intern, latest 2026-10-22 - _Data Analyst Intern - Open the Books_
 - **Stratolaunch** - 2 role(s), 2 intern, latest 2026-11-12 - _Business Intelligence & Systems Analyst Intern_
+- **Stream** - 2 role(s), latest 2026-11-02 - _Staff Backend Engineer – Real-Time Video _
 - **Subtotal** - 2 role(s), 2 intern, latest 2026-10-28 - _Software Engineer Intern_
 - **Sudowrite** - 2 role(s), latest 2026-11-02 - _Sudowrite_
-- **Tamus** - 2 role(s), latest 2026-10-30 - _Assistant Professor of Petroleum Engineering (Artificial Intelligence)_
+- **Swib** - 2 role(s), latest 2026-11-17 - _AI Enablement Engineer_
+- **Telnyx** - 2 role(s), latest 2026-10-26 - _Developer Advocate, Edge & IoT_
 - **Tether** - 2 role(s), latest 2026-11-03 - _Tether_
+- **Thorit** - 2 role(s), 1 intern, latest 2026-10-26 - _Forward Deployed Engineer (all genders)_
 - **Tonic** - 2 role(s), 2 intern, latest 2026-11-09 - _Forward Deployed Engineer Co-op - Data De-Identification_
-- **TPG** - 2 role(s), 2 intern, latest 2026-10-21 - _Data Analytics Research Assistant Intern - Data Analytics and Reporting - Spring Research _
-- **Trane Technologies** - 2 role(s), 2 intern, latest 2026-10-30 - _Software Engineer Intern_
-- **Transamerica** - 2 role(s), 2 intern, latest 2026-11-03 - _Data Analytics Intern_
 - **Trilogy Health Services** - 2 role(s), 2 intern, latest 2026-11-09 - _Information Systems Developer of AI and Automated Solutions Intern_
 - **TruStage** - 2 role(s), 2 intern, latest 2026-11-03 - _Innovation & AI Technology Intern_
 - **TTM Technologies** - 2 role(s), 2 intern, latest 2026-11-06 - _Software Engineer Intern_
 - **Twist Bioscience** - 2 role(s), latest 2026-10-26 - _Bioinformatics Application Scientist, NGS - AMER_
+- **UASI** - 2 role(s), latest 2026-11-19 - _Coding Manager_
 - **Uline** - 2 role(s), 2 intern, latest 2026-10-22 - _Software Developer Intern_
 - **Ultima Genomics** - 2 role(s), latest 2026-11-06 - _Firmware Engineer I_
-- **Unisys** - 2 role(s), 2 intern, latest 2026-11-11 - _Software Engineer Intern_
 - **Valeo** - 2 role(s), 2 intern, latest 2026-11-13 - _Software Engineer Intern_
-- **Vantor** - 2 role(s), 2 intern, latest 2026-10-31 - _AI Engineer Intern_
 - **Versaterm** - 2 role(s), latest 2026-11-09 - _AI Native Senior Software Engineer_
-- **Verygoodsecurity** - 2 role(s), latest 2026-11-04 - _Sr. Software Engineer - DevEx_
+- **Viavi Solutions** - 2 role(s), 2 intern, latest 2026-11-15 - _Software Engineering Co-op_
 - **Waggoner Financial** - 2 role(s), 2 intern, latest 2026-10-29 - _Software Engineer Intern_
 - **Warner Bros.** - 2 role(s), 2 intern, latest 2026-11-09 - _Software Engineer Co-op_
 - **Warner Bros. Discovery** - 2 role(s), 2 intern, latest 2026-11-09 - _Software Engineering Co-op, WB Games_
+- **Weedmaps** - 2 role(s), latest 2026-11-06 - _Senior Software Engineer, AI Platform (Remote)_
 - **WEKA ** - 2 role(s), latest 2026-11-07 - _Field CTO - AI Infrastructure & Neocloud, Americas (Bay Area-based)_
 - **Western Magnetics** - 2 role(s), 2 intern, latest 2026-10-31 - _Software Engineer Intern_
-- **Zoetis** - 2 role(s), 2 intern, latest 2026-11-09 - _AI Assistant Development Intern_
 - ***Software Engineer — Remote — US Only* - US Work Authorizati** - 1 role(s), latest 2026-11-02 - _*Software Engineer — Remote — US Only* - US Work Authorization Required_
 - **10a Labs** - 1 role(s), latest 2026-11-05 - _Virologist – AI Safety and Evaluations_
-- **Acorns** - 1 role(s), latest 2026-10-16 - _Sr. Martech Engineer, Mobile_
-- **Actian** - 1 role(s), latest 2026-11-10 - _Director of Platform Engineering [gn] – Data Intelligence Platform_
-- **AJ Boggs/ProPower** - 1 role(s), latest 2026-10-17 - _DevOps Engineer_
+- **Actian** - 1 role(s), latest 2026-11-10 - _Director of Platform Engineering  – Data Intelligence Platform_
 - **Akido** - 1 role(s), latest 2026-11-12 - _Senior Platform Engineer_
 - **Alaska Air Group** - 1 role(s), 1 intern, latest 2026-11-02 - _Software Engineer Intern_
 - **Alertus** - 1 role(s), latest 2026-11-13 - _Lead Backend Engineer_
 - **Alvys** - 1 role(s), latest 2026-10-30 - _Senior Engineering Manager, Data & AI_
-- **Amcor** - 1 role(s), latest 2026-10-29 - _Applied AI Engineer_
-- **Amgen** - 1 role(s), 1 intern, latest 2026-11-13 - _AI-Enabled Knowledge Graphs for Patient Journey Analytics Intern_
 - **Anyvan** - 1 role(s), latest 2026-11-04 - _Senior Software Engineer_
 - **Apollo Research** - 1 role(s), latest 2026-11-03 - _Apollo Research_
 - **Apply here: https://tally.so/r/BzrbN7?source=hn** - 1 role(s), latest 2026-11-02 - _Apply here: https://tally.so/r/BzrbN7?source=hn_
 - **AppsFlyer** - 1 role(s), latest 2026-10-28 - _Senior Backend Engineer_
-- **Appspace** - 1 role(s), latest 2026-10-30 - _Cloud Security Engineer - Remote_
 - **Arango** - 1 role(s), 1 intern, latest 2026-11-05 - _Software Engineer Intern, Cookbooks_
 - **Arch Capital Group** - 1 role(s), 1 intern, latest 2026-10-29 - _Data Analytics Intern_
 - **Argonne National Laboratory** - 1 role(s), 1 intern, latest 2026-11-12 - _Business Information Systems Intern, Enterprise Software Solutions_
 - **Ashby** - 1 role(s), latest 2026-11-13 - _Senior Security Platform Engineer - Secure Delivery_
+- **AspenTech** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Development Intern, Digital Grid Management_
 - **Assembledhq** - 1 role(s), latest 2026-10-27 - _Software Engineer, Workforce Operations_
+- **Atlantic Health System** - 1 role(s), 1 intern, latest 2026-11-19 - _Pharmacy Intern - Data Analytics_
 - **Auburn University** - 1 role(s), 1 intern, latest 2026-11-12 - _Student Machine Learning Engineer Intern_
+- **Aura** - 1 role(s), latest 2026-11-18 - _Lead Software Engineer, Applied AI_
 - **Avary.ai** - 1 role(s), 1 intern, latest 2026-11-10 - _Data Scientist Intern_
 - **Avoca** - 1 role(s), latest 2026-11-03 - _Avoca_
 - **Axiom Consultants** - 1 role(s), 1 intern, latest 2026-11-06 - _AI Developer Intern_
-- **B2Spin** - 1 role(s), latest 2026-10-30 - _Payments & Fraud Data Analyst_
-- **BaubleBar** - 1 role(s), latest 2026-10-20 - _Analytics Engineer - Remote_
+- **Backmarket** - 1 role(s), latest 2026-11-20 - _Experienced Analytics Engineer - Customer Experience_
+- **Banyan Software** - 1 role(s), latest 2026-11-05 - _Forward Deployed Engineer - Applied AI_
 - **Bauer Hockey/ Cascade Maverik Lacrosse** - 1 role(s), latest 2026-10-21 - _Bauer/ Cascade Maverik: Senior Anaplan Developer_
 - **Bechtel** - 1 role(s), latest 2026-11-13 - _Bechtel_
 - **Benchmark Space Systems** - 1 role(s), 1 intern, latest 2026-10-29 - _Software Engineering Intern_
 - **BETA Technologies Summer 2027** - 1 role(s), 1 intern, latest 2026-11-10 - _Software, Controls & Autonomy Intern_
 - **BGBx** - 1 role(s), latest 2026-11-12 - _Senior Associate, AI Transformation_
+- **Bitwarden** - 1 role(s), latest 2026-11-19 - _Senior Software Engineer, Self-Host Orchestration_
 - **Blackbird** - 1 role(s), latest 2026-11-02 - _Blackbird_
 - **Blockrotate** - 1 role(s), latest 2026-11-03 - _Blockrotate| Senior Systems / Rust Engineer_
 - **Blp Digital** - 1 role(s), latest 2026-11-10 - _AI Automation Specialist_
 - **Blue Rose Research** - 1 role(s), latest 2026-11-03 - _Lead Software Engineer (LLM Products)_
+- **Branch** - 1 role(s), latest 2026-11-17 - _Android Engineer_
 - **Brelle** - 1 role(s), latest 2026-10-28 - _Director of Embedded Software Platform _
-- **BridgeBio Pharma** - 1 role(s), latest 2026-10-21 - _Principal Clinical Database Systems Programmer_
 - **Broadway Ventures** - 1 role(s), latest 2026-11-10 - _Application Developer (Java, JavaScript) (Full-Stack)_
 - **Bubblehouse** - 1 role(s), latest 2026-11-04 - _Bubblehouse_
 - **Buildkite** - 1 role(s), latest 2026-10-23 - _Forward Deployed Engineer_
@@ -4640,11 +4536,15 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Business Web Solutions** - 1 role(s), 1 intern, latest 2026-11-10 - _Web Developer Intern_
 - **C.H. Robinson** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Engineering Intern_
 - **Cambium** - 1 role(s), latest 2026-11-10 - _Senior Software Engineer_
-- **Campbell Soup Company** - 1 role(s), 1 intern, latest 2026-10-18 - _Data Science Intern_
 - **CapNexus** - 1 role(s), latest 2026-11-06 - _Solution Architect (AWS / AI)_
 - **Carlisle Companies** - 1 role(s), 1 intern, latest 2026-11-10 - _AI & Data Science Intern_
 - **Castelion** - 1 role(s), 1 intern, latest 2026-10-30 - _Embedded Software Engineer Intern_
+- **Catch Creation, LLC** - 1 role(s), latest 2026-11-20 - _AI Engineer_
+- **Caylent** - 1 role(s), latest 2026-10-22 - _Senior Forward Deployed Engineer _
 - **Chatbase** - 1 role(s), latest 2026-10-27 - _Software Engineer_
+- **Chronograph** - 1 role(s), latest 2026-11-16 - _Senior Software Engineer, Data Platform_
+- **CI Azumano** - 1 role(s), latest 2026-11-18 - _Senior Cloud Engineer_
+- **Cisive** - 1 role(s), 1 intern, latest 2026-10-26 - _Software Developer Intern_
 - **Claritypediatrics** - 1 role(s), latest 2026-11-11 - _Senior Data Analyst_
 - **Clyde Companies** - 1 role(s), 1 intern, latest 2026-11-12 - _Business Intelligence Intern_
 - **Cobalt** - 1 role(s), latest 2026-10-26 - _Staff AI Engineer_
@@ -4653,18 +4553,20 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Collabify** - 1 role(s), latest 2026-11-09 - _Collabify_
 - **Cologne, Germany** - 1 role(s), latest 2026-11-02 - _Cologne, Germany_
 - **Concord Advice** - 1 role(s), 1 intern, latest 2026-11-05 - _Data Scientist Intern_
+- **Cordial Experience Inc.** - 1 role(s), latest 2026-11-19 - _AI Go To Market Operations Manager_
+- **Corelight** - 1 role(s), latest 2026-11-16 - _Sr Software Engineer - Cloud Infrastructure/SRE _
+- **Coretelligent** - 1 role(s), latest 2026-11-18 - _AI Architecture Delivery Lead_
 - **CreativeLens** - 1 role(s), latest 2026-11-02 - _CreativeLens_
 - **Current Lighting Employee Co** - 1 role(s), 1 intern, latest 2026-10-28 - _AI Co-op_
 - **Data Micro Technologies** - 1 role(s), latest 2026-11-02 - _Data Micro Technologies_
 - **DataVisor** - 1 role(s), 1 intern, latest 2026-11-05 - _Software Engineer Intern_
 - **Delta Dental Of Missouri** - 1 role(s), 1 intern, latest 2026-10-23 - _Data Science Intern_
 - **DigiKey** - 1 role(s), latest 2026-11-03 - _DigiKey_
-- **Docebo** - 1 role(s), latest 2026-10-23 - _Senior Cloud Engineer I_
 - **Docplanner** - 1 role(s), latest 2026-10-30 - _Senior Platform Engineer (100% Remote within Türkiye)_
 - **Duck Duck Go** - 1 role(s), latest 2026-10-28 - _Staff Data Scientist_
+- **Early-stage Startup** - 1 role(s), latest 2026-11-14 - _Early-stage Startup_
 - **Easygenerator** - 1 role(s), latest 2026-10-22 - _Full Stack Developer (Relocation to Alexandria)_
 - **Echo Global Logistics** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineer Intern_
-- **Edmentum** - 1 role(s), latest 2026-11-11 - _Software Engineer I_
 - **Emory University** - 1 role(s), latest 2026-10-28 - _Postdoctoral Fellow in Machine Learning and Data Science_
 - **empirical** - 1 role(s), 1 intern, latest 2026-11-07 - _Software Engineering Intern_
 - **Encore Global** - 1 role(s), 1 intern, latest 2026-11-12 - _IT Data Analyst Intern_
@@ -4674,25 +4576,25 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **ETC** - 1 role(s), 1 intern, latest 2026-10-23 - _Software Engineer Intern_
 - **Eurofins** - 1 role(s), 1 intern, latest 2026-11-03 - _Business Intelligence Intern_
 - **Evaboot** - 1 role(s), latest 2026-11-02 - _Evaboot_
+- **Evolito** - 1 role(s), latest 2026-11-17 - _Senior Software Engineer_
 - **FedEx** - 1 role(s), 1 intern, latest 2026-10-30 - _Data Science Intern_
-- **Firemon** - 1 role(s), latest 2026-11-06 - _Senior Software Engineer_
 - **Flexerasoftware** - 1 role(s), latest 2026-10-22 - _Principal Engineer & AI-Native Engineering Lead_
 - **Flextronics International** - 1 role(s), 1 intern, latest 2026-11-03 - _Manufacturing Data & Analytics Co-op_
 - **Flowai** - 1 role(s), 1 intern, latest 2026-11-10 - _Senior Back-End Engineer Intern_
 - **Fluenceenergy** - 1 role(s), latest 2026-11-09 - _Analytics & Reporting Lead - Technology, Data & Analytics_
 - **Fly.io** - 1 role(s), latest 2026-11-02 - _Fly.io_
 - **Foji** - 1 role(s), latest 2026-11-12 - _Foji_
-- **Freseniusglobal** - 1 role(s), latest 2026-11-06 - _Sr Engineer (Medical Device Software)_
-- **Furman** - 1 role(s), latest 2026-10-27 - _Associate Director, Business Intelligence_
 - **Furtim Modus** - 1 role(s), latest 2026-11-04 - _Furtim Modus_
 - **Fusionality** - 1 role(s), latest 2026-11-02 - _Fusionality_
 - **Gauss Management Research & Engineering** - 1 role(s), 1 intern, latest 2026-10-28 - _Web Application Developer Intern_
+- **GE Aerospace** - 1 role(s), 1 intern, latest 2026-11-02 - _Artificial Intelligence Intern_
 - **Generatorhealth** - 1 role(s), latest 2026-11-13 - _Clinical AI Specialist (Remote)_
+- **Gentuity** - 1 role(s), 1 intern, latest 2026-11-19 - _Software Engineer Co-op_
 - **getIntro** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineering Intern_
 - **Globus Medical** - 1 role(s), 1 intern, latest 2026-11-06 - _Software Co-op_
 - **Glydways** - 1 role(s), latest 2026-10-29 - _Senior Embedded Software Engineer_
-- **Granted** - 1 role(s), latest 2026-11-12 - _Backend Engineer - Integrations _
 - **Great American Insurance Group** - 1 role(s), 1 intern, latest 2026-10-27 - _Cloud Data Platform Intern_
+- **Groupon** - 1 role(s), latest 2026-11-17 - _Business Developer – German Speaking (Valencia-based)_
 - **Head of Global GTM + Regional Sales Partners** - 1 role(s), latest 2026-11-07 - _Head of Global GTM + Regional Sales Partners_
 - **Hello Heart** - 1 role(s), latest 2026-11-05 - _Senior Data Analyst, Client Reporting_
 - **Helmsted** - 1 role(s), latest 2026-11-02 - _Helmsted_
@@ -4700,55 +4602,65 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Hey HN! We’re building ThunderTruck™, the operating system f** - 1 role(s), latest 2026-11-11 - _Hey HN! We’re building ThunderTruck™, the operating system for local food—connecting mobil_
 - **HiArc** - 1 role(s), 1 intern, latest 2026-11-11 - _Software Engineering Intern_
 - **Hiebing** - 1 role(s), 1 intern, latest 2026-11-13 - _AI Agent Developer Intern_
+- **Homebound** - 1 role(s), latest 2026-11-19 - _Senior / Staff AI Engineer_
+- **Honeydew** - 1 role(s), latest 2026-10-26 - _Sr Fullstack Engineer - Growth_
 - **Hook** - 1 role(s), latest 2026-10-28 - _Principal Engineer  -- Full-Stack TypeScript (Node.js, React, Cloud)_
+- **Hostinger** - 1 role(s), latest 2026-11-18 - _Linux System Administrator_
+- **Hudu** - 1 role(s), latest 2026-11-18 - _Full Stack Rails Engineer_
+- **Hyperhug** - 1 role(s), latest 2026-11-19 - _Senior Backend Developer (C# / .NET)_
 - **I'm Rajneesh Verma, a Full-Stack & AI Engineer currently wor** - 1 role(s), latest 2026-11-05 - _I'm Rajneesh Verma, a Full-Stack & AI Engineer currently working with a YC-backed startup._
 - **I'm Sushant Gangurde, A Software Engineer focused on Full-St** - 1 role(s), latest 2026-11-06 - _I'm Sushant Gangurde, A Software Engineer focused on Full-Stack Development and AI-powered_
+- **iA** - 1 role(s), 1 intern, latest 2026-11-20 - _Software Development Engineer Intern_
 - **IGS Energy** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Engineer Intern_
+- **Imagine Worldwide** - 1 role(s), latest 2026-10-23 - _Senior Analytics Engineer_
 - **Ingersoll Rand** - 1 role(s), 1 intern, latest 2026-11-11 - _AI Engineer Intern_
 - **InsCipher** - 1 role(s), 1 intern, latest 2026-11-12 - _AI Product Intern_
 - **Insurity ** - 1 role(s), latest 2026-11-11 - _Lead Software Engineer_
-- **Interclypse** - 1 role(s), 1 intern, latest 2026-10-19 - _Junior Full Stack Software Engineer Intern_
 - **Intuit** - 1 role(s), 1 intern, latest 2026-10-30 - _Software Engineering Intern, Full Stack_
 - **Ixana** - 1 role(s), 1 intern, latest 2026-11-10 - _Embedded Software Engineer Intern, Wearables and IoT_
 - **J.M. Smucker** - 1 role(s), 1 intern, latest 2026-11-05 - _Data Science Intern_
-- **Jdgroupnam** - 1 role(s), latest 2026-10-28 - _JD Store Management - Colonial Bel Air, Mobile, AL_
 - **Jobs Valence** - 1 role(s), latest 2026-11-09 - _Senior Data Scientist_
 - **Jusbrasil** - 1 role(s), latest 2026-11-06 - _SRE - Plataforma_
 - **Karat** - 1 role(s), latest 2026-11-10 - _Senior Software Engineer (United States)_
 - **Keebo** - 1 role(s), latest 2026-11-10 - _Senior Data Engineer_
 - **Keyrock** - 1 role(s), latest 2026-10-27 - _Senior Data Engineer_
-- **Kin** - 1 role(s), latest 2026-10-15 - _Software Engineer, Back-End Focus_
 - **Klatch AI** - 1 role(s), 1 intern, latest 2026-11-10 - _Full Stack Engineer Intern_
-- **Kodiak Solutions** - 1 role(s), latest 2026-11-02 - _Sr. Data Engineer_
 - **Kraus Hamdani Aerospace** - 1 role(s), latest 2026-11-02 - _Kraus Hamdani Aerospace_
 - **L.L.Bean** - 1 role(s), 1 intern, latest 2026-11-06 - _Software Developer Intern_
 - **Lazer** - 1 role(s), latest 2026-10-28 - _Full Stack Engineer, Agentic AI_
+- **Legal 500** - 1 role(s), latest 2026-11-16 - _Research & Data Analyst_
 - **Legence** - 1 role(s), 1 intern, latest 2026-10-22 - _Software Development Intern - Summer 2027_
-- **Liberty** - 1 role(s), latest 2026-10-21 - _Residential Faculty Operations and Data Analytics – School of Business_
 - **Llbean** - 1 role(s), 1 intern, latest 2026-11-06 - _Software Developer Intern_
+- **LLNL** - 1 role(s), 1 intern, latest 2026-11-20 - _Computing Undergraduate Student Intern, DevOps_
 - **Location: Huntington Beach, CA, USA Remote: Yes Willing to r** - 1 role(s), latest 2026-11-02 - _Location: Huntington Beach, CA, USA Remote: Yes Willing to relocate: No Technologies: C#/._
 - **Locus Robotics** - 1 role(s), latest 2026-10-27 - _Forward Deployed AI Engineer_
 - **Longwall** - 1 role(s), latest 2026-11-04 - _Flight Software Engineer_
+- **M0** - 1 role(s), latest 2026-11-18 - _Senior Data Engineer_
+- **M3 USA** - 1 role(s), 1 intern, latest 2026-11-16 - _Quality Engineering Intern, SDET_
+- **Maincode** - 1 role(s), 1 intern, latest 2026-11-10 - _AI Research Residency Intern_
 - **Markel Group** - 1 role(s), 1 intern, latest 2026-11-05 - _AI Automation Intern_
 - **Mastra** - 1 role(s), latest 2026-11-02 - _Mastra_
+- **Melaleuca** - 1 role(s), 1 intern, latest 2026-11-20 - _Software Development Intern_
 - **Metova Federal** - 1 role(s), 1 intern, latest 2026-10-29 - _AI Intern_
 - **MixRank (YC S11)** - 1 role(s), latest 2026-11-02 - _MixRank (YC S11)_
+- **Modern Health** - 1 role(s), latest 2026-11-20 - _Staff Analytics Engineer_
 - **Momentive** - 1 role(s), 1 intern, latest 2026-11-03 - _Data Science Intern, Enterprise Reporting & Analytics_
 - **Momentous** - 1 role(s), latest 2026-10-30 - _Director of Technology & Data Engineering_
+- **Montauk Capital** - 1 role(s), latest 2026-11-18 - _Co-Founder, Hull.AI_
 - **Montgomery Investment Technology, Inc.** - 1 role(s), 1 intern, latest 2026-11-05 - _Computer Programming Intern_
 - **Moody's** - 1 role(s), 1 intern, latest 2026-11-06 - _Applied AI & Analytics Intern_
 - **Morningconsult** - 1 role(s), latest 2026-10-23 - _Software Engineer II, DevOps_
 - **Moxie** - 1 role(s), latest 2026-11-03 - _Staff AI Engineer_
-- **Msigna** - 1 role(s), latest 2026-11-05 - _Director - Data Analytics and Engineering_
 - **Mum Industries** - 1 role(s), 1 intern, latest 2026-11-11 - _Business Intelligence & Data Analytics Intern_
-- **MyFitnessPal** - 1 role(s), latest 2026-11-06 - _Software Engineer III, Cloud Infrastructure_
 - **Myriad360** - 1 role(s), latest 2026-10-30 - _Analytics Engineer (Remote)_
+- **Mytra** - 1 role(s), 1 intern, latest 2026-11-18 - _Software Engineer Intern_
 - **NEO Holdings (stealth, regulated commodity markets infrastru** - 1 role(s), latest 2026-11-02 - _NEO Holdings (stealth, regulated commodity markets infrastructure)_
 - **Nevral Forensics Intelligence (NFI)** - 1 role(s), latest 2026-11-11 - _Nevral Forensics Intelligence (NFI)_
 - **New York Life Insurance** - 1 role(s), 1 intern, latest 2026-11-10 - _IBM i Developer Intern_
 - **Newchartertech** - 1 role(s), latest 2026-11-12 - _Application Developer_
 - **Newrez** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Developer Intern_
 - **Nexstar** - 1 role(s), 1 intern, latest 2026-10-26 - _Programming Intern_
+- **Nextech** - 1 role(s), latest 2026-11-06 - _Data Engineer II (Remote - US)_
 - **ngrok Inc.** - 1 role(s), latest 2026-10-30 - _Senior Developer Educator_
 - **Nivelo** - 1 role(s), latest 2026-11-02 - _Nivelo_
 - **NJM Insurance Group** - 1 role(s), 1 intern, latest 2026-11-03 - _IT Data Science Intern_
@@ -4764,17 +4676,18 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **OpenTrain AI** - 1 role(s), latest 2026-11-09 - _OpenTrain AI_
 - **Opsfleet** - 1 role(s), latest 2026-11-03 - _Opsfleet_
 - **ORFF Maestra** - 1 role(s), latest 2026-11-02 - _ORFF Maestra_
-- **Osano** - 1 role(s), latest 2026-10-19 - _Senior Software Engineer, Full Stack_
 - **Oshkosh** - 1 role(s), 1 intern, latest 2026-11-03 - _Software Engineer Intern_
-- **Otterbein SeniorLife** - 1 role(s), latest 2026-10-27 - _Sr. Systems Engineer (Cloud & Enterprise Systems)_
 - **Owl Cyber Defense** - 1 role(s), 1 intern, latest 2026-11-13 - _Software Engineering Intern_
-- **PADO** - 1 role(s), latest 2026-10-16 - _GPU & AI Infrastructure - Reserved Deal Desk Broker_
+- **Pair Team** - 1 role(s), latest 2026-11-18 - _Principal Engineering Manager, AI Care_
 - **Pathstream** - 1 role(s), latest 2026-11-10 - _Staff Software Engineer _
 - **PayPay** - 1 role(s), latest 2026-11-13 - _Director / Senior Manager of AI Transformation  （AI・社内DX / AI & Internal DX） _
 - **Penn Engineering** - 1 role(s), 1 intern, latest 2026-11-10 - _AI & Data Intern_
+- **Pennsylvania State University** - 1 role(s), 1 intern, latest 2026-11-06 - _Research Assistant Intern - Large Language Models and AI for Data Analysis_
 - **PeopleFinders** - 1 role(s), latest 2026-11-10 - _Senior Software Engineer_
+- **PLACE Corporate Careers** - 1 role(s), latest 2026-11-03 - _Backend / Full-Stack Engineer_
 - **Plexus** - 1 role(s), 1 intern, latest 2026-11-02 - _Software Engineer Intern_
 - **PODS** - 1 role(s), 1 intern, latest 2026-11-12 - _Operations Data Science Intern_
+- **Propel** - 1 role(s), latest 2026-11-16 - _Product Data Scientist_
 - **ProphetX** - 1 role(s), latest 2026-11-03 - _ProphetX_
 - **Psecu** - 1 role(s), latest 2026-10-27 - _Data Platform Engineer_
 - **Railway** - 1 role(s), latest 2026-11-02 - _Railway_
@@ -4783,33 +4696,36 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Ready to?** - 1 role(s), 1 intern, latest 2026-11-12 - _Software Development Intern_
 - **Reaktor** - 1 role(s), latest 2026-10-30 - _Lead Developer_
 - **Rectangle Health** - 1 role(s), latest 2026-11-11 - _Power BI Developer_
+- **Redwoodcu** - 1 role(s), latest 2026-11-19 - _DevOps Engineer I_
+- **Rendezvous Robotics** - 1 role(s), latest 2026-10-22 - _Flight Software Engineer (Early Career)_
 - **Renewed Vision** - 1 role(s), latest 2026-11-04 - _Staff Software Engineer - Web_
-- **Research Innovations** - 1 role(s), 1 intern, latest 2026-10-15 - _DoW Forward Deployed Engineer Intern_
+- **Republic Airways** - 1 role(s), 1 intern, latest 2026-11-03 - _Data Analytics Intern_
 - **Return** - 1 role(s), latest 2026-11-02 - _Return_
 - **REVNODE** - 1 role(s), latest 2026-11-02 - _REVNODE_
+- **Robert Bosch LLC** - 1 role(s), 1 intern, latest 2026-11-17 - _AI Application Intern_
+- **Roberthalf** - 1 role(s), latest 2026-10-28 - _Software Engineer IV NA_
 - **Rockland Trust** - 1 role(s), 1 intern, latest 2026-11-02 - _Business Intelligence (BI) Intern_
 - **Rune Labs** - 1 role(s), latest 2026-11-02 - _Rune Labs_
-- **Runway Ml** - 1 role(s), latest 2026-11-12 - _Member of Technical Staff, ML Platform (Evals)_
 - **Scandit** - 1 role(s), 1 intern, latest 2026-11-11 - _Software Engineering Internship - Tampere 2027_
 - **Scento** - 1 role(s), latest 2026-11-03 - _Scento_
+- **Scheels** - 1 role(s), 1 intern, latest 2026-11-20 - _Data Analyst Intern_
 - **Sedgwick Claims Management Services** - 1 role(s), 1 intern, latest 2026-10-23 - _Data Analyst Intern_
 - **Senra Systems** - 1 role(s), latest 2026-10-28 - _Senior Robotics Engineer, Robot Learning _
 - **Sensorfact** - 1 role(s), latest 2026-11-06 - _Head of Frontend Engineering_
 - **Sharp Electronics** - 1 role(s), 1 intern, latest 2026-11-09 - _IT AI Intern_
-- **Shift4Payments** - 1 role(s), latest 2026-10-21 - _Senior Web Developer_
 - **SHOPLINE** - 1 role(s), 1 intern, latest 2026-11-11 - _AI Skill Developer Intern_
 - **Simple Analytics** - 1 role(s), latest 2026-11-02 - _Simple Analytics_
 - **SimVentions** - 1 role(s), 1 intern, latest 2026-11-11 - _Software Development Intern_
+- **Skydropx** - 1 role(s), latest 2026-11-18 - _Conversational Designer & AI Coordinator_
 - **Solarity** - 1 role(s), 1 intern, latest 2026-10-28 - _Software Engineer Intern_
 - **Solink** - 1 role(s), 1 intern, latest 2026-10-31 - _Software Engineer Co-op, Agents_
 - **SRC, Inc** - 1 role(s), 1 intern, latest 2026-11-10 - _Machine Learning Engineer Intern_
 - **Stanley Black & Decker** - 1 role(s), 1 intern, latest 2026-11-12 - _Data Analyst Intern_
 - **Stealth Startup | Enterprise AI** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineering Intern_
-- **Storebrand** - 1 role(s), latest 2026-11-10 - _Senior Data Developer_
+- **Stedi** - 1 role(s), latest 2026-11-20 - _Product Analytics Engineer_
 - **Stratirus (a Tennetech company)** - 1 role(s), latest 2026-11-02 - _Stratirus (a Tennetech company)_
-- **Syndio** - 1 role(s), latest 2026-11-03 - _GTM AI Builder_
+- **T.D. Williamson** - 1 role(s), 1 intern, latest 2026-11-17 - _Software Engineer Intern_
 - **Talentsafari** - 1 role(s), latest 2026-11-12 - _Head of Data, Technology & AI _
-- **Talkiatry** - 1 role(s), latest 2026-11-13 - _Software Engineer DOLCE_
 - **Tech Mahindra’s Cloud Advisory division is hiring engineers** - 1 role(s), latest 2026-11-03 - _Tech Mahindra’s Cloud Advisory division is hiring engineers (4+YoE) and cloud solution arc_
 - **Telescope Partners** - 1 role(s), latest 2026-11-03 - _Telescope Partners_
 - **Tempo Io** - 1 role(s), latest 2026-11-07 - _Senior AI/ML Engineer_
@@ -4817,8 +4733,10 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **TerraByte Green** - 1 role(s), 1 intern, latest 2026-11-10 - _AI Engineering Intern_
 - **The Cary Company** - 1 role(s), 1 intern, latest 2026-11-05 - _AI / Automation Intern_
 - **The Knot Worldwide** - 1 role(s), latest 2026-11-11 - _Lead Analytics Engineer_
-- **The%20Zebra** - 1 role(s), latest 2026-10-28 - _Senior Data Scientist_
+- **Thndr** - 1 role(s), latest 2026-11-20 - _Senior DevOps/Infrastructure Engineer_
 - **Tigerdata** - 1 role(s), latest 2026-11-05 - _Senior Platform Engineer - Postgres Specialist_
+- **Transamerica** - 1 role(s), 1 intern, latest 2026-11-03 - _Data Analytics Intern_
+- **Tribe Ai** - 1 role(s), latest 2026-11-19 - _AI Delivery Lead_
 - **UMG Contingent Worker Company** - 1 role(s), 1 intern, latest 2026-11-08 - _Data Engineer Co-op_
 - **UNICEF - REMOTE backend dev - Digital Inclusion Division, Co** - 1 role(s), latest 2026-11-03 - _UNICEF - REMOTE backend dev - Digital Inclusion Division, Connectivity Credits_
 - **University of South Florida** - 1 role(s), 1 intern, latest 2026-11-10 - _IAE Software Engineering Intern_
@@ -4826,116 +4744,124 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **update (Nov 20, 2026) - this position has been filled.** - 1 role(s), latest 2026-11-03 - _update (Nov 20, 2026) - this position has been filled._
 - **Uplimit** - 1 role(s), 1 intern, latest 2026-11-10 - _Software Engineer Intern_
 - **Vanderlande Industries** - 1 role(s), 1 intern, latest 2026-11-11 - _Supply Chain Data & Analytics Intern_
+- **Vantor** - 1 role(s), 1 intern, latest 2026-10-31 - _AI Engineer Intern_
 - **Vertical Aerospace** - 1 role(s), latest 2026-10-22 - _Platform Engineer _
+- **Verygoodsecurity** - 1 role(s), latest 2026-11-04 - _Sr. Software Engineer - DevEx_
 - **Vestmark Internship Program** - 1 role(s), 1 intern, latest 2026-10-29 - _Cloud Engineer Co-op_
 - **VictoriaMetrics** - 1 role(s), latest 2026-11-05 - _VictoriaMetrics_
 - **Virtuous** - 1 role(s), latest 2026-11-02 - _Integrations Engineer, AI Services_
+- **VitalCaring Group** - 1 role(s), latest 2026-11-18 - _Hospice Aide - PRN - Mobile County _
 - **Vitvio** - 1 role(s), latest 2026-11-12 - _Infrastructure Engineer_
 - **Vivenu** - 1 role(s), latest 2026-11-10 - _Senior Software Engineer - Data & AI Platform (m/w/d)_
 - **Vivral (Nair Engineering)** - 1 role(s), latest 2026-11-02 - _Vivral (Nair Engineering)_
 - **VOLO Health** - 1 role(s), latest 2026-11-11 - _Senior Mobile Software Engineer_
 - **Voluntas** - 1 role(s), latest 2026-11-02 - _Voluntas_
 - **WebFX** - 1 role(s), 1 intern, latest 2026-10-31 - _Web Developer Intern_
-- **Windfall** - 1 role(s), latest 2026-10-29 - _Regional Principal, AI Economic Preparedness_
+- **Woodward Governor** - 1 role(s), 1 intern, latest 2026-11-20 - _AI Intern_
 - **Workiva** - 1 role(s), 1 intern, latest 2026-10-27 - _Machine Learning Engineering Intern_
 - **Workshop** - 1 role(s), 1 intern, latest 2026-10-29 - _Software Engineer Intern_
-- **YugabyteDB** - 1 role(s), latest 2026-11-06 - _Developer Advocate_
-- **Zeely** - 1 role(s), latest 2026-10-19 - _Senior DevOps Engineer (Infrastructure)_
 - **ZenBusiness Inc.** - 1 role(s), latest 2026-11-10 - _Sr. Software Engineering Manager_
 - **Zuru** - 1 role(s), latest 2026-11-12 - _Site Reliability Engineer (relocation to Auckland, New Zealand)_
 
-## 61-90 days ago (551 companies)
+## 61-90 days ago (540 companies)
 
-### SF Bay Area (112)
-- **F5** - 7 role(s), 5 intern, latest 2026-10-06 - _Software Development Engineer 1_
+### SF Bay Area (122)
+- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
 - **Wing** - 6 role(s), 6 intern, latest 2026-10-13 - _Data Scientist Intern_
-- **Altruist** - 5 role(s), latest 2026-10-08 - _Senior Back End Engineer, Data_
 - **Brain Co.** - 5 role(s), 4 intern, latest 2026-10-14 - _Machine Learning Engineer – Applied AI Co-op Intern_
+- **F5** - 5 role(s), 4 intern, latest 2026-10-06 - _Software Development Engineer 2_
 - **Sigma Computing** - 5 role(s), 5 intern, latest 2026-10-07 - _AI/ML PhD Intern (Summer 2027)_
+- **AiDASH, Inc.** - 4 role(s), 2 intern, latest 2026-10-16 - _Software Engineering Intern, Backend_
 - **DoorDash** - 4 role(s), 4 intern, latest 2026-10-08 - _Machine Learning Engineer Intern - Masters_
 - **Pluralis Research** - 4 role(s), latest 2026-10-14 - _Research Scientist - Post-Training_
 - **Rippling** - 4 role(s), 4 intern, latest 2026-09-22 - _Software Engineer Intern - Backend Focused_
+- **Shepherd** - 4 role(s), latest 2026-10-20 - _Software Engineer, Full Stack_
 - **Tenstorrent University Jobs** - 4 role(s), 4 intern, latest 2026-10-14 - _AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA)_
 - **xAI** - 4 role(s), 4 intern, latest 2026-10-02 - _Software Engineer Intern/Co-op_
+- **Altruist** - 3 role(s), latest 2026-10-08 - _Senior Back End Engineer, Data_
 - **Latent** - 3 role(s), latest 2026-10-12 - _Machine Learning Engineer_
 - **Lumaai** - 3 role(s), latest 2026-10-08 - _Research Scientist / Engineer – Training Infrastructure_
-- **Persona** - 3 role(s), 1 intern, latest 2026-10-14 - _Research Scientist_
 - **Rigetti** - 3 role(s), latest 2026-10-15 - _Deployment Infrastructure Engineer_
+- **Uare.ai** - 3 role(s), latest 2026-10-20 - _Forward Deployed Engineer (U.S. Government / IL5)_
+- **Watney** - 3 role(s), latest 2026-10-17 - _Staff Software Engineer - Infrastructure_
 - **Alchemy** - 2 role(s), latest 2026-10-13 - _Senior Software Engineer, Developer Experience_
+- **Assort Health** - 2 role(s), 2 intern, latest 2026-10-16 - _Software Engineer Intern_
 - **Binti** - 2 role(s), latest 2026-10-06 - _Senior/Staff DevOps Engineer _
+- **BitGo** - 2 role(s), latest 2026-10-09 - _ Senior Data Engineer_
 - **Bracket Bot** - 2 role(s), latest 2026-09-28 - _Machine Learning Research Engineer_
-- **Campfire** - 2 role(s), latest 2026-09-30 - _Data Engineer_
-- **Collinear Ai** - 2 role(s), 2 intern, latest 2026-09-21 - _MTS - Research Scientist Internship _
 - **Gallup** - 2 role(s), 2 intern, latest 2026-10-13 - _Data Engineer Intern_
+- **Gamma** - 2 role(s), latest 2026-10-15 - _Software Engineer, Frontend_
 - **Ghost** - 2 role(s), latest 2026-10-15 - _Member of Technical Staff - Post-Training_
 - **Hex Technologies** - 2 role(s), 2 intern, latest 2026-10-12 - _AI Engineer Intern_
-- **Inferact** - 2 role(s), latest 2026-10-02 - _Member of Technical Staff, Production Site Reliability Engineer_
+- **Humble Robotics** - 2 role(s), 2 intern, latest 2026-10-20 - _Embedded Software Engineer Intern_
 - **iRhythm Technologies** - 2 role(s), 2 intern, latest 2026-09-28 - _Embedded SDET Co-op_
-- **Plasmidsaurus** - 2 role(s), latest 2026-10-10 - _Lab Automation Software Engineer_
+- **Mastercard** - 2 role(s), 2 intern, latest 2026-10-16 - _Data Engineer Intern_
+- **Persona** - 2 role(s), latest 2026-10-14 - _Research Scientist_
+- **Powerline** - 2 role(s), latest 2026-10-19 - _AI Engineer_
 - **Pure Storage** - 2 role(s), 2 intern, latest 2026-10-06 - _Software Engineer Intern_
 - **Quantifind** - 2 role(s), latest 2026-09-30 - _Associate Data Scientist_
-- **Roboflow** - 2 role(s), latest 2026-09-21 - _Research Scientist_
-- **Stellar** - 2 role(s), latest 2026-09-18 - _Staff Software Engineer, C++/Rust_
 - **Strada** - 2 role(s), 2 intern, latest 2026-10-07 - _Software Engineer Intern_
 - **Unity** - 2 role(s), 2 intern, latest 2026-10-13 - _Machine Learning Engineer Intern_
-- **Varick Agents** - 2 role(s), latest 2026-09-28 - _Senior Forward Deployed Engineer_
 - **Workos** - 2 role(s), latest 2026-10-06 - _Data Engineer_
-- **Abundant** - 1 role(s), latest 2026-09-16 - _Member of Technical Staff, Alignment_
+- **Zyphra** - 2 role(s), latest 2026-10-15 - _Machine Learning Systems Administrator / DevOps Engineer: Training Clusters & Inference Cl_
+- **0X** - 1 role(s), latest 2026-10-16 - _Senior Software Engineer, API Products_
 - **Agentmail** - 1 role(s), latest 2026-10-12 - _Developer Success Engineer_
 - **Ambiencehealthcare** - 1 role(s), latest 2026-09-23 - _Senior Software Engineer, Product_
 - **AppLovin** - 1 role(s), latest 2026-09-24 - _ML Data Infrastructure Engineer_
 - **Arcadeai** - 1 role(s), latest 2026-10-05 - _Founding Machine Learning Engineer_
 - **Astrocade** - 1 role(s), latest 2026-09-24 - _ML Engineer_
 - **Autoscience** - 1 role(s), latest 2026-10-12 - _Forward Deployed Engineer_
+- **Aviatrix** - 1 role(s), latest 2026-09-23 - _Staff Cloud Network Engineer_
 - **Azul Systems** - 1 role(s), 1 intern, latest 2026-10-13 - _IT Intern – AI and Operations_
 - **Bridge Neurotech** - 1 role(s), 1 intern, latest 2026-10-12 - _Machine Learning Software Engineer Intern_
+- **Campfire** - 1 role(s), latest 2026-09-30 - _Forward Deployed Engineer_
 - **Cardless** - 1 role(s), latest 2026-09-24 - _Backend Software Engineer (Senior/Staff)_
-- **Causal** - 1 role(s), latest 2026-10-01 - _Member of Technical Staff — DevOps_
+- **Casca** - 1 role(s), latest 2026-10-20 - _Forward Deployed Engineer_
+- **Causal** - 1 role(s), latest 2026-10-01 - _Member of Technical Staff — Cloud Infrastructure_
 - **Center for AI Safety (CAIS)** - 1 role(s), 1 intern, latest 2026-10-05 - _Research Engineer Intern_
-- **Ceribell, Inc** - 1 role(s), latest 2026-09-16 - _Principal Clinical Research Scientist (Hybrid)_
 - **Cisco ThousandEyes** - 1 role(s), latest 2026-10-01 - _Cisco ThousandEyes_
-- **Clockwork Systems** - 1 role(s), 1 intern, latest 2026-09-16 - _Software Engineer Intern_
 - **Column ( https://column.com )** - 1 role(s), latest 2026-10-01 - _Column ( https://column.com )_
+- **Ddn** - 1 role(s), latest 2026-10-01 - _Senior Software Engineering Manager – KV Cache Platform_
 - **Dedalus Labs** - 1 role(s), latest 2026-09-29 - _Platform Engineer_
+- **Elicit** - 1 role(s), latest 2026-10-17 - _Senior Software Engineer, Data and Integrations_
 - **Eloquentai** - 1 role(s), latest 2026-09-30 - _Software Engineer, Front-End, Europe_
-- **Emergent Labs** - 1 role(s), 1 intern, latest 2026-09-16 - _Software Engineer Intern_
 - **etc. (Exploration Technology Corp.)** - 1 role(s), latest 2026-10-01 - _etc. (Exploration Technology Corp.)_
-- **Fable** - 1 role(s), 1 intern, latest 2026-09-18 - _Software Engineer Intern_
+- **Eventualcomputing** - 1 role(s), latest 2026-09-24 - _Member of Technical Staff, Research Lead_
 - **Fazeshift** - 1 role(s), latest 2026-10-01 - _Fazeshift_
 - **Fig** - 1 role(s), latest 2026-10-02 - _Fig_
 - **Firecrawl** - 1 role(s), latest 2026-10-05 - _AI Enablement Lead_
 - **Flowengineering** - 1 role(s), latest 2026-10-09 - _Staff Software Engineer - Security_
 - **Friendliai** - 1 role(s), latest 2026-10-07 - _Forward Deployed Engineer - AI Inference_
-- **Genbio** - 1 role(s), 1 intern, latest 2026-10-08 - _Research Scientist Intern, AI Molecular Design (Winter/Spring)_
 - **GenBio AI** - 1 role(s), 1 intern, latest 2026-10-08 - _Research Scientist Intern - AI Molecular Design_
 - **Glacier** - 1 role(s), latest 2026-10-01 - _Director of Computer Vision_
 - **Google** - 1 role(s), 1 intern, latest 2026-10-12 - _Forward Deployed Engineer Intern_
-- **HackerRank Careers** - 1 role(s), latest 2026-09-22 - _Forward Deployed Engineer_
 - **Hamilton Ai** - 1 role(s), latest 2026-10-07 - _Senior Fullstack Engineer_
 - **Hedge (YC)** - 1 role(s), latest 2026-10-01 - _Hedge (YC)_
 - **HIFI Labs ( https://hifilabs.co )** - 1 role(s), latest 2026-10-02 - _HIFI Labs ( https://hifilabs.co )_
 - **Hippo Insurance** - 1 role(s), latest 2026-09-30 - _Insurance Data Scientist_
-- **HP IQ** - 1 role(s), latest 2026-09-23 - _Senior Platform Engineer _
-- **Hubble Network** - 1 role(s), latest 2026-09-22 - _Data Platform Engineer_
+- **Hover** - 1 role(s), latest 2026-10-02 - _Hover_
 - **Human Computer Lab** - 1 role(s), latest 2026-10-08 - _Research Engineer_
-- **Invisible Technologies** - 1 role(s), latest 2026-09-22 - _Research Engineer_
+- **IDEO** - 1 role(s), latest 2026-09-29 - _Senior Software Design Lead_
+- **Jordan Park Group** - 1 role(s), latest 2026-10-20 - _Associate - Full Stack Software Engineer_
 - **ko-br** - 1 role(s), latest 2026-10-01 - _ko-br_
 - **Llamaindex** - 1 role(s), latest 2026-10-08 - _Technical Lead Manager - Platform Engineering_
+- **Mach9** - 1 role(s), latest 2026-10-21 - _Software Engineer - 3D Graphics_
 - **Macroscope** - 1 role(s), latest 2026-10-06 - _Senior Infrastructure Engineer_
-- **Medeloop** - 1 role(s), latest 2026-10-05 - _Forward Deployed Engineer_
+- **Materialsecurity** - 1 role(s), latest 2026-10-16 - _Senior Site Reliability Engineer_
 - **Medraai** - 1 role(s), latest 2026-10-01 - _Research Engineer, Post-training_
-- **Meter** - 1 role(s), latest 2026-09-21 - _Firmware Engineer, Data Centers_
 - **Mindrobotics** - 1 role(s), latest 2026-09-25 - _Software Engineer, Data Platform_
 - **Network Bio** - 1 role(s), latest 2026-10-06 - _AI Scientist_
-- **New Lantern** - 1 role(s), latest 2026-10-02 - _New Lantern_
+- **Nexxa** - 1 role(s), latest 2026-10-19 - _Senior Software Development Engineer in Test (SDET), QA - AI Systems_
 - **Noctrix Health** - 1 role(s), latest 2026-10-14 - _Senior Clinical Research Scientist_
+- **Nubank** - 1 role(s), 1 intern, latest 2026-10-19 - _AI Core PhD Research Intern_
 - **Onecrew** - 1 role(s), latest 2026-09-25 - _Senior Software Engineer (Fullstack)_
 - **Opaxa** - 1 role(s), latest 2026-10-05 - _Opaxa_
 - **ParadeDB (YC S23, https://paradedb.com )** - 1 role(s), latest 2026-10-06 - _ParadeDB (YC S23, https://paradedb.com )_
 - **Pathstone** - 1 role(s), latest 2026-10-14 - _Azure Cloud Engineer_
-- **Personalis, Inc** - 1 role(s), latest 2026-10-08 - _Sr. Bioinformatics Scientist - Collaborations_
 - **Phinitylabs** - 1 role(s), latest 2026-10-08 - _Research Engineer - Hardware, Data_
+- **Physical Reasoning** - 1 role(s), 1 intern, latest 2026-10-17 - _Software Engineering Intern_
 - **Pilgrim** - 1 role(s), latest 2026-09-23 - _Bioinformatics Engineer_
+- **Plasmidsaurus** - 1 role(s), latest 2026-10-10 - _Senior Platform Engineer_
 - **Probablygenetic** - 1 role(s), latest 2026-10-14 - _Senior Data Scientist_
 - **Profluent** - 1 role(s), 1 intern, latest 2026-10-02 - _Software Engineer Intern_
 - **QUOBYTE** - 1 role(s), latest 2026-10-01 - _QUOBYTE_
@@ -4943,29 +4869,33 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Rivet Industries** - 1 role(s), 1 intern, latest 2026-10-06 - _Software Engineer Intern_
 - **Role: UX/UI Designer (BAY AREA, CA - HYBRID) 1099 CONTRACT A** - 1 role(s), latest 2026-10-03 - _Role: UX/UI Designer (BAY AREA, CA - HYBRID) 1099 CONTRACT APPLY: https://vuetech.sh/caree_
 - **RRS Group** - 1 role(s), 1 intern, latest 2026-09-25 - _Associate Software Engineer Intern - Sophomore Only_
-- **Rubrik** - 1 role(s), 1 intern, latest 2026-09-18 - _Software Engineering Intern_
 - **Salespatriot** - 1 role(s), latest 2026-10-10 - _Lead Forward Deployed Engineer_
 - **Sofarocean** - 1 role(s), latest 2026-10-06 - _Senior Software Engineer — Maritime Optimization_
 - **Superpower** - 1 role(s), latest 2026-09-25 - _Mobile Engineer (iOS)_
 - **Superset (YC P26)** - 1 role(s), latest 2026-10-07 - _Superset (YC P26)_
-- **Swift Solar** - 1 role(s), latest 2026-10-09 - _Staff/Senior Software Engineer _
-- **Sydecar** - 1 role(s), latest 2026-09-17 - _Senior Platform Engineer_
 - **Tbc** - 1 role(s), latest 2026-10-02 - _Staff AI Researcher_
 - **TELEKIN** - 1 role(s), latest 2026-10-02 - _TELEKIN_
 - **Tenki Cloud by Luxor Tech** - 1 role(s), latest 2026-10-05 - _Tenki Cloud by Luxor Tech_
 - **Toolhouse AI** - 1 role(s), latest 2026-10-01 - _Toolhouse AI_
+- **Typeface** - 1 role(s), latest 2026-10-19 - _Staff Cloud Security Engineer _
 - **Typify.dev ( https://typify.dev )** - 1 role(s), latest 2026-10-12 - _Typify.dev ( https://typify.dev )_
-- **Viam** - 1 role(s), latest 2026-09-18 - _Senior Developer Advocate (San Francisco, CA)_
+- **Unify** - 1 role(s), latest 2026-10-20 - _Applied AI Engineer_
+- **UnitedMasters | Translation** - 1 role(s), latest 2026-10-16 - _Staff Site Reliability Engineer_
+- **Varick Agents** - 1 role(s), latest 2026-09-28 - _Infrastructure Engineer_
 - **Vizcom** - 1 role(s), latest 2026-10-07 - _Data Engineer, Machine Learning_
 - **VLM Run ( https://vlm.run )** - 1 role(s), latest 2026-10-01 - _VLM Run ( https://vlm.run )_
 - **VOYGR (YC W26)** - 1 role(s), latest 2026-10-01 - _VOYGR (YC W26)_
+- **Wisdom Ai** - 1 role(s), latest 2026-10-21 - _Research Engineer/ Applied Scientist_
+- **Wispr Flow** - 1 role(s), latest 2026-10-16 - _Platform Engineer, Developer Experience_
+- **Zenos** - 1 role(s), latest 2026-10-19 - _Software Engineer_
 
-### Seattle (18)
-- **F5** - 7 role(s), 5 intern, latest 2026-10-06 - _Software Development Engineer 1_
-- **Qumulo** - 5 role(s), 3 intern, latest 2026-10-08 - _Software Development Engineer (Seattle) - Internship 2027_
+### Seattle (23)
+- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
+- **F5** - 5 role(s), 4 intern, latest 2026-10-06 - _Software Development Engineer 2_
 - **DoorDash** - 4 role(s), 4 intern, latest 2026-10-08 - _Machine Learning Engineer Intern - Masters_
 - **Rippling** - 4 role(s), 4 intern, latest 2026-09-22 - _Software Engineer Intern - Backend Focused_
 - **Skyband Systems** - 4 role(s), 4 intern, latest 2026-10-07 - _Software Engineer Intern_
+- **Integrate** - 3 role(s), 3 intern, latest 2026-10-20 - _Software Engineer Intern_
 - **Lumaai** - 3 role(s), latest 2026-10-08 - _Research Scientist / Engineer – Training Infrastructure_
 - **Binti** - 2 role(s), latest 2026-10-06 - _Senior/Staff DevOps Engineer _
 - **Brinc** - 2 role(s), latest 2026-09-29 - _Fullstack Software Engineer, LiveOps_
@@ -4979,74 +4909,82 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Plutus** - 1 role(s), latest 2026-10-01 - _Plutus_
 - **Rakuten International** - 1 role(s), 1 intern, latest 2026-10-14 - _AI Engineer Intern_
 - **Tahoma AI** - 1 role(s), latest 2026-10-02 - _Tahoma AI_
+- **The Allen Institute for AI** - 1 role(s), 1 intern, latest 2026-10-19 - _Research Intern - AI for Science_
+- **Trase Systems** - 1 role(s), latest 2026-09-25 - _Staff DevOps Engineer, Platform Infrastructure_
+- **Wrapbook** - 1 role(s), latest 2026-10-15 - _Senior Software Engineer II, Agentic AI_
+- **Yoodli AI Roleplays** - 1 role(s), latest 2026-10-15 - _Principal Data Scientist_
 
-### New York City (85)
-- **Metropolitan Transportation Authority** - 5 role(s), 5 intern, latest 2026-10-13 - _Data Analyst Intern - Subway Resource & Admin Support - Emerging Talent_
-- **Rogo** - 5 role(s), latest 2026-09-29 - _Security Engineer, Cloud_
+### New York City (89)
 - **Sigma Computing** - 5 role(s), 5 intern, latest 2026-10-07 - _AI/ML PhD Intern (Summer 2027)_
-- **Assured Guaranty** - 4 role(s), 2 intern, latest 2026-09-21 - _Product Software Developer - Front-End_
 - **DoorDash** - 4 role(s), 4 intern, latest 2026-10-08 - _Machine Learning Engineer Intern - Masters_
+- **Healthpeak Properties** - 4 role(s), 4 intern, latest 2026-10-16 - _Forward Deployed Software Engineer Intern_
 - **Rippling** - 4 role(s), 4 intern, latest 2026-09-22 - _Software Engineer Intern - Backend Focused_
 - **IMC Trading** - 3 role(s), 3 intern, latest 2026-10-08 - _Hardware Machine Learning PhD Research Intern_
 - **Lumaai** - 3 role(s), latest 2026-10-08 - _Research Scientist / Engineer – Training Infrastructure_
 - **Adaptivesecurity** - 2 role(s), latest 2026-10-13 - _Software Engineer, Product & Platform_
 - **Alchemy** - 2 role(s), latest 2026-10-13 - _Senior Software Engineer, Developer Experience_
+- **Ardian** - 2 role(s), 2 intern, latest 2026-10-15 - _Data Scientist Intern_
 - **Argon Ai** - 2 role(s), latest 2026-09-28 - _Senior / Staff Backend Engineer, Platform & Search_
+- **BitGo** - 2 role(s), latest 2026-10-09 - _ Senior Data Engineer_
 - **Boston Consulting Group** - 2 role(s), 2 intern, latest 2026-10-13 - _Forward Deployed AI Engineer Intern_
-- **Campfire** - 2 role(s), latest 2026-09-30 - _Data Engineer_
+- **Carta** - 2 role(s), latest 2026-10-16 - _Senior Software Engineer II, Investors_
 - **Courier Health** - 2 role(s), 2 intern, latest 2026-10-06 - _Software Engineering Intern (Summer 2027)_
-- **Gemini** - 2 role(s), 2 intern, latest 2026-09-18 - _Software Engineer Intern_
+- **Crosby** - 2 role(s), latest 2026-10-15 - _Member of Technical Staff, Infrastructure_
 - **Headstart** - 2 role(s), latest 2026-09-29 - _Senior Engineering Manager, Applied AI_
 - **IEX** - 2 role(s), 2 intern, latest 2026-10-06 - _Software Engineer Intern_
 - **Jain Global** - 2 role(s), 2 intern, latest 2026-10-13 - _Data Engineer Intern_
+- **Leap** - 2 role(s), latest 2026-10-16 - _Head of Data Science & Analytics_
 - **LSEG** - 2 role(s), 2 intern, latest 2026-10-14 - _Software Engineer Intern_
+- **Melotech** - 2 role(s), latest 2026-10-15 - _Full-Stack Developer, Music & Audio_
+- **MEMX** - 2 role(s), 2 intern, latest 2026-10-12 - _Data Engineer Intern_
 - **New York Mets** - 2 role(s), 2 intern, latest 2026-10-02 - _Data Science Intern_
 - **Pangram Labs** - 2 role(s), 2 intern, latest 2026-10-04 - _AI Research Intern_
 - **Perchwell** - 2 role(s), 2 intern, latest 2026-09-29 - _Software Engineer Intern_
 - **Plot Technologies** - 2 role(s), 2 intern, latest 2026-09-29 - _Applied AI Co-op_
 - **Scan Com** - 2 role(s), latest 2026-10-08 - _Senior Software Engineer, Fulfillment_
-- **Stellar** - 2 role(s), latest 2026-09-18 - _Staff Software Engineer, C++/Rust_
+- **Solstice** - 2 role(s), latest 2026-10-20 - _Member of Technical Staff (Fullstack AI)_
+- **Wealth Com** - 2 role(s), latest 2026-10-19 - _Sr Data Engineer_
 - **Aquatic Capital Management** - 1 role(s), latest 2026-10-14 - _Software Engineer, Core Data_
 - **Bastion** - 1 role(s), latest 2026-10-07 - _Senior Software Engineer_
 - **Batoncorporation** - 1 role(s), latest 2026-10-06 - _Machine Learning Engineer ($400k - $600k salary)_
 - **Bettermoney** - 1 role(s), latest 2026-10-06 - _Sr Backend Engineer_
-- **Blackstone** - 1 role(s), latest 2026-09-22 - _Data  Engineer, VP - Systems and Data Engineering_
 - **Bonfireanalytics** - 1 role(s), latest 2026-09-23 - _Senior Data Scientist_
 - **BREAKFAST Studio (kinetic art)** - 1 role(s), latest 2026-10-07 - _BREAKFAST Studio (kinetic art)_
 - **Brellium** - 1 role(s), latest 2026-09-23 - _Senior Platform Engineer_
-- **Cedar** - 1 role(s), latest 2026-10-07 - _Sr. Software Engineer (Data & Integrations Engineering) _
+- **Campfire** - 1 role(s), latest 2026-09-30 - _Forward Deployed Engineer_
 - **Credal** - 1 role(s), latest 2026-10-05 - _Software Engineer_
-- **CTC Lateral - Website & LinkedIn** - 1 role(s), latest 2026-09-17 - _Quant Developer - Research Engineering_
 - **CVector** - 1 role(s), latest 2026-10-02 - _CVector_
 - **Dandy** - 1 role(s), 1 intern, latest 2026-09-30 - _Software Engineering Intern_
+- **Digital Asset** - 1 role(s), latest 2026-10-16 - _Director, Data Architecture (AI Enablement)_
 - **DigitalBridge** - 1 role(s), latest 2026-10-01 - _Principal, Staff Site Reliability_
 - **Duet** - 1 role(s), latest 2026-10-07 - _Senior Full-Stack Engineer_
-- **Enigma** - 1 role(s), latest 2026-09-18 - _Staff/Senior Data Scientist, Entity Resolution Team_
+- **DV Trading** - 1 role(s), latest 2026-10-15 - _Quantitative Software Engineer (DV Commodities)_
+- **Engflow** - 1 role(s), latest 2026-10-16 - _Site Reliability Engineer_
 - **Epiq Systems** - 1 role(s), 1 intern, latest 2026-09-25 - _Software Engineer Intern_
 - **Estee Lauder Companies** - 1 role(s), latest 2026-10-02 - _Estee Lauder Companies_
-- **Fairlife** - 1 role(s), latest 2026-09-16 - _Operations Data Analyst _
-- **Fomo Labs** - 1 role(s), latest 2026-09-16 - _Staff Frontend Engineer_
-- **Fubo** - 1 role(s), latest 2026-10-13 - _Engineering Manager, Backend _
+- **FOX** - 1 role(s), 1 intern, latest 2026-09-25 - _Internship Program - Data Analytics_
+- **Gamechanger** - 1 role(s), latest 2026-10-02 - _Staff Software Engineer, Ads_
 - **Goodie Ai** - 1 role(s), latest 2026-10-02 - _Senior Software Engineer_
 - **Google** - 1 role(s), 1 intern, latest 2026-10-12 - _Forward Deployed Engineer Intern_
 - **Harmonic Ai** - 1 role(s), latest 2026-10-13 - _Senior Software Engineer - Backend _
-- **Hauler Hero** - 1 role(s), latest 2026-09-18 - _Senior Backend Engineer, Payments_
-- **Headlands Tech Holdings** - 1 role(s), 1 intern, latest 2026-09-21 - _Deep Learning Research Intern_
 - **Hebbia Ai** - 1 role(s), latest 2026-10-05 - _Frontend Engineer, Agents_
+- **Hover** - 1 role(s), latest 2026-10-02 - _Hover_
 - **HPS Investment Partners** - 1 role(s), 1 intern, latest 2026-10-06 - _Technology Intern - IT Data & Analytics_
-- **Invisible Technologies** - 1 role(s), latest 2026-09-22 - _Research Engineer_
-- **Kalepa** - 1 role(s), latest 2026-09-24 - _Forward Deployed Engineer - Kalepa for IT_
 - **Kraken Tech** - 1 role(s), latest 2026-10-03 - _Kraken Tech_
+- **Latent%20Defense** - 1 role(s), latest 2026-10-16 - _Staff Software Engineer_
 - **Madhive** - 1 role(s), latest 2026-10-01 - _Data Analyst Lead_
-- **Manifest Os** - 1 role(s), latest 2026-09-21 - _Staff Data Engineer_
 - **Materialize** - 1 role(s), latest 2026-09-30 - _Forward Deployed Engineer_
-- **Medeloop** - 1 role(s), latest 2026-10-05 - _Forward Deployed Engineer_
 - **Midpage** - 1 role(s), latest 2026-09-25 - _Software Engineer_
+- **Neko Health** - 1 role(s), latest 2026-10-15 - _Lead Software Engineer - Medical OS_
 - **Novig** - 1 role(s), latest 2026-10-08 - _Senior Backend Engineer, Core Trading Systems_
 - **Numeric** - 1 role(s), latest 2026-10-07 - _Software Engineer, Product_
+- **PagerDuty** - 1 role(s), latest 2026-10-16 - _Forward Deployed Engineer (SDEV)_
 - **Pathstone** - 1 role(s), latest 2026-10-14 - _Azure Cloud Engineer_
 - **Paxoslabs** - 1 role(s), latest 2026-09-25 - _Senior Backend Engineer_
+- **PDT Partners** - 1 role(s), 1 intern, latest 2026-10-01 - _PDT Partners_
 - **Peec** - 1 role(s), latest 2026-09-22 - _AI Search Manager_
+- **Physical Reasoning** - 1 role(s), 1 intern, latest 2026-10-17 - _Software Engineering Intern_
+- **Piramidal, Inc.** - 1 role(s), latest 2026-10-13 - _Senior Backend Engineer_
 - **Polar** - 1 role(s), latest 2026-10-08 - _Platform Engineering_
 - **Pretium** - 1 role(s), 1 intern, latest 2026-10-06 - _AI, Data & Innovation Intern_
 - **Pursuit** - 1 role(s), latest 2026-09-28 - _AI Learning Experience Lead_
@@ -5054,22 +4992,21 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Redesign%20Health** - 1 role(s), latest 2026-10-06 - _Principal Engineer, AI and Product Engineering_
 - **ResortPass** - 1 role(s), latest 2026-09-23 - _Staff Software Engineer, Backend Booking Platform & APIs_
 - **RINSE** - 1 role(s), latest 2026-10-01 - _RINSE_
+- **Rogo** - 1 role(s), latest 2026-09-29 - _Security Engineer, Cloud_
 - **Root Access** - 1 role(s), latest 2026-10-12 - _Machine Learning Engineer (Physics-based)_
 - **Sheer Health ( https://www.sheerhealth.com )** - 1 role(s), latest 2026-10-01 - _Sheer Health ( https://www.sheerhealth.com )_
 - **Sundream Studio** - 1 role(s), latest 2026-10-02 - _Sundream Studio_
-- **The Farmer's Dog** - 1 role(s), latest 2026-10-14 - _Data Engineer 2_
-- **Tower Research Capital** - 1 role(s), 1 intern, latest 2026-09-17 - _Software Engineer Intern - Summer 2027_
 - **Trunk%20Tools** - 1 role(s), latest 2026-09-24 - _Forward Deployed Engineer_
+- **Two Sigma** - 1 role(s), 1 intern, latest 2026-10-18 - _Software Engineering Intern_
+- **Unify** - 1 role(s), latest 2026-10-20 - _Applied AI Engineer_
+- **Varick Agents** - 1 role(s), latest 2026-09-28 - _Infrastructure Engineer_
 - **Versemedical** - 1 role(s), latest 2026-10-07 - _Data Analyst_
-- **Viking Global** - 1 role(s), 1 intern, latest 2026-09-21 - _Data Science Intern_
 - **Walleye Capital** - 1 role(s), 1 intern, latest 2026-10-02 - _Special Projects Developer Intern_
-- **Wilson Elser - Attorneys** - 1 role(s), latest 2026-09-18 - _Data Privacy and AI Governance Attorney_
 - **WithCoverage** - 1 role(s), latest 2026-09-28 - _Forward Deployed Engineer, Growth_
 - **Withpace** - 1 role(s), latest 2026-10-14 - _Member of GTM Staff, GTM AI Associate Manager_
 
-### Chicago (24)
+### Chicago (18)
 - **Barnes** - 7 role(s), latest 2026-10-12 - _Data Privacy and AI Associate_
-- **Geneva Trading** - 4 role(s), 4 intern, latest 2026-09-22 - _C++ Developer (Intern) _
 - **Life Fitness** - 4 role(s), 4 intern, latest 2026-10-12 - _Android Software Engineer Intern_
 - **The%20Job%20Sauce** - 4 role(s), latest 2026-10-09 - _Software Engineer - Alt_
 - **William Blair** - 4 role(s), 4 intern, latest 2026-09-28 - _Software Engineering Intern - Wit_
@@ -5082,93 +5019,94 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Enova** - 2 role(s), 2 intern, latest 2026-09-29 - _Software Engineer Intern_
 - **FHLBank Chicago** - 2 role(s), 2 intern, latest 2026-10-05 - _AI Intern_
 - **GCM Grosvenor** - 2 role(s), 2 intern, latest 2026-10-09 - _Software Engineer Intern_
-- **OCC** - 2 role(s), 2 intern, latest 2026-09-17 - _AI Research & Engineering Intern_
 - **Primient** - 2 role(s), 2 intern, latest 2026-10-04 - _Digital Data & Analytics Intern_
 - **S&C Electric Company** - 2 role(s), 2 intern, latest 2026-10-07 - _Software Engineer Co-op_
 - **UL Solutions** - 2 role(s), 2 intern, latest 2026-09-28 - _Data Science Intern_
 - **Charles River Associates** - 1 role(s), latest 2026-10-07 - _Senior Platform Engineer (IT Services)_
-- **CTC Lateral - Website & LinkedIn** - 1 role(s), latest 2026-09-17 - _Quant Developer - Research Engineering_
-- **Headlands Tech Holdings** - 1 role(s), 1 intern, latest 2026-09-21 - _Deep Learning Research Intern_
-- **Optiver** - 1 role(s), 1 intern, latest 2026-09-22 - _Software Engineer Co-op_
 - **Rxvantage** - 1 role(s), latest 2026-10-09 - _Business Intelligence Analyst_
-- **The Hartford** - 1 role(s), 1 intern, latest 2026-09-17 - _Data Science Intern - Summer 2027_
 
-### Texas (38)
+### Texas (39)
+- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
+- **Electronic Arts** - 10 role(s), 10 intern, latest 2026-10-19 - _Software Engineer Intern_
 - **Barnes** - 7 role(s), latest 2026-10-12 - _Data Privacy and AI Associate_
-- **Focused** - 4 role(s), latest 2026-09-23 - _Machine Learning Engineer (f/m/d)_
+- **Ryan** - 6 role(s), 6 intern, latest 2026-10-16 - _Software Development Intern_
+- **Verizon Communications** - 6 role(s), 6 intern, latest 2026-10-20 - _Data Scientist Intern - Fiber Engineering & Operations_
 - **Itron** - 4 role(s), 4 intern, latest 2026-09-29 - _Data Science Intern - Distributed Intelligence_
 - **Tenstorrent University Jobs** - 4 role(s), 4 intern, latest 2026-10-14 - _AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA)_
-- **Lennox International** - 3 role(s), 3 intern, latest 2026-09-17 - _AI & Analytics Intern_
 - **Southwest Airlines** - 3 role(s), 3 intern, latest 2026-10-01 - _Customer Experience and Analytics Data Science Intern_
-- **Upbound Group** - 3 role(s), 3 intern, latest 2026-09-21 - _Software Engineer Intern_
-- **USAA** - 3 role(s), 2 intern, latest 2026-09-22 - _AI/ML Engineer Intern_
-- **Cigna Group** - 2 role(s), 2 intern, latest 2026-09-29 - _Data Scientist Intern_
-- **GuideStone** - 2 role(s), 2 intern, latest 2026-09-22 - _Software Developer Intern - Software Development_
-- **HNTB** - 2 role(s), 2 intern, latest 2026-10-02 - _AI Business Process Developer Intern_
+- **Hypori** - 2 role(s), latest 2026-09-25 - _Senior Software Engineer – Frontend-Focused Full-Stack _
 - **McKesson** - 2 role(s), 2 intern, latest 2026-10-07 - _Software Engineer Intern_
 - **Rugged Robotics** - 2 role(s), 2 intern, latest 2026-10-08 - _Robotic Software Intern/Co-op (Spring or Summer 2027)_
+- **Toyota** - 2 role(s), 2 intern, latest 2026-10-21 - _Data Science Intern_
 - **Whataburger** - 2 role(s), 2 intern, latest 2026-10-14 - _Data Scientist Intern_
 - **9 Mothers** - 1 role(s), latest 2026-09-29 - _Robotics Software Engineer_
-- **American Heart Association** - 1 role(s), 1 intern, latest 2026-09-21 - _Data Science Intern - Machine Learning & AI_
 - **applyapply** - 1 role(s), latest 2026-10-01 - _applyapply_
+- **Aviatrix** - 1 role(s), latest 2026-09-23 - _Staff Cloud Network Engineer_
 - **Barrios** - 1 role(s), 1 intern, latest 2026-09-25 - _Data and Computer Engineering/Computer Science Intern_
 - **Barry-Wehmiller** - 1 role(s), 1 intern, latest 2026-10-09 - _Software Engineer Intern_
-- **Brunswick Group** - 1 role(s), latest 2026-09-21 - _AI Engineer_
 - **Charles River Associates** - 1 role(s), latest 2026-10-07 - _Senior Platform Engineer (IT Services)_
+- **Cigna Group** - 1 role(s), 1 intern, latest 2026-09-29 - _AI/ML Engineer Intern_
 - **Company: esumry.com Location: West Austin TX ONSITE (mostly)** - 1 role(s), latest 2026-10-12 - _Company: esumry.com Location: West Austin TX ONSITE (mostly)_
-- **Conifer Health Solutions** - 1 role(s), 1 intern, latest 2026-09-21 - _BI Developer Intern_
+- **Engflow** - 1 role(s), latest 2026-10-16 - _Site Reliability Engineer_
 - **Hippo Insurance** - 1 role(s), latest 2026-09-30 - _Insurance Data Scientist_
 - **HMH** - 1 role(s), 1 intern, latest 2026-10-01 - _AI & Automation Development Intern_
 - **Innovative Signal Analysis** - 1 role(s), latest 2026-09-30 - _FPGA Firmware Engineer_
 - **JustPark** - 1 role(s), latest 2026-10-01 - _JustPark_
+- **LPL Financial Holdings** - 1 role(s), 1 intern, latest 2026-10-18 - _Platform Engineer Intern_
 - **MeritFirst** - 1 role(s), latest 2026-10-01 - _MeritFirst_
-- **MetOx International** - 1 role(s), 1 intern, latest 2026-09-18 - _Data Science Intern - Spring 2027_
 - **Octane** - 1 role(s), latest 2026-10-01 - _Octane_
 - **Onapsis** - 1 role(s), latest 2026-10-08 - _Site Reliability Engineer II_
+- **Ontic** - 1 role(s), latest 2026-09-23 - _Staff DevOps Engineer_
 - **Rxvantage** - 1 role(s), latest 2026-10-09 - _Business Intelligence Analyst_
 - **Tahoma AI** - 1 role(s), latest 2026-10-02 - _Tahoma AI_
 - **The US Oncology Network** - 1 role(s), 1 intern, latest 2026-09-24 - _Data Analyst Intern_
 - **TPG Careers Page ** - 1 role(s), latest 2026-10-06 - _Analytics Engineer, Associate _
 - **UJET** - 1 role(s), latest 2026-09-23 - _Data Engineer _
+- **University of Texas at Austin** - 1 role(s), 1 intern, latest 2026-10-16 - _Research Assistant: Remote Sensing Intern - UAV/Satellite Image Processing - Computer Scie_
 - **Zekelman Industries** - 1 role(s), 1 intern, latest 2026-09-23 - _Business Intelligence Intern - Program Development_
 - **Zello** - 1 role(s), latest 2026-09-29 - _Security Engineer- Application & Cloud_
 
-### Boston (18)
+### Boston (20)
+- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
+- **Eclipse Automation** - 4 role(s), 4 intern, latest 2026-10-20 - _Software Developer Co-op_
+- **MFS** - 4 role(s), 4 intern, latest 2026-10-01 - _Junior Software Engineer Co-op_
 - **Tenstorrent University Jobs** - 4 role(s), 4 intern, latest 2026-10-14 - _AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA)_
 - **Liberty Mutual** - 3 role(s), 3 intern, latest 2026-10-06 - _Data Science Co-op_
-- **Wave Life Sciences USA** - 3 role(s), 3 intern, latest 2026-09-18 - _Microsoft Copilot AI Co-op_
-- **Bevi** - 2 role(s), latest 2026-10-14 - _Director, Electrical & Firmware Engineering_
+- **AgZen** - 2 role(s), 2 intern, latest 2026-10-16 - _Software Engineer Co-op_
 - **Boston Consulting Group** - 2 role(s), 2 intern, latest 2026-10-13 - _Forward Deployed AI Engineer Intern_
+- **Bracebridge Capital** - 2 role(s), 2 intern, latest 2026-10-19 - _Software Engineer: Business Intelligence Co-op_
 - **Ekarobotics** - 2 role(s), latest 2026-10-13 - _Forward Deployed Robotics Engineer - Software_
 - **Found Energy** - 2 role(s), 2 intern, latest 2026-10-05 - _Data Engineer Co-op_
-- **Options It** - 2 role(s), latest 2026-09-22 - _C++ Software Developer_
-- **Wellington Management** - 2 role(s), 2 intern, latest 2026-09-17 - _Business Intelligence Co-op_
-- **Celea Therapeutics** - 1 role(s), latest 2026-10-07 - _IT Systems Manager, AI Administration_
+- **Bevi** - 1 role(s), latest 2026-10-14 - _Director, Electrical & Firmware Engineering_
 - **Charles River Associates** - 1 role(s), latest 2026-10-07 - _Senior Platform Engineer (IT Services)_
+- **Codametrix** - 1 role(s), latest 2026-10-19 - _Medical Coding Analyst II/III (Specialty - Subject Matter Expert)_
+- **CommonAI C.I.C.** - 1 role(s), 1 intern, latest 2026-10-20 - _Software Engineer Intern_
 - **Constant Contact** - 1 role(s), latest 2026-10-05 - _Software Engineering Development Program - Hybrid from Waltham, MA_
-- **Flagship Pioneering Co-Op Program** - 1 role(s), 1 intern, latest 2026-09-16 - _ProFound Therapeutics: Computational Biology Co-Op_
+- **Fidelity Investments** - 1 role(s), 1 intern, latest 2026-10-21 - _Machine Learning Co-op_
 - **Flok Health** - 1 role(s), latest 2026-10-02 - _Flok Health_
-- **Nanopath** - 1 role(s), 1 intern, latest 2026-09-16 - _Software Development Co-op_
-- **PhaseV** - 1 role(s), latest 2026-09-24 - _Senior Data Scientist_
+- **Redgate** - 1 role(s), 1 intern, latest 2026-10-20 - _Software Engineer Intern_
 - **Riverlane** - 1 role(s), 1 intern, latest 2026-10-09 - _Software Engineering Intern_
 - **Wolf & Company** - 1 role(s), 1 intern, latest 2026-10-14 - _AI & Automation Intern_
 
-### Los Angeles (18)
-- **Hermeus** - 6 role(s), 2 intern, latest 2026-10-09 - _Flight Software Engineer – Command & Control_
-- **Altruist** - 5 role(s), latest 2026-10-08 - _Senior Back End Engineer, Data_
+### Los Angeles (21)
+- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
+- **Inversion Space** - 6 role(s), 6 intern, latest 2026-10-19 - _Avionics Embedded Software Engineer Intern_
+- **Hermeus** - 5 role(s), 2 intern, latest 2026-10-09 - _Flight Software Engineer – Command & Control_
+- **Anysignal** - 4 role(s), latest 2026-10-16 - _Embedded Software Engineer, Ground Systems_
+- **Healthpeak Properties** - 4 role(s), 4 intern, latest 2026-10-16 - _Forward Deployed Software Engineer Intern_
+- **Altruist** - 3 role(s), latest 2026-10-08 - _Senior Back End Engineer, Data_
 - **AMCA** - 2 role(s), 2 intern, latest 2026-09-30 - _Software Engineer Intern_
-- **Red6** - 2 role(s), latest 2026-09-25 - _Manufacturing Test Software Engineer _
 - **Reflect Orbital** - 2 role(s), 2 intern, latest 2026-09-24 - _Ground Software Engineering Intern_
 - ** TubeScience** - 1 role(s), latest 2026-10-05 - _(Senior) Analytics Engineer_
+- **Angel City** - 1 role(s), 1 intern, latest 2026-10-16 - _Data Analytics Intern_
 - **Cimgroup** - 1 role(s), latest 2026-09-30 - _Senior Data Scientist_
-- **Enigma** - 1 role(s), latest 2026-09-18 - _Staff/Senior Data Scientist, Entity Resolution Team_
+- **Faraday Future** - 1 role(s), latest 2026-10-17 - _SDK Platform Engineer_
 - **Freeform ( http://freeform.co )** - 1 role(s), latest 2026-10-07 - _Freeform ( http://freeform.co )_
-- **General Matter** - 1 role(s), latest 2026-10-05 - _Embedded Software Engineer, Motor Control & Real-Time Systems_
-- **Lightspark** - 1 role(s), latest 2026-09-18 - _Senior Software Engineer, Data & AI_
 - **Pilgrim** - 1 role(s), latest 2026-09-23 - _Bioinformatics Engineer_
+- **Red6** - 1 role(s), latest 2026-09-25 - _Staff Software Architect _
 - **Remilia** - 1 role(s), latest 2026-10-06 - _Backend Engineer_
+- **Salient Motion** - 1 role(s), latest 2026-10-20 - _Software Engineer_
 - **Sony Pictures Entertainment** - 1 role(s), 1 intern, latest 2026-10-14 - _Current Programming Intern, Sony Pictures Television_
-- **Thatgamecompany** - 1 role(s), latest 2026-09-23 - _Senior Engine Programmer_
 - **UJET** - 1 role(s), latest 2026-09-23 - _Data Engineer _
 - **United Talent Agency** - 1 role(s), latest 2026-10-08 - _Senior Software Development Engineer_
 - **Varda Space** - 1 role(s), 1 intern, latest 2026-10-01 - _Flight Software Intern_
@@ -5176,59 +5114,56 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 ### San Diego (4)
 - **Peraton** - 9 role(s), 9 intern, latest 2026-10-14 - _Software Engineering Co-op_
 - **Brain Co.** - 5 role(s), 4 intern, latest 2026-10-14 - _Machine Learning Engineer – Applied AI Co-op Intern_
-- **Nus** - 1 role(s), latest 2026-09-24 - _Part-time Faculty, B.S. Computer Science_
+- **SDSU Research Foundation** - 2 role(s), 2 intern, latest 2026-10-21 - _Computer Science Intern_
 - **Trulioo** - 1 role(s), latest 2026-10-06 - _Intermediate Software Engineer (Agentic AI Verification)_
 
-### Washington DC (6)
+### Washington DC (7)
 - **Black Canyon Consulting** - 10 role(s), latest 2026-10-14 - _Account Backend Engineer_
+- **ACT1 Federal** - 8 role(s), latest 2026-10-19 - _Air Mobility Division Scenario Developer_
 - **Barnes** - 7 role(s), latest 2026-10-12 - _Data Privacy and AI Associate_
 - **State Affairs** - 2 role(s), 2 intern, latest 2026-10-07 - _Software Engineer Intern_
 - **BCC** - 1 role(s), latest 2026-10-02 - _BCC_
 - **Bluestaq US External** - 1 role(s), latest 2026-10-07 - _Senior Staff Software Engineer_
 - **RINSE** - 1 role(s), latest 2026-10-01 - _RINSE_
 
-### Denver / Boulder (7)
+### Denver / Boulder (9)
 - **AtkinsRéalis** - 2 role(s), 2 intern, latest 2026-10-12 - _Software Developer Intern_
-- **Red6** - 2 role(s), latest 2026-09-25 - _Manufacturing Test Software Engineer _
-- **Ricoh** - 2 role(s), 2 intern, latest 2026-10-01 - _Software Development Intern_
+- **Creative Artists Agency** - 2 role(s), 2 intern, latest 2026-10-19 - _Data Analytics Intern_
 - **Viget** - 2 role(s), 2 intern, latest 2026-10-08 - _Software Developer Intern_
 - **Blissway** - 1 role(s), latest 2026-10-06 - _Software Engineer, Machine Learning Operations_
+- **Branchlab** - 1 role(s), latest 2026-10-21 - _Senior Data Scientist_
 - **Denver** - 1 role(s), 1 intern, latest 2026-10-09 - _Data Analytics College Intern - Analytics and Innovation_
 - **Quantinuum** - 1 role(s), 1 intern, latest 2026-10-01 - _Developer Intern_
+- **Red6** - 1 role(s), latest 2026-09-25 - _Staff Software Architect _
+- **Ricoh** - 1 role(s), 1 intern, latest 2026-10-01 - _Software Engineer Intern, Microservice Developer_
 
-### Atlanta (14)
+### Atlanta (10)
 - **Barnes** - 7 role(s), latest 2026-10-12 - _Data Privacy and AI Associate_
-- **Hermeus** - 6 role(s), 2 intern, latest 2026-10-09 - _Flight Software Engineer – Command & Control_
-- **Qumulo** - 5 role(s), 3 intern, latest 2026-10-08 - _Software Development Engineer (Seattle) - Internship 2027_
+- **Hermeus** - 5 role(s), 2 intern, latest 2026-10-09 - _Flight Software Engineer – Command & Control_
 - **Elevance Health** - 3 role(s), 3 intern, latest 2026-10-02 - _Data Analyst Graduate Intern_
 - **Alston & Bird Law Firm** - 2 role(s), 2 intern, latest 2026-10-06 - _Developer Intern_
-- **Fidelity National Information Services** - 2 role(s), 2 intern, latest 2026-09-17 - _Software Engineer Intern - FIS University Program_
-- **InComm Payments** - 2 role(s), 2 intern, latest 2026-10-02 - _Data Analyst Intern_
 - **LexisNexis Risk Solutions** - 2 role(s), 2 intern, latest 2026-10-05 - _Data Science Intern_
 - **Papa John's** - 2 role(s), 2 intern, latest 2026-10-09 - _Data Science Intern_
 - **AECOM** - 1 role(s), 1 intern, latest 2026-10-14 - _Engineering/Data Analytics Intern_
-- **Alembic** - 1 role(s), latest 2026-09-16 - _Senior Site Reliability Engineer_
 - **Gas South** - 1 role(s), 1 intern, latest 2026-10-01 - _Software Engineer Intern_
 - **Greenzie** - 1 role(s), latest 2026-10-05 - _Greenzie_
 - **Rxvantage** - 1 role(s), latest 2026-10-09 - _Business Intelligence Analyst_
 
-### Raleigh-Durham (6)
+### Raleigh-Durham (4)
 - **Barnes** - 7 role(s), latest 2026-10-12 - _Data Privacy and AI Associate_
 - **Itron** - 4 role(s), 4 intern, latest 2026-09-29 - _Data Science Intern - Distributed Intelligence_
 - **IAT Insurance Group** - 2 role(s), 2 intern, latest 2026-09-28 - _Data Engineering & Visualization Intern_
 - **MetLife** - 2 role(s), 2 intern, latest 2026-09-30 - _Data & Analytics Intern_
-- **Relay** - 2 role(s), 2 intern, latest 2026-09-16 - _Software Engineer Intern - AI/ML_
-- **Collier Aerospace** - 1 role(s), 1 intern, latest 2026-09-16 - _AI Feature Development Intern - NCSG_
 
-### Pittsburgh (3)
+### Pittsburgh (5)
+- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
+- **Bosch** - 3 role(s), 3 intern, latest 2026-10-19 - _Software Engineering Co-op_
 - **Covestro** - 2 role(s), 2 intern, latest 2026-10-14 - _Supply Chain Application Developer Co-op_
 - **McKesson** - 2 role(s), 2 intern, latest 2026-10-07 - _Software Engineer Intern_
-- **Howmet Aerospace** - 1 role(s), 1 intern, latest 2026-09-17 - _Artificial Intelligence Intern - AI_
+- **Alstom** - 1 role(s), 1 intern, latest 2026-10-18 - _ATC Software Intern_
 
-### Salt Lake City (7)
-- **GE Healthcare** - 4 role(s), 4 intern, latest 2026-09-25 - _Software Engineer Intern_
-- **Upbound Group** - 3 role(s), 3 intern, latest 2026-09-21 - _Software Engineer Intern_
-- **Acima** - 1 role(s), 1 intern, latest 2026-09-21 - _Software Engineer Intern_
+### Salt Lake City (5)
+- **1-800 Contacts** - 2 role(s), latest 2026-10-19 - _Senior Software Engineer_
 - **MX Technologies, Inc.** - 1 role(s), latest 2026-10-13 - _Senior Software Engineer I_
 - **Ncino** - 1 role(s), 1 intern, latest 2026-09-30 - _Software Engineer Intern_
 - **Neighbor** - 1 role(s), 1 intern, latest 2026-09-29 - _Data Scientist Intern - Current PhD_
@@ -5238,198 +5173,191 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Nike** - 1 role(s), 1 intern, latest 2026-09-29 - _AI/ML Engineer Intern_
 - **Rxvantage** - 1 role(s), latest 2026-10-09 - _Business Intelligence Analyst_
 
-### Phoenix (3)
-- **Acron Aviation** - 3 role(s), 3 intern, latest 2026-10-12 - _Software Engineer Intern_
-- **Acronaviation** - 2 role(s), 1 intern, latest 2026-09-24 - _Software Engineer Intern - St. Pete Site_
+### Phoenix (4)
+- **Acron Aviation** - 2 role(s), 2 intern, latest 2026-10-12 - _Software Engineer Intern_
+- **Acronaviation** - 1 role(s), latest 2026-09-24 - _Sr. Software Engineering Functional Lead_
 - **State Farm** - 1 role(s), 1 intern, latest 2026-09-24 - _Data Science Intern - Magnet Program_
+- **Treat Health** - 1 role(s), latest 2026-10-15 - _Treat Health_
 
-### Minneapolis (1)
+### Minneapolis (2)
+- **Associated Bank** - 1 role(s), 1 intern, latest 2026-10-19 - _Corporate Internship - Artificial Intelligence - Corp. & Commercial Banking_
 - **Yardstik** - 1 role(s), latest 2026-10-01 - _Yardstik_
 
 ### Philadelphia (1)
 - **Lutron Electronics** - 1 role(s), 1 intern, latest 2026-09-25 - _Software Engineering Co-op_
 
-### Miami (5)
-- **Windstar Cruises** - 2 role(s), 2 intern, latest 2026-09-21 - _Revenue and Data Analytics Intern_
+### Miami (6)
+- **Kaseya Careers** - 2 role(s), latest 2026-10-02 - _Endpoint Agent – Senior Staff Software Development Engineer in Test _
 - **ADT** - 1 role(s), 1 intern, latest 2026-10-13 - _Data, Analytics & AI Intern_
 - **Brightstar.AI** - 1 role(s), 1 intern, latest 2026-09-24 - _Applied AI Engineer Intern - Advancing Agent Quality_
 - **DigitalBridge** - 1 role(s), latest 2026-10-01 - _Principal, Staff Site Reliability_
-- **Nclh** - 1 role(s), latest 2026-09-22 - _Sr Decision Science Developer_
+- **Inter Miami CF** - 1 role(s), 1 intern, latest 2026-10-16 - _Business Intelligence Intern, Software Development_
+- **Nubank** - 1 role(s), 1 intern, latest 2026-10-19 - _AI Core PhD Research Intern_
 
 ### Detroit / Ann Arbor (3)
 - **Corewell Health** - 2 role(s), 2 intern, latest 2026-10-12 - _Digital Services Generative AI Internship_
 - **LG AI Research** - 1 role(s), 1 intern, latest 2026-09-28 - _AI Scientist/Engineer Intern_
 - **Reply** - 1 role(s), latest 2026-10-14 - _Mid-Level Android Developer_
 
-### Columbus (2)
+### Columbus (3)
+- **American Electric Power** - 3 role(s), 3 intern, latest 2026-10-20 - _Data Scientist Intern_
 - **McKesson** - 2 role(s), 2 intern, latest 2026-10-07 - _Software Engineer Intern_
-- **Nationwidechildrens** - 1 role(s), latest 2026-09-28 - _Senior Cloud Infrastructure Engineer - AWS_
+- **Rogue Fitness** - 2 role(s), 2 intern, latest 2026-10-19 - _AI Engineer Intern_
 
-### Nashville (3)
+### Nashville (2)
 - **Barnes** - 7 role(s), latest 2026-10-12 - _Data Privacy and AI Associate_
-- **Qumulo** - 5 role(s), 3 intern, latest 2026-10-08 - _Software Development Engineer (Seattle) - Internship 2027_
-- **Udig** - 2 role(s), 2 intern, latest 2026-09-22 - _Software Engineer Intern_
+- **Mitsubishi Motors North America, Inc.** - 1 role(s), latest 2026-10-16 - _Jr. Cloud Administrator_
 
-### Other US (241)
+### Other US (218)
+- **Field Ai** - 13 role(s), 4 intern, latest 2026-10-19 - _Forward Deployed Engineer_
+- **Expedia Group** - 12 role(s), 12 intern, latest 2026-10-21 - _Software Development Engineer Intern_
+- **Electronic Arts** - 10 role(s), 10 intern, latest 2026-10-19 - _Software Engineer Intern_
 - **Peraton** - 9 role(s), 9 intern, latest 2026-10-14 - _Software Engineering Co-op_
+- **ACT1 Federal** - 8 role(s), latest 2026-10-19 - _Air Mobility Division Scenario Developer_
+- **Astreya** - 7 role(s), 6 intern, latest 2026-10-14 - _AI Infrastructure DC Design Intern_
 - **Barnes** - 7 role(s), latest 2026-10-12 - _Data Privacy and AI Associate_
+- **Amplify** - 6 role(s), 6 intern, latest 2026-10-19 - _AI Scientist Intern_
+- **Inversion Space** - 6 role(s), 6 intern, latest 2026-10-19 - _Avionics Embedded Software Engineer Intern_
+- **Verizon Communications** - 6 role(s), 6 intern, latest 2026-10-20 - _Data Scientist Intern - Fiber Engineering & Operations_
+- **Adaptyv** - 5 role(s), latest 2026-10-19 - _Software Engineer, Product_
+- **AGCO** - 5 role(s), 5 intern, latest 2026-10-16 - _AI & Data Science Intern_
 - **First Solar (US)** - 5 role(s), 5 intern, latest 2026-10-05 - _Data Science Intern, Device Characterization_
-- **The Walt Disney Company** - 5 role(s), 3 intern, latest 2026-10-02 - _Show Control Software Intern_
-- **Focused** - 4 role(s), latest 2026-09-23 - _Machine Learning Engineer (f/m/d)_
-- **GE Healthcare** - 4 role(s), 4 intern, latest 2026-09-25 - _Software Engineer Intern_
+- **Aspenview Technology Partners** - 4 role(s), latest 2026-10-21 - _Bilingual AI Software Development Engineer_
+- **Cir** - 4 role(s), 3 intern, latest 2026-10-20 - _Software Engineering Intern_
 - **Itron** - 4 role(s), 4 intern, latest 2026-09-29 - _Data Science Intern - Distributed Intelligence_
 - **Pacific Life** - 4 role(s), 4 intern, latest 2026-09-25 - _Software Engineering Intern_
 - **Quantum Signal AI** - 4 role(s), 4 intern, latest 2026-10-05 - _Embedded and Real-Time Software Intern_
-- **Saildrone** - 4 role(s), latest 2026-09-21 - _Perception Machine Learning Engineer_
 - **Star Catcher** - 4 role(s), latest 2026-10-12 - _Electrical Engineer - FPGA Firmware_
 - **The%20Job%20Sauce** - 4 role(s), latest 2026-10-09 - _Software Engineer - Alt_
 - **Trading212** - 4 role(s), latest 2026-09-29 - _Mid Backend Engineer_
-- **Acron Aviation** - 3 role(s), 3 intern, latest 2026-10-12 - _Software Engineer Intern_
-- **Economicmodeling** - 3 role(s), latest 2026-10-07 - _Associate Applied ML Scientist - 1087_
+- **Bosch** - 3 role(s), 3 intern, latest 2026-10-19 - _Software Engineering Co-op_
+- **CenturyLink** - 3 role(s), 3 intern, latest 2026-10-16 - _AI Product & Business Innovation Intern_
 - **Election Systems & Software** - 3 role(s), 3 intern, latest 2026-10-02 - _DevOps Intern_
-- **EMC Insurance** - 3 role(s), 3 intern, latest 2026-09-22 - _Data Science Intern_
-- **Exponential** - 3 role(s), 1 intern, latest 2026-10-05 - _Research Intern - AI Security_
-- **Foundationhealthcareers** - 3 role(s), latest 2026-10-09 - _Principal Software Engineer_
 - **H&R Block** - 3 role(s), 3 intern, latest 2026-09-29 - _Machine Learning Intern_
-- **Live Oak Bank** - 3 role(s), 3 intern, latest 2026-09-21 - _Software Engineering Intern - Summer Internship Program_
 - **Lumaai** - 3 role(s), latest 2026-10-08 - _Research Scientist / Engineer – Training Infrastructure_
 - **Merge%20Labs** - 3 role(s), latest 2026-10-08 - _Software Engineer, Applications & Systems_
 - **Mode Mobile** - 3 role(s), latest 2026-10-09 - _Sr. Data Analyst - Monetization (Remote)_
-- **NetSage** - 3 role(s), latest 2026-09-18 - _Java Analytic Developer-Senior_
 - **POET** - 3 role(s), 3 intern, latest 2026-09-28 - _Data Engineer Intern_
-- **Resend** - 3 role(s), latest 2026-10-09 - _Backend Engineer_
 - **Walgreens** - 3 role(s), 3 intern, latest 2026-10-14 - _Data Science Intern_
-- **Wave Life Sciences USA** - 3 role(s), 3 intern, latest 2026-09-18 - _Microsoft Copilot AI Co-op_
-- **Acronaviation** - 2 role(s), 1 intern, latest 2026-09-24 - _Software Engineer Intern - St. Pete Site_
+- **84 Lumber** - 2 role(s), 2 intern, latest 2026-10-16 - _Business Intelligence Intern - Business Intelligence_
 - **Alchemy** - 2 role(s), latest 2026-10-13 - _Senior Software Engineer, Developer Experience_
 - **Alliance Laundry Systems** - 2 role(s), 2 intern, latest 2026-10-06 - _Embedded Firmware Co-op_
+- **American Fidelity** - 2 role(s), 2 intern, latest 2026-10-19 - _Software Developer Intern_
 - **Arc** - 2 role(s), 2 intern, latest 2026-10-02 - _Software Engineer Intern_
 - **Arcfield** - 2 role(s), 2 intern, latest 2026-10-06 - _Software Engineer-On Call Intern_
 - **Arconic** - 2 role(s), 2 intern, latest 2026-09-24 - _Software Developer Intern_
-- **Artera** - 2 role(s), latest 2026-10-08 - _Machine Learning Scientist, Computational Pathology_
-- **AutoZone** - 2 role(s), 2 intern, latest 2026-09-21 - _Data Science Intern_
 - **Badger Meter** - 2 role(s), 2 intern, latest 2026-10-08 - _Software Engineering Intern_
-- **Biogen** - 2 role(s), 2 intern, latest 2026-10-06 - _Data Science Co-op_
+- **BarkleyOKRP** - 2 role(s), latest 2026-10-16 - _Senior Infrastructure Engineer_
+- **Berkshire Hathaway Energy** - 2 role(s), 2 intern, latest 2026-10-20 - _Software Engineer Intern_
+- **Buildertrend** - 2 role(s), latest 2026-10-19 - _Senior Software Engineer_
 - **Cadence Solutions** - 2 role(s), 2 intern, latest 2026-10-06 - _Software Engineer Intern_
 - **CapTech Consulting** - 2 role(s), 2 intern, latest 2026-10-12 - _Data Analysis/Data Engineering Intern_
 - **Cboe** - 2 role(s), 2 intern, latest 2026-10-12 - _Quant & Data Analytics Intern_
 - **CIQ** - 2 role(s), latest 2026-09-30 - _Linux Kernel Development Engineer - Live Patching _
 - **Clēnera** - 2 role(s), 2 intern, latest 2026-10-06 - _Data Engineer Intern_
-- **Cole Engineering Services** - 2 role(s), 2 intern, latest 2026-09-21 - _AI Intern_
-- **Commerce Bank** - 2 role(s), 2 intern, latest 2026-09-21 - _Data Science Intern_
+- **Cognex** - 2 role(s), 2 intern, latest 2026-10-19 - _Software Engineer Intern_
 - **Corewell Health** - 2 role(s), 2 intern, latest 2026-10-12 - _Digital Services Generative AI Internship_
-- **Customer.io** - 2 role(s), latest 2026-09-24 - _Staff Software Engineer, Backend_
-- **Dayton Freight Lines** - 2 role(s), 2 intern, latest 2026-10-05 - _Software Developer Intern_
-- **Enterprise Holdings** - 2 role(s), 2 intern, latest 2026-09-24 - _Software Engineer Intern - Summer 2027_
+- **Cryptic Vector** - 2 role(s), 2 intern, latest 2026-10-20 - _Full Stack Developer Intern_
+- **Economicmodeling** - 2 role(s), latest 2026-10-07 - _Associate Applied ML Scientist - 1087_
 - **GAF** - 2 role(s), 2 intern, latest 2026-10-12 - _Data Science (AI) Intern_
 - **GiveDirectly** - 2 role(s), latest 2026-10-02 - _Senior Software Engineer (Fundraising) — Remote_
 - **Greenheck Group** - 2 role(s), 2 intern, latest 2026-09-25 - _Application Developer Co-op_
-- **Heven AeroTech** - 2 role(s), 1 intern, latest 2026-09-24 - _Sr. Machine Learning Engineer, Autonomy_
 - **HopSkipDrive** - 2 role(s), latest 2026-10-12 - _Engineering Manager, Platform & DevOps_
-- **Huntress Labs** - 2 role(s), latest 2026-10-07 - _Senior Software Engineer- Agentic SOC_
-- **InComm Payments** - 2 role(s), 2 intern, latest 2026-10-02 - _Data Analyst Intern_
+- **Hypori** - 2 role(s), latest 2026-09-25 - _Senior Software Engineer – Frontend-Focused Full-Stack _
+- **Impulse Space** - 2 role(s), 2 intern, latest 2026-10-16 - _Enterprise Software Engineer Intern_
 - **Indie** - 2 role(s), 2 intern, latest 2026-10-14 - _Applications Software Developer Intern_
-- **Interstates** - 2 role(s), 2 intern, latest 2026-09-21 - _Software Developer Intern_
-- **Jobber** - 2 role(s), latest 2026-09-29 - _Staff Data Engineer _
+- **K1** - 2 role(s), 2 intern, latest 2026-10-20 - _AI Intern_
+- **Leap** - 2 role(s), latest 2026-10-16 - _Head of Data Science & Analytics_
 - **Macy's** - 2 role(s), 2 intern, latest 2026-10-14 - _Software Engineer Intern_
+- **Mastercard** - 2 role(s), 2 intern, latest 2026-10-16 - _Data Engineer Intern_
 - **Midland States Bank** - 2 role(s), 2 intern, latest 2026-10-05 - _AI Solutions Engineer Intern_
-- **Mill** - 2 role(s), 2 intern, latest 2026-09-24 - _Computer Vision Intern - Multiple Teams_
 - **Mindex** - 2 role(s), 2 intern, latest 2026-10-02 - _Software Engineer Co-op_
-- **Ophelia** - 2 role(s), latest 2026-10-05 - _Data Scientist_
+- **Onhires** - 2 role(s), latest 2026-10-21 - _Senior Technical Trainer — Machine Learning Remote, worldwide_
 - **Osmo** - 2 role(s), latest 2026-09-30 - _Head of AI_
-- **Pennylane** - 2 role(s), latest 2026-09-18 - _Senior Backend Software Engineer_
-- **Quicknode** - 2 role(s), latest 2026-09-21 - _Senior Software Engineer - Go_
+- **Praxis Precision Medicines, Inc. ** - 2 role(s), latest 2026-10-15 - _Patient Ambassador Programming Lead (Associate Director level)_
 - **Red Ventures** - 2 role(s), 2 intern, latest 2026-09-25 - _Data Science Intern - Launch Program_
 - **Risepoint** - 2 role(s), 2 intern, latest 2026-09-29 - _Analytics Engineering Co-op_
-- **Siftstack** - 2 role(s), latest 2026-10-08 - _Software Engineering Manager (Mission Ops)_
+- **Rochester Regional Health** - 2 role(s), 2 intern, latest 2026-10-21 - _Data & Analytics Services Co-op_
+- **Snhu** - 2 role(s), latest 2026-10-20 - _Online Adjunct Faculty - Artificial Intelligence for Interactive Simulations_
 - **SoloPulse** - 2 role(s), 2 intern, latest 2026-10-08 - _Software Engineer Intern Co-op_
 - **Tenet3** - 2 role(s), 2 intern, latest 2026-10-09 - _Software Developer Intern - Full Stack_
-- **Udacity** - 2 role(s), latest 2026-10-06 - _On-Call Maintenance Specialist, School of Cloud - Contract Role (India)_
-- **Valleyhealth** - 2 role(s), latest 2026-09-29 - _Manager, Coding, Health Information Management, Full Time, Day_
+- **The Walt Disney Company** - 2 role(s), latest 2026-10-02 - _Graduate Associate - Data Analytics_
+- **TPG** - 2 role(s), 2 intern, latest 2026-10-21 - _Data Analytics Research Assistant Intern - Data Analytics and Reporting - Spring Research _
 - **Voloridge Investment Management** - 2 role(s), latest 2026-09-24 - _Quantitative Developer - New University Graduate_
 - **Western National Insurance** - 2 role(s), 2 intern, latest 2026-09-25 - _Data Engineering Intern - Data & Integrations_
-- **Windstar Cruises** - 2 role(s), 2 intern, latest 2026-09-21 - _Revenue and Data Analytics Intern_
 - **Xbowcareers** - 2 role(s), latest 2026-10-08 - _Software Engineer - AI Systems_
 - **Xnrgy Climate Systems** - 2 role(s), latest 2026-10-09 - _Manager, CPQ Tools & Selection Software_
 - **3Gimbals** - 1 role(s), latest 2026-10-14 - _3Gimbals_
 - **A-TEK Inc.** - 1 role(s), latest 2026-10-12 - _Cloud Database Administrator (Senior)/Oracle DBA_
-- **Abacus Insights** - 1 role(s), latest 2026-09-28 - _Senior AI Systems Quality Engineer_
 - **Abbott** - 1 role(s), 1 intern, latest 2026-09-30 - _Artificial Intelligence and Machine Learning Co-op - Clinical Affairs - AI/ML_
 - **Accela** - 1 role(s), latest 2026-09-30 - _Manager, Software Engineering_
+- **Acorns** - 1 role(s), latest 2026-10-16 - _Sr. Martech Engineer, Mobile_
 - **AE Studio** - 1 role(s), latest 2026-09-28 - _Forward Deployed Engineer - Curveglass_
-- **Allen Lund Company** - 1 role(s), 1 intern, latest 2026-09-17 - _Technology and AI Intern - Technology and AI_
+- **AJ Boggs/ProPower** - 1 role(s), latest 2026-10-17 - _DevOps Engineer_
 - **American Century Investments** - 1 role(s), 1 intern, latest 2026-09-25 - _Software Developer Intern_
-- **American Equity** - 1 role(s), 1 intern, latest 2026-09-17 - _Solutions Architecture Intern - AI_
-- **Antares Nuclear** - 1 role(s), 1 intern, latest 2026-09-16 - _Software Engineer Intern_
 - **Aperia Technologies, Inc** - 1 role(s), latest 2026-10-13 - _Hardware Data Analyst - Remote_
-- **Apex Companies** - 1 role(s), latest 2026-09-24 - _GIS - Data Analyst 2_
 - **AQR Capital Management** - 1 role(s), 1 intern, latest 2026-09-23 - _Machine Learning Research Associate Intern_
+- **Artera** - 1 role(s), latest 2026-10-08 - _Machine Learning Scientist, Computational Pathology_
 - **AssetWatch, Inc.** - 1 role(s), latest 2026-10-01 - _Machine Learning Engineer, Predictive Maintenance_
 - **At Tether ( https://tether.io/ ) we're hiring! We envision a** - 1 role(s), latest 2026-10-02 - _At Tether ( https://tether.io/ ) we're hiring! We envision a world where technology enable_
-- **Athene** - 1 role(s), 1 intern, latest 2026-09-18 - _Software Developer Intern_
 - **AVARINT** - 1 role(s), 1 intern, latest 2026-09-28 - _Software Engineer Intern, DIADS_
-- **Avis Budget Group** - 1 role(s), 1 intern, latest 2026-09-17 - _Data Analytics Intern_
 - **B12** - 1 role(s), latest 2026-10-02 - _Staff Software Engineer_
+- **BaubleBar** - 1 role(s), latest 2026-10-20 - _Analytics Engineer - Remote_
 - **Bioscope%20Ai** - 1 role(s), latest 2026-10-08 - _Platform Engineer_
-- **Blue Cross and Blue Shield of Kansas** - 1 role(s), 1 intern, latest 2026-09-21 - _Application Developer Intern_
 - **Bluestaq** - 1 role(s), latest 2026-09-25 - _Software Engineering Resident - Multiple Teams_
+- **BridgeBio Pharma** - 1 role(s), latest 2026-10-21 - _Principal Clinical Database Systems Programmer_
 - **Brilliant.org** - 1 role(s), latest 2026-10-01 - _Brilliant.org_
-- **Brunswick** - 1 role(s), 1 intern, latest 2026-09-23 - _Data Analytics Intern_
-- **Businessolver** - 1 role(s), 1 intern, latest 2026-10-14 - _Business Intelligence Analyst Intern - Innovation & Data Science_
 - **CAE** - 1 role(s), 1 intern, latest 2026-09-23 - _Weapons Simulation Software Co-op_
+- **Campbell Soup Company** - 1 role(s), 1 intern, latest 2026-10-18 - _Data Science Intern_
 - **Cardog** - 1 role(s), latest 2026-10-01 - _Cardog_
 - **Centific** - 1 role(s), 1 intern, latest 2026-10-08 - _AI Research Intern - Physical AI_
 - **Ceritypartners** - 1 role(s), latest 2026-09-29 - _Software Engineer_
 - **Chenega** - 1 role(s), 1 intern, latest 2026-10-06 - _Software Developer Intern_
 - **Chronograph (chronograph.pe)** - 1 role(s), latest 2026-10-10 - _Chronograph (chronograph.pe)_
-- **Church & Dwight** - 1 role(s), 1 intern, latest 2026-09-17 - _AI Developer Co-op - Graduate Program_
 - **City Detect** - 1 role(s), latest 2026-10-01 - _City Detect_
+- **Climate First Bank** - 1 role(s), latest 2026-10-09 - _Data Analyst_
 - **Close** - 1 role(s), latest 2026-10-05 - _Close_
-- **CoBank** - 1 role(s), 1 intern, latest 2026-09-18 - _Software Engineer Intern_
-- **Colonist** - 1 role(s), latest 2026-09-29 - _DevOps Engineer_
 - **Comograph** - 1 role(s), latest 2026-10-06 - _Comograph_
-- **Conner Strong & Buckelew** - 1 role(s), latest 2026-10-09 - _Employee Benefit Specialist – Data Analytics_
-- **Credible** - 1 role(s), latest 2026-09-17 - _Data Scientist_
-- **Curaleaf ** - 1 role(s), latest 2026-10-12 - _Sr. Applications Developer_
 - **Current Advisors** - 1 role(s), latest 2026-10-06 - _Senior Data Engineer_
 - **Curri** - 1 role(s), latest 2026-09-24 - _Director, Data & AI _
-- **D3 Embedded** - 1 role(s), 1 intern, latest 2026-09-16 - _Computer Vision / AI Co-op_
 - **Dallas Fort Worth International Airport** - 1 role(s), 1 intern, latest 2026-09-30 - _Undergraduate Intern - Enterprise Data & Analytics_
 - **Datamint** - 1 role(s), latest 2026-10-02 - _Datamint_
-- **DecisionPoint** - 1 role(s), 1 intern, latest 2026-09-16 - _Software Engineer Intern_
+- **Dayton Freight Lines** - 1 role(s), 1 intern, latest 2026-10-05 - _Business Intelligence Intern_
 - **Delfina** - 1 role(s), latest 2026-10-09 - _ENG: Software Engineer - MENA_
 - **Demandbase** - 1 role(s), latest 2026-10-01 - _Staff DevOps Engineer, Developer Experience (DevEx)_
 - **Descartes - Finale Inventory** - 1 role(s), latest 2026-10-01 - _Descartes - Finale Inventory_
 - **DISA Technologies** - 1 role(s), 1 intern, latest 2026-10-02 - _Data Engineering & ML Intern_
-- **Dominion Energy** - 1 role(s), 1 intern, latest 2026-09-22 - _GIS Development Data Analyst Intern_
 - **DotDash Meredith** - 1 role(s), 1 intern, latest 2026-09-29 - _Cloud Platform Engineering Intern_
 - **Dow Chemical Company** - 1 role(s), 1 intern, latest 2026-09-30 - _Data Engineer / Data Platform Engineer Intern_
 - **EDIT: this position is now filled.** - 1 role(s), latest 2026-10-05 - _EDIT: this position is now filled._
+- **Eliza** - 1 role(s), latest 2026-10-21 - _Senior Forward Deployed Engineer, Cyber_
 - **Empower Pharmacy is hiring engineers to work on event-driven** - 1 role(s), latest 2026-10-06 - _Empower Pharmacy is hiring engineers to work on event-driven, distributed systems that act_
+- **Enterprise Holdings** - 1 role(s), 1 intern, latest 2026-09-24 - _Data Engineer Intern - IT_
 - **Ergotron** - 1 role(s), 1 intern, latest 2026-10-06 - _Software Engineer Intern_
 - **exLabora AI (General Purpose Robot Workforce)** - 1 role(s), latest 2026-10-14 - _exLabora AI (General Purpose Robot Workforce)_
-- **Firstnational** - 1 role(s), latest 2026-10-07 - _Cloud Engineer (OMAHA- onsite)_
+- **Fgcu** - 1 role(s), latest 2026-10-15 - _Linux Systems Engineer III_
 - **Flexibits** - 1 role(s), latest 2026-10-01 - _Flexibits_
 - **Founding Engineer (Security / AI / Distributed Systems) — St** - 1 role(s), latest 2026-10-02 - _Founding Engineer (Security / AI / Distributed Systems) — Stealth Project Next-Gen Secure _
-- **General Dynamics** - 1 role(s), 1 intern, latest 2026-09-16 - _Information Technology Intern - Software Engineering - Computer Science_
+- **GE Healthcare** - 1 role(s), 1 intern, latest 2026-09-25 - _Software Engineer Intern - Workflow Platform_
 - **Geospatial Consulting Group International** - 1 role(s), 1 intern, latest 2026-09-24 - _Application Developer Intern_
-- **Greenwood Village South** - 1 role(s), 1 intern, latest 2026-09-16 - _Data Science Intern_
-- **Grow Financial Federal Credit Union** - 1 role(s), 1 intern, latest 2026-09-18 - _Collections Data Analyst Intern_
 - **GROWTH HACKER - GLOBAL - $50/HR** - 1 role(s), latest 2026-10-02 - _GROWTH HACKER - GLOBAL - $50/HR_
-- **Healthesystems** - 1 role(s), 1 intern, latest 2026-09-18 - _Artificial Intelligence Engineer Intern_
 - **Helion** - 1 role(s), latest 2026-09-30 - _Senior Software Engineer, Plant Control_
+- **Heven AeroTech** - 1 role(s), 1 intern, latest 2026-09-24 - _AI / Machine Learning Intern_
 - **HiO (hio.ai)** - 1 role(s), latest 2026-10-12 - _HiO (hio.ai)_
 - **Hiring for several roles at StudyTurtle, an edutainment bran** - 1 role(s), latest 2026-10-01 - _Hiring for several roles at StudyTurtle, an edutainment brand building learning videos for_
 - **Hospitable** - 1 role(s), latest 2026-10-02 - _Hospitable_
+- **Hpe** - 1 role(s), 1 intern, latest 2026-09-23 - _Cloud Developer Intern_
 - **I am iOS developer with 13 years of experience with iOS work** - 1 role(s), latest 2026-10-13 - _I am iOS developer with 13 years of experience with iOS working on mostly streaming and e-_
 - **I'm applying for the Growth Lead / Expansion & Lifecycle rol** - 1 role(s), latest 2026-10-07 - _I'm applying for the Growth Lead / Expansion & Lifecycle role, specifically the expansion _
-- **Infinity Constellation** - 1 role(s), latest 2026-09-17 - _Senior Data Engineer - Paradox Machines_
+- **InComm Payments** - 1 role(s), 1 intern, latest 2026-10-02 - _Software Engineer Intern_
 - **Innolitics** - 1 role(s), latest 2026-10-01 - _Innolitics_
+- **Interclypse** - 1 role(s), 1 intern, latest 2026-10-19 - _Junior Full Stack Software Engineer Intern_
 - **Irash Tech** - 1 role(s), latest 2026-10-13 - _Irash Tech_
+- **Jobber** - 1 role(s), latest 2026-09-29 - _Staff Data Scientist, Applied ML _
 - **Jobstash.xyz is a job aggregator with 17000+ open vacancies** - 1 role(s), latest 2026-10-02 - _Jobstash.xyz is a job aggregator with 17000+ open vacancies across AI, Robotics, Fintech a_
-- **Joinbetter** - 1 role(s), latest 2026-09-17 - _AI Revenue Engine Lead_
 - **Juniper Networks** - 1 role(s), 1 intern, latest 2026-10-12 - _HPC/AI System Admin HW/SW Service Engineer Intern_
 - **JUPUS** - 1 role(s), latest 2026-10-02 - _JUPUS_
+- **Kin** - 1 role(s), latest 2026-10-15 - _Software Engineer, Back-End Focus_
 - **Lake Michigan Credit Union** - 1 role(s), 1 intern, latest 2026-10-13 - _Business Intelligence Intern_
 - **Legion** - 1 role(s), latest 2026-09-29 - _Principal Software Engineer, DevOps_
 - **Level Access** - 1 role(s), latest 2026-10-01 - _Senior Analytics Engineer_
@@ -5439,49 +5367,39 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Mainmatter ( https://mainmatter.com/rust-consulting/ )** - 1 role(s), latest 2026-10-01 - _Mainmatter ( https://mainmatter.com/rust-consulting/ )_
 - **Major League Baseball** - 1 role(s), 1 intern, latest 2026-09-24 - _Software Engineer Intern - Baseball Systems_
 - **Manifest** - 1 role(s), latest 2026-10-07 - _Manifest_
-- **Mapbox** - 1 role(s), latest 2026-09-22 - _Senior AI Engineer, MapGPT_
 - **MarketStar** - 1 role(s), 1 intern, latest 2026-10-13 - _Data Engineering and Analytics Intern_
 - **MasterControl** - 1 role(s), 1 intern, latest 2026-10-02 - _AI/ML Engineer Intern_
 - **meetyogi.com** - 1 role(s), latest 2026-10-02 - _meetyogi.com_
-- **MegazoneCloud** - 1 role(s), 1 intern, latest 2026-09-18 - _Cloud Operations Co-op_
-- **Meridial** - 1 role(s), latest 2026-09-22 - _SMB AI Power User — Competitive Evaluations_
+- **Meredith** - 1 role(s), 1 intern, latest 2026-09-29 - _Cloud Platform Engineering Intern_
 - **Mindbeam** - 1 role(s), latest 2026-10-03 - _Machine Learning Engineer - Kernels_
-- **Montclair** - 1 role(s), latest 2026-09-28 - _Assistant Professor, Computational Biology_
 - **Montecarlodata** - 1 role(s), latest 2026-09-30 - _Software Engineer, Enterprise & Agent Platform_
 - **Mux** - 1 role(s), latest 2026-10-06 - _Senior Full Stack Engineer_
 - **Nanit** - 1 role(s), latest 2026-10-06 - _Backend Platform Team Leader _
-- **Nebraska Medicine** - 1 role(s), 1 intern, latest 2026-09-21 - _Forward Deployed AI Engineer Intern_
 - **Netlify** - 1 role(s), latest 2026-10-05 - _Senior Staff Product Data Scientist (Growth)_
 - **NeuralFrame** - 1 role(s), latest 2026-10-14 - _NeuralFrame_
 - **NeverBlink** - 1 role(s), latest 2026-10-01 - _NeverBlink_
 - **Obsidian Therapeutics** - 1 role(s), latest 2026-10-07 - _Associate Director, Process Data Analytics_
-- **ONE Finance** - 1 role(s), 1 intern, latest 2026-09-22 - _AI Research Intern_
 - **OneChronos** - 1 role(s), latest 2026-10-08 - _OneChronos_
-- **Oregon State University** - 1 role(s), 1 intern, latest 2026-10-05 - _Student Developer Intern - CASS Software Development Group_
+- **Ophelia** - 1 role(s), latest 2026-10-05 - _Senior Site Reliability Engineer (Systems Engineer III)_
+- **Osano** - 1 role(s), latest 2026-10-19 - _Senior Software Engineer, Full Stack_
 - **Outrider** - 1 role(s), latest 2026-10-06 - _Hardware Platform Engineer II, Test and Reliability _
 - **Overjoyed to partner with Menlo Research's brilliant founder** - 1 role(s), latest 2026-10-03 - _Overjoyed to partner with Menlo Research's brilliant founders to recruit founding engineer_
 - **Patch My PC** - 1 role(s), 1 intern, latest 2026-09-30 - _Software Engineer Intern_
-- **PerfectServe** - 1 role(s), latest 2026-09-24 - _Senior Platform Engineer - US Remote_
-- **Phase 2** - 1 role(s), 1 intern, latest 2026-09-18 - _Software Engineer Intern_
-- **phData** - 1 role(s), latest 2026-10-08 - _AI Services Lead_
-- **Plancraft** - 1 role(s), 1 intern, latest 2026-10-13 - _Working Student / Intern GTM AI Growth Development (f/m/d)_
+- **Pie Insurance** - 1 role(s), latest 2026-10-15 - _Senior Software Engineer - Infrastructure_
+- **Plancraft** - 1 role(s), 1 intern, latest 2026-10-13 - _Intern GTM AI Growth Development (f/m/d)_
 - **PrairieLearn (Remote US) — Full-Stack Software Engineer — Ty** - 1 role(s), latest 2026-10-01 - _PrairieLearn (Remote US) — Full-Stack Software Engineer — TypeScript / Postgres / React / _
-- **Prefect** - 1 role(s), latest 2026-09-30 - _Developer Success Engineer_
-- **Procter & Gamble** - 1 role(s), 1 intern, latest 2026-09-22 - _R&D Intern - AI Research Engineer_
 - **Propel Labs** - 1 role(s), latest 2026-10-09 - _Propel Labs_
-- **Qorvo** - 1 role(s), 1 intern, latest 2026-09-18 - _Data Engineering Intern_
-- **Ragle Inc** - 1 role(s), 1 intern, latest 2026-09-16 - _Software Engineer Intern_
 - **Reltio** - 1 role(s), latest 2026-09-23 - _Staff Cloud Security Engineer_
 - **Rentman** - 1 role(s), latest 2026-10-05 - _Rentman_
-- **REV Robotics** - 1 role(s), 1 intern, latest 2026-09-17 - _Software Engineer Intern_
+- **Research Innovations** - 1 role(s), 1 intern, latest 2026-10-15 - _DoW Forward Deployed Engineer Intern_
 - **Rhombus** - 1 role(s), 1 intern, latest 2026-10-13 - _Software Engineer Intern_
-- **Riseguide** - 1 role(s), latest 2026-10-12 - _Senior Software Engineer (Golang) _
 - **Root Insurance** - 1 role(s), 1 intern, latest 2026-10-05 - _Software Engineer Intern: Agent Commerce_
 - **Runway** - 1 role(s), latest 2026-10-02 - _Runway_
 - **Sandia Laboratory Federal Credit Union** - 1 role(s), 1 intern, latest 2026-10-01 - _Artificial Intelligence Intern_
-- **Sciensbuildingsolutions** - 1 role(s), latest 2026-09-17 - _SAP MASTER DATA ANALYST – SERVICE MANAGEMENT_
 - **Seeq** - 1 role(s), latest 2026-10-02 - _Seeq_
 - **Sentinel Technologies** - 1 role(s), 1 intern, latest 2026-10-06 - _AI Intern_
+- **Shift4Payments** - 1 role(s), latest 2026-10-21 - _Senior Web Developer_
+- **Simmonsbank** - 1 role(s), latest 2026-10-13 - _Data Engineer I_
 - **SJI** - 1 role(s), 1 intern, latest 2026-09-28 - _Data Analytics Intern_
 - **Software Engineer — Remote — US Only** - 1 role(s), latest 2026-10-02 - _Software Engineer — Remote — US Only_
 - **Solace Health** - 1 role(s), latest 2026-10-01 - _Solace Health_
@@ -5490,16 +5408,12 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Tangram Vision** - 1 role(s), latest 2026-10-01 - _Tangram Vision_
 - **Tavus** - 1 role(s), latest 2026-09-28 - _Multimodal AI Model Optimization Research Engineer_
 - **TE Connectivity** - 1 role(s), 1 intern, latest 2026-10-14 - _Software Engineer Intern_
-- **Teamworks** - 1 role(s), latest 2026-09-22 - _Data Scientist II (Soccer)_
 - **Tempus AI** - 1 role(s), latest 2026-10-02 - _Tempus AI_
 - **Tivly** - 1 role(s), latest 2026-10-02 - _Tivly_
-- **TOPPAN Packaging Americas** - 1 role(s), latest 2026-09-17 - _Student Associate - AI & Business Analytics_
 - **Trackerbot** - 1 role(s), latest 2026-10-01 - _Trackerbot_
 - **Trilitech** - 1 role(s), latest 2026-10-07 - _Senior Mobile Engineer - Wallets _
-- **Trust Wallet** - 1 role(s), latest 2026-10-02 - _Senior AI Engineer_
 - **Trustworthy Technology** - 1 role(s), latest 2026-10-01 - _Trustworthy Technology_
-- **Unybrands** - 1 role(s), latest 2026-09-17 - _Sr Designer & Product Developer_
-- **Velir ** - 1 role(s), latest 2026-09-24 - _Senior Analytics Engineer_
+- **Vay** - 1 role(s), latest 2026-09-25 - _Senior Analytics Engineer_
 - **Veterans United** - 1 role(s), 1 intern, latest 2026-09-28 - _Software Engineer Intern_
 - **Veterans United Home Loans** - 1 role(s), 1 intern, latest 2026-10-06 - _Software Engineer Intern_
 - **vvd** - 1 role(s), latest 2026-10-08 - _vvd_
@@ -5510,5 +5424,6 @@ Generated 2026-12-15 08:19. Each company appears once, in the window of its most
 - **Whitecircle** - 1 role(s), latest 2026-09-30 - _DevRel Lead (Developer Relations)_
 - **whitecircle.com/careers, we're building the most advanced AI** - 1 role(s), latest 2026-10-01 - _whitecircle.com/careers, we're building the most advanced AI safety infra, raised roughly _
 - **Wipro.com** - 1 role(s), latest 2026-10-02 - _Wipro.com_
-- **Worldly** - 1 role(s), latest 2026-09-17 - _Senior Data Engineer_
 - **Ygo** - 1 role(s), latest 2026-10-01 - _Cloud Security Engineer _
+- **Zeely** - 1 role(s), latest 2026-10-19 - _Senior DevOps Engineer (Infrastructure)_
+- **Zekelman** - 1 role(s), 1 intern, latest 2026-09-23 - _Intern, Business Intelligence_
